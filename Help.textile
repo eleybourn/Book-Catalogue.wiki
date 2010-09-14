@@ -67,11 +67,9 @@ h3. Editing Books - Edit Book
 
 This is the same screen as "add book". The only difference is the "Anthology" checkbox; which will activate/deactivate the anthology tab. You also have more options to modify the book thumbnail. If you long hold on the thumbnail you will get a menu with three options. 
 
-"Delete Thumbnail" will remove the saved thumbnail from the database. This is useful if the wrong thumbnail was automatically downloaded. 
-
-"Add Thumbnail from Camera" allows you to take a photo of the book cover to use as a thumbnail. It assumes the book is in portrait orientation. Which brings us to...
-
-"Rotate Thumbnail" if the book cover is in the wrong orientation this will rotate the cover 90 degrees clockwise. You may need to do this several times to get it to the correct orientation.
+1. "Delete Thumbnail" will remove the saved thumbnail from the database. This is useful if the wrong thumbnail was automatically downloaded. 
+2. "Add Thumbnail from Camera" allows you to take a photo of the book cover to use as a thumbnail. It assumes the book is in portrait orientation. Which brings us to...
+3. "Rotate Thumbnail" if the book cover is in the wrong orientation this will rotate the cover 90 degrees clockwise. You may need to do this several times to get it to the correct orientation.
 
 h3. Editing Books - Your Comments
 

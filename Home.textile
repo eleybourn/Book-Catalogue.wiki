@@ -26,6 +26,12 @@ Features include;
 * When downloading book information, authors and titles are converted to proper case. e.g. "The murder on the links" becomes "The Murder on the Links"
 * Using ISBN or Barcode scanning will also download a thumbnail (if available)
 
+New in v2.3
+* The book thumbnail now appears in the list view
+* Emailing the developer now works from the admin page
+* The Change Bookshelf option is now more obvious (Thanks Mike)
+* The exports have been renamed to csv, use the correct published date and are now unicode safe (Thanks Mike)
+
 New in v2.2
 * There are two additional sort functions, by series and by loaned (Request from N4ppy)
 * Your bookshelf and current location will be saved when you exit (Feedback from Martin)

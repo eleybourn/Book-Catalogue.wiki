@@ -41,7 +41,7 @@ You must have the "zxing":market://details?id=com.google.zxing.client.android ba
 
 If you point the camera at the barcode (ISBN) on the back of the book it will scan and start searching the Internet to try and automatically populate the fields. Please be aware that there is also a situation where the barcode is an older UPC number, in this case while it looks like an ISBN it is not. You will most often find these in older trade/pulp books. Another clue for these is if they have a barcode on the inside cover. The inside barcode is the the isbn barcode and will scan/search correctly. 
 
-That is actually a rather large issue with ISBN's. For full info have a read of http://en.wikipedia.org/wiki/International_Standard_Book_Number
+That is actually a rather large issue with ISBN's. For full info have a read of "http://en.wikipedia.org/wiki/International_Standard_Book_Number"
 
 h3. Adding Books by ISBN
 

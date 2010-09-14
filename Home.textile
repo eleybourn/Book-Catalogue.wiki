@@ -26,6 +26,11 @@ Features include;
 * When downloading book information, authors and titles are converted to proper case. e.g. "The murder on the links" becomes "The Murder on the Links"
 * Using ISBN or Barcode scanning will also download a thumbnail (if available)
 
+New in v2.6
+* There is now support to record books as anthologies and it's titles.
+* There is experimental support to automatically populate the anthology titles
+* You can now take photos for the book cover (long click on the thumbnail in edit)
+
 New in v2.5
 * There is a new Admin option (Field Visibility) to hide unused fields
 * "All Books" should now be saved as a bookshelf preference correctly

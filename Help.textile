@@ -82,3 +82,63 @@ This screen allows you to record who you have loaned a book to. This, in combina
 Once a book has been returned you simply press the --screenshot-- button to mark it as returned
 
 h3. Editing Books - Anthology Titles
+
+If your book is an anthology of stories, this will let you store the titles of each story in the book. 
+
+--screenshot--
+
+Select the checkbox at top of the screen is all of the stories in the anthology are written by the primary author. This will save space on the screen and remove the author field from the add section below. You can add as many titles as you want by typing them in the boxes at the bottom of the screen. 
+
+Each new title will appear at the bottom of the list, though using the --screenshot-- buttons you can move a title up or down in the list. If you want to edit a title, just click on it and it will appear in the fields at the bottom, and the "Add" button will change to a "Save" button. To delete a title, just long click on it and a context menu will appear with the delete option. 
+
+There is an experimental function to try and automatically populate the anthology titles. Simply click on the menu button and the option will appear. 
+
+--screenshot--
+
+This will only work about 50% of the time, and may not be 100% correct in that case. If it finds any it will confirm the titles before they get saved into the database.
+
+h2. Help & Admin
+
+In the main menu (on the book list screen) you can select --screenshot-- to goto the administration screen. There are 4 tabs available Help (this information), Administration, Donate and About this App. 
+
+-screenshot--
+
+h3. Administration
+
+There are 5 links on the Administration page; Manage Bookshelves, Manage Field Visibility, Export Books, Import Books, Update Thumbnails. 
+
+--screenshot--
+
+h4. Manage Bookshelves
+
+You can add/edit/delete the list of bookshelves from the Manage Bookshelves page. The --screenshot-- button is from the menu, click on the bookshelf title to edit or long click on the title to delete.
+
+h4. Manage Field Visibility
+
+As more and more people have requested fields it the screen became full of fields that many people weren't using. Unchecking a field allows you to hide it from the list and edit screen. This also includes the cover thumbnail.
+
+--screenshot--
+
+h4. Export Books
+
+You can export your complete collection to a csv file on the sdcard. This will create a file called bookCatalogue/export.tab which can be loaded and manipulated in excel. The thumbnails are stored in the same location.
+
+h4. Import Books
+
+If you have modified the bookCatalogue/export.tab file, you can load it back into the database. 
+
+Be warned: If the id in the import file is the same as an existing id, importing data will update existing book records with new information. This is usually fine if you changed a field in an exported file. If you created a new book record, ensure the id field is blank.
+
+h4. Update Thumbnails
+
+This will search the internet for thumbnails of any of your books with an ISBN. You can search for thumbnails for all books, or only books without a current thumbnail. Be warned: this function can take a long time.
+
+h3. Donate
+
+If you like this app, it would be great if you could donate to support me, the developer. This page links to my --link-- as well as my paypal --link-- 
+
+Being in Australia means I cannot publish a paid version.
+
+h3. About this App
+
+This screen will show you the current version of the Book Catalogue you are running as well as links to the app homepage, source code and my email address. 

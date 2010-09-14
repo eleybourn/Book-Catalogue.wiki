@@ -1,0 +1,44 @@
+h1. Book Catalogue Help
+
+h2. In a Nutshell
+
+Book Catalogue is exactly what it sounds like; a simple application that allows you to create a list of all your books. Books can be added either manually, by ISBN, or by barcode. This is an open source android application - for more information please visit http://wiki.github.com/eleybourn/Book-Catalogue/
+
+h2. Home Screen
+
+-- screenshot --
+
+The bulk of this screen lists your entire book collection. By default your books will be sorted by Author. If you click on the --screenshot-- icon it will expand to display all books for that author. You can change the sort order by selecting --screenshot-- from the menu, which will provide 4 options; sort by author, title, series and loaned. 
+
+-- screenshot --
+
+When you quit, Book Catalogue will remember all your current settings, including how it is sorted, current bookshelf, and which book you are focused on. 
+
+Other display options under menu include --screenshot-- which will expand all authors (or series / loans depending on your sort setting). This option is not available when sorting by title.
+
+h2. Bookshelves
+
+At the top of the main screen is the bookshelf selector. --screenshot-- This will tell you which bookshelf you are currently viewing and, if you click on it, allow you to change the current bookshelf. --screenshot-- There is a special bookshelf called "All Books" which allows you to display all books in the database regardless of the bookshelf they are in. 
+
+h2. Adding Books
+
+From the menu you can choose to add a book in one of three methods. 
+1. By Barcode --screenshot--
+2. By ISBN --screenshot--
+3. Manually --screenshot--
+
+h3. Adding Books by Barcode
+
+You must have the --link-- barcode scanner installed to use this function. 
+
+-screenshot--
+
+If you point the camera at the barcode (ISBN) on the back of the book it will scan and start searching the Internet to try and automatically populate the fields. Please be aware that there is also a situation where the barcode is an older UPC number, in this case while it looks like an ISBN it is not. You will most often find these in older trade/pulp books. Another clue for these is if they have a barcode on the inside cover. The inside barcode is the the isbn barcode and will scan/search correctly. 
+
+That is actually a rather large issue with ISBN's. For full info have a read of http://en.wikipedia.org/wiki/International_Standard_Book_Number
+
+h3. Adding Books by ISBN
+
+Books published in the 70's and early 80's may have an ISBN but not a barcode. In this situation you can type in the ISBN from the back of the book and it will, once again, search the internet for information regarding the book. ISBN's can either be a 13 digit ISBN or a 10 digit ISBN, where only the first three and last characters are different. In this situation both are correct and will return the correct search. 
+
+h3. Adding Books Manually

@@ -8,30 +8,34 @@ h2. Home Screen
 
 -- screenshot --
 
-The bulk of this screen lists your entire book collection. By default your books will be sorted by Author. If you click on the !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_dropdown.png! icon it will expand to display all books for that author. You can change the sort order by selecting --screenshot-- from the menu, which will provide 4 options; sort by author, title, series and loaned. 
+The bulk of this screen lists your entire book collection. By default your books will be sorted by Author. If you click on the !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_dropdown.png! icon it will expand to display all books for that author. You can change the sort order by selecting !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_menu_sortby.png! from the menu, which will provide 4 options; sort by author, title, series and loaned. 
 
--- screenshot --
+!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_screen_sortby.png!
 
 When you quit, Book Catalogue will remember all your current settings, including how it is sorted, current bookshelf, and which book you are focused on. 
 
-Other display options under menu include --screenshot-- which will expand all authors (or series / loans depending on your sort setting). This option is not available when sorting by title.
+Other display options under menu include !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_menu_expand.png! which will expand all authors (or series / loans depending on your sort setting). This option is not available when sorting by title.
 
 If you long click on a book title (not author title) it will bring up a context menu which will allow you to delete a book or open/edit a book at a specific tab.
 
 h2. Bookshelves
 
-At the top of the main screen is the bookshelf selector. --screenshot-- This will tell you which bookshelf you are currently viewing and, if you click on it, allow you to change the current bookshelf. --screenshot-- There is a special bookshelf called "All Books" which allows you to display all books in the database regardless of the bookshelf they are in. 
+At the top of the main screen is the bookshelf selector. !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_widget_bookshelf.png! This will tell you which bookshelf you are currently viewing and, if you click on it, allow you to change the current bookshelf. 
+
+!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_screen_bookshelf.png! 
+
+There is a special bookshelf called "All Books" which allows you to display all books in the database regardless of the bookshelf they are in. 
 
 h2. Adding Books
 
 From the menu you can choose to add a book in one of three methods. 
-1. By Barcode --screenshot--
-2. By ISBN --screenshot--
-3. Manually --screenshot--
+1. By Barcode !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_menu_addbarcode.png!
+2. By ISBN !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_menu_addisbn.png!
+3. Manually !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_menu_addbook.png!
 
 h3. Adding Books by Barcode
 
-You must have the --link-- barcode scanner installed to use this function. 
+You must have the "zxing":market://details?id=com.google.zxing.client.android barcode scanner installed to use this function. 
 
 -screenshot--
 

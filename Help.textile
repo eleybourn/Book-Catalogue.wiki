@@ -16,6 +16,8 @@ When you quit, Book Catalogue will remember all your current settings, including
 
 Other display options under menu include --screenshot-- which will expand all authors (or series / loans depending on your sort setting). This option is not available when sorting by title.
 
+If you long click on a book title (not author title) it will bring up a context menu which will allow you to delete a book or open/edit a book at a specific tab.
+
 h2. Bookshelves
 
 At the top of the main screen is the bookshelf selector. --screenshot-- This will tell you which bookshelf you are currently viewing and, if you click on it, allow you to change the current bookshelf. --screenshot-- There is a special bookshelf called "All Books" which allows you to display all books in the database regardless of the bookshelf they are in. 
@@ -42,3 +44,41 @@ h3. Adding Books by ISBN
 Books published in the 70's and early 80's may have an ISBN but not a barcode. In this situation you can type in the ISBN from the back of the book and it will, once again, search the internet for information regarding the book. ISBN's can either be a 13 digit ISBN or a 10 digit ISBN, where only the first three and last characters are different. In this situation both are correct and will return the correct search. 
 
 h3. Adding Books Manually
+
+If you have a book without a barcode or ISBN or a book that is not available in Google Books or Amazon than you will need to add the book manually. Fill in as many fields as appropriate. The fields on this page will be pre-populated if you have successfully added a book via barcode or ISBN.
+
+--screenshot--
+
+Note: depending on which field you have set to be visible (see Field Visibility under Administration) you will see different fields to this screenshot.
+
+The Author, Series and Publisher fields will try and suggest options based on existing books. Once complete, click on the --screenshot-- button at the bottom of the screen. This will automatically refresh the screen adding additional tabs to the top and allowing you to fill in more details. 
+
+h2. Editing Books
+
+There are up to 4 tabs available when editing a book. Book Details, Your Comments, Loan Book and Anthology Titles. 
+
+-screenshot--
+
+h3. Editing Books - Edit Book
+
+This is the same screen as "add book". The only difference is the "Anthology" checkbox; which will activate/deactivate the anthology tab. You also have more options to modify the book thumbnail. If you long hold on the thumbnail you will get a menu with three options. 
+
+--screenshot-- will remove the saved thumbnail from the database. This is useful if the wrong thumbnail was automatically downloaded. 
+
+--screenshot-- allows you to take a photo of the book cover to use as a thumbnail. It assumes the book is in portrait orientation. Which brings us to...
+
+--screenshot-- if the book cover is in the wrong orientation this will rotate the cover 90 degrees clockwise. You may need to do this several times to get it to the correct orientation.
+
+h3. Editing Books - Your Comments
+
+This tab is to enter any personal information regarding this book; these are fields such as have you read the book, your rating, any notes, is your copy signed, etc. Press --screenshot-- to save your changes
+
+h3. Editing Books - Loan Book
+
+This screen allows you to record who you have loaned a book to. This, in combination with "Sort by Loan" is useful to keep track of people who have your books. The Name field will try and suggest people based on existing your contact list.
+
+--screenshot--
+
+Once a book has been returned you simply press the --screenshot-- button to mark it as returned
+
+h3. Editing Books - Anthology Titles

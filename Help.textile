@@ -121,7 +121,7 @@ h4. Manage Field Visibility
 
 As more and more people have requested fields it the screen became full of fields that many people weren't using. Unchecking a field allows you to hide it from the list and edit screen. This also includes the cover thumbnail.
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_visibility.png!
+!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_visbility.png!
 
 h4. Export Books
 

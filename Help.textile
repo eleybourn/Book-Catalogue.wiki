@@ -16,7 +16,7 @@ When you quit, Book Catalogue will remember all your current settings, including
 
 Other display options under menu include !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_expand.png! which will expand all authors (or series / loans depending on your sort setting). This option is not available when sorting by title.
 
-If you long click on a book title (not author title) it will bring up a context menu which will allow you to delete a book or open/edit a book at a specific tab.
+If you long click on a book title (not author name) it will bring up a context menu which will allow you to delete a book or open/edit a book at a specific tab.
 
 h2. Bookshelves
 

@@ -81,9 +81,11 @@ h3. Editing Books - Loan Book
 
 This screen allows you to record who you have loaned a book to. This, in combination with "Sort by Loan" is useful to keep track of people who have your books. The Name field will try and suggest people based on existing your contact list.
 
---screenshot--
+!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_screen_loan.png!
 
-Once a book has been returned you simply press the --screenshot-- button to mark it as returned
+Once a book has been returned you simply press the "Returned" button to mark it as returned
+
+!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help/help_screen_loanreturn.png!
 
 h3. Editing Books - Anthology Titles
 

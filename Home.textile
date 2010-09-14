@@ -17,6 +17,21 @@ Features include;
 * When downloading book information, authors and titles are converted to proper case. e.g. "The murder on the links" becomes "The Murder on the Links"
 * Using ISBN or Barcode scanning will also download a thumbnail (if available)
 
-Fixes in v0.2
+New in v1.06
+* Import / Export and Manage Bookshelves have been moved to an admin page.
+* Bug fixes in the Sort by Title view
+* The options menu has been enhanced
+
+New in v1.04
+* There is now an option in the main menu to export all data to the SDCard. This will be saved as a tab separated file in the bookCatalogue directory.
+* There is now an option in the main menu to import data from the SDCard. The import function, expects a file in the same format, location and name as the export function created. 
+* Improvements have been made to the search results screen to make it more  obvious
+
+New in v1.03
+* Authors like "Marianne De Pierres" and "Ursula Le Guin" are now listed correctly. They will list as;
+	De Pierres, Marianne
+	Le Guin, Ursula
+
+New in v1.02
 * The, An, and A should be listed after the title. e.g. "The Trigger" becomes "Trigger, The"
 * Books lists should sort by Series, Series #, then Author (or Title)

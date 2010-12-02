@@ -16,7 +16,7 @@ This is an open source android application. Please feel free to fork, bug fix an
 
 This is a simple book catalogue application, to store a list of your books. Books can be added either manually, by ISBN, or by barcode. 
 
-Features include;
+*Features include;*
 * The obvious; you can add, edit, and display a list of books
 * Books can be sorted by Author or Title. 
 * Books can be automatically added by typing in the ISBN or scanning the barcode. It will search Google Books for details (and download a thumbnail). It will search more sites as I add them. 
@@ -26,7 +26,16 @@ Features include;
 * When downloading book information, authors and titles are converted to proper case. e.g. "The murder on the links" becomes "The Murder on the Links"
 * Using ISBN or Barcode scanning will also download a thumbnail (if available)
 
-New in v3.0
+*New in v3.1*
+* The audiobook checkbox has been replaced with a format selector (inc. paperback, hardcover, companion etc)
+* When adding books the current bookshelf will be selected as the default bookshelf
+* Genre/Subject and Description fields have been added (Requested by Tosh) and will automatically populate based on Google Books and Amazon information
+* The save button will always be visible on the edit book screen
+* Searching for a single space will clear the search results page
+* The Date Picker will now appear in a popup in order to save space on the screen (Requested by several people)
+* To improve speed when sorting by title, the titles will be broken up by the first character. Remember prefixes such as "the" and "a" are listed after the title, e.g. "The Trigger" becomes "Trigger, The"
+
+*New in v3.0*
 * Added app2sd support (2.2 users only)
 * You can now assign books to multiple bookshelves (requested by many people)
 * A .nomedia file will be automatically created which will stop the thumbnails showing up in the gallery (thanks Brandon)
@@ -34,7 +43,7 @@ New in v3.0
 * The export file is now formatted correctly (.csv) (thanks glohr)
 * You will be prompted to backup your books on a regular basis 
 
-New in v2.9
+*New in v2.9*
 Tip: If you long click on a book title on the main list you can delete it
 Tip: If you want to see all books, change the bookshelf to "All Books"
 Tip: You can find the correct barcode for many modern paperbacks on the inside cover
@@ -42,7 +51,7 @@ Tip: You can find the correct barcode for many modern paperbacks on the inside c
 * If you long click on the (?) thumbnail you can now select a new thumbnail from the gallery (requested by Giovanni)
 * Bookshelves, loaned books and anthology titles will now import correctly
 
-New in v2.8
+*New in v2.8*
 Don't forget you can hide any of the new fields that you do not want to see. 
 * Fixed several crashing defects when adding books
 * Added Autocompleting Location Field (For Cam)
@@ -54,19 +63,19 @@ Don't forget you can hide any of the new fields that you do not want to see.
 * Fixed Import Crashes (Thanks Roydalg) 
 * Fixed several defects for Android 1.6 users - I do not have a 1.6 device to test on so please let me know if you discover any errors
 
-New in v2.7
+*New in v2.7*
 * Minor enhancements
 * Online help has been written
 * Thumbnails can now be hidden just like any other field (Thanks Martin)
 * You can also rotate thumbnails; useful for thumbnails taken with the camera
 * Bookshelves will appear in the menu immediately (Thanks Martin/Julia)
 
-New in v2.6
+*New in v2.6*
 * There is now support to record books as anthologies and it's titles.
 * There is experimental support to automatically populate the anthology titles
 * You can now take photos for the book cover (long click on the thumbnail in edit)
 
-New in v2.5
+*New in v2.5*
 * There is a new Admin option (Field Visibility) to hide unused fields
 * "All Books" should now be saved as a bookshelf preference correctly
 * When adding books the bookshelf will default to your currently selected bookshelf (Thanks Martin)

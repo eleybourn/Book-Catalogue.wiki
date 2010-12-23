@@ -8,7 +8,7 @@ h2. Home Screen
 
 -- screenshot --
 
-The bulk of this screen lists your entire book collection. By default your books will be sorted by Author. If you click on the !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_dropdown.png! icon it will expand to display all books for that author. You can change the sort order by selecting [[http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_sortby.png]] from the menu, which will provide 4 options; sort by author, title, series and loaned. 
+The bulk of this screen lists your entire book collection. By default your books will be sorted by Author. If you click on the !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_dropdown.png! icon it will expand to display all books for that author. You can change the sort order by selecting [[https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_sortby.png]] from the menu, which will provide 4 options; sort by author, title, series and loaned. 
 
 !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_sortby.png!
 

@@ -8,13 +8,13 @@ h2. Home Screen
 
 [[https://github.com/eleybourn/Book-Catalogue/raw/master/marketplace_info/screenshot%201.png]] [[https://github.com/eleybourn/Book-Catalogue/raw/master/marketplace_info/screenshot%202.png]]
 
-The bulk of this screen lists your entire book collection. By default your books will be sorted by Author. If you click on the !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_dropdown.png! icon it will expand to display all books for that author. You can change the sort order by selecting [[https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_sortby.png]] from the menu, which will provide 4 options; sort by author, title, series and loaned. 
+The bulk of this screen lists your entire book collection. By default your books will be sorted by Author (last name). If you click on the !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_dropdown.png! icon it will expand to display all books for that author. You can change the sort order by selecting [[https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_sortby.png]] from the menu, which will provide 6 options; sort by author, title, series, genre, loaned and read/unread. 
 
 !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_sortby.png!
 
 When you quit, Book Catalogue will remember all your current settings, including how it is sorted, current bookshelf, and which book you are focused on. 
 
-Other display options under menu include !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_expand.png! which will expand all authors (or series / loans depending on your sort setting). This option is not available when sorting by title.
+Other display options under menu include !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_expand.png! and !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_collapse.png! which will expand or collapse all authors (or series, loans, etc depending on your sort setting). 
 
 If you long click on a book title (not author name) it will bring up a context menu which will allow you to delete a book or open/edit a book at a specific tab.
 
@@ -28,16 +28,17 @@ There is a special bookshelf called "All Books" which allows you to display all 
 
 h2. Adding Books
 
-From the menu you can choose to add a book in one of three methods. 
+From the menu you can choose to add a book in one of four methods. 
 1. By Barcode !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addbarcode.png!
 2. By ISBN !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addisbn.png!
-3. Manually !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addbook.png!
+3. By Author Name and Title !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addname.png!
+4. Manually !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addbook.png!
 
 h3. Adding Books by Barcode
 
 You must have the "zxing":market://details?id=com.google.zxing.client.android barcode scanner installed to use this function. 
 
--screenshot--
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_barcode.png!
 
 If you point the camera at the barcode (ISBN) on the back of the book it will scan and start searching the Internet to try and automatically populate the fields. Please be aware that there is also a situation where the barcode is an older UPC number, in this case while it looks like an ISBN it is not. You will most often find these in older trade/pulp books. Another clue for these is if they have a barcode on the inside cover. The inside barcode is the the isbn barcode and will scan/search correctly. 
 
@@ -46,6 +47,14 @@ That is actually a rather large issue with ISBN's. For full info have a read of 
 h3. Adding Books by ISBN
 
 Books published in the 70's and early 80's may have an ISBN but not a barcode. In this situation you can type in the ISBN from the back of the book and it will, once again, search the internet for information regarding the book. ISBN's can either be a 13 digit ISBN or a 10 digit ISBN, where only the first three and last characters are different. In this situation both are correct and will return the correct search. 
+
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_addisbn.png!
+
+h3. Adding Books by Author Name and Title
+
+If there is not an ISBN or the ISBN is not finding any details, you can always search by using the Author name and book title. This is not as accurate as using the ISBN, but can provide more information. 
+
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_addname.png!
 
 h3. Adding Books Manually
 
@@ -68,8 +77,9 @@ h3. Editing Books - Edit Book
 This is the same screen as "add book". The only difference is the "Anthology" checkbox; which will activate/deactivate the anthology tab. You also have more options to modify the book thumbnail. If you long hold on the thumbnail you will get a menu with three options. 
 
 1. "Delete Thumbnail" will remove the saved thumbnail from the database. This is useful if the wrong thumbnail was automatically downloaded. 
-2. "Add Thumbnail from Camera" allows you to take a photo of the book cover to use as a thumbnail. It assumes the book is in portrait orientation. Which brings us to...
-3. "Rotate Thumbnail" if the book cover is in the wrong orientation this will rotate the cover 90 degrees clockwise. You may need to do this several times to get it to the correct orientation.
+2. "Add Thumbnail from Gallery" allows you to use a photo from your gallery as the book thumbnail.
+3. "Add Thumbnail from Camera" allows you to take a photo of the book cover to use as a thumbnail. It assumes the book is in portrait orientation. Which brings us to...
+4. "Rotate Thumbnail" if the book cover is in the wrong orientation this will rotate the cover 90 degrees clockwise. You may need to do this several times to get it to the correct orientation.
 
 h3. Editing Books - Your Comments
 
@@ -109,7 +119,7 @@ In the main menu (on the book list screen) you can select !https://github.com/el
 
 h3. Administration
 
-There are 5 links on the Administration page; Manage Bookshelves, Manage Field Visibility, Export Books, Import Books, Update Thumbnails. 
+There are 5 links on the Administration page; Manage Bookshelves, Manage Field Visibility, Export Books, Import Books, and Automatically Update Fields and Thumbnails. 
 
 !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_admin.png!
 
@@ -125,7 +135,7 @@ As more and more people have requested fields it the screen became full of field
 
 h4. Export Books
 
-You can export your complete collection to a csv file on the sdcard. This will create a file called bookCatalogue/export.tab which can be loaded and manipulated in excel. The thumbnails are stored in the same location.
+You can export your complete collection to a csv file on the sdcard. This will create a file called bookCatalogue/export.csv which can be loaded and manipulated in excel. The thumbnails are stored in the same location.
 
 h4. Import Books
 
@@ -135,7 +145,7 @@ Be warned: If the id in the import file is the same as an existing id, importing
 
 h4. Update Thumbnails
 
-This will search the internet for thumbnails of any of your books with an ISBN. You can search for thumbnails for all books, or only books without a current thumbnail. Be warned: this function can take a long time.
+This will search the internet for thumbnails of any of your books as well as attempting to populate certain empty fields (such as genre and description). You can search for thumbnails for all books, or only books without a current thumbnail. Be warned: this function can take a long time.
 
 h3. Donate
 

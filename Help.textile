@@ -10,28 +10,28 @@ h2. Home Screen
 
 The bulk of this screen lists your entire book collection. By default your books will be sorted by Author. If you click on the !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_dropdown.png! icon it will expand to display all books for that author. You can change the sort order by selecting [[https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_sortby.png]] from the menu, which will provide 4 options; sort by author, title, series and loaned. 
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_sortby.png!
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_sortby.png!
 
 When you quit, Book Catalogue will remember all your current settings, including how it is sorted, current bookshelf, and which book you are focused on. 
 
-Other display options under menu include !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_expand.png! which will expand all authors (or series / loans depending on your sort setting). This option is not available when sorting by title.
+Other display options under menu include !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_expand.png! which will expand all authors (or series / loans depending on your sort setting). This option is not available when sorting by title.
 
 If you long click on a book title (not author name) it will bring up a context menu which will allow you to delete a book or open/edit a book at a specific tab.
 
 h2. Bookshelves
 
-At the top of the main screen is the bookshelf selector. !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_bookshelf.png! This will tell you which bookshelf you are currently viewing and, if you click on it, allow you to change the current bookshelf. 
+At the top of the main screen is the bookshelf selector. !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_bookshelf.png! This will tell you which bookshelf you are currently viewing and, if you click on it, allow you to change the current bookshelf. 
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_bookshelf.png! 
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_bookshelf.png! 
 
 There is a special bookshelf called "All Books" which allows you to display all books in the database regardless of the bookshelf they are in. 
 
 h2. Adding Books
 
 From the menu you can choose to add a book in one of three methods. 
-1. By Barcode !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addbarcode.png!
-2. By ISBN !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addisbn.png!
-3. Manually !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addbook.png!
+1. By Barcode !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addbarcode.png!
+2. By ISBN !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addisbn.png!
+3. Manually !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addbook.png!
 
 h3. Adding Books by Barcode
 
@@ -51,17 +51,17 @@ h3. Adding Books Manually
 
 If you have a book without a barcode or ISBN or a book that is not available in Google Books or Amazon than you will need to add the book manually. Fill in as many fields as appropriate. The fields on this page will be pre-populated if you have successfully added a book via barcode or ISBN.
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_addbook.png!
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_addbook.png!
 
 Note: depending on which field you have set to be visible (see Field Visibility under Administration) you will see different fields to this screenshot.
 
-The Author, Series and Publisher fields will try and suggest options based on existing books. Once complete, click on the !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_addbook.png! button at the bottom of the screen. This will automatically refresh the screen adding additional tabs to the top and allowing you to fill in more details. 
+The Author, Series and Publisher fields will try and suggest options based on existing books. Once complete, click on the !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_addbook.png! button at the bottom of the screen. This will automatically refresh the screen adding additional tabs to the top and allowing you to fill in more details. 
 
 h2. Editing Books
 
 There are up to 4 tabs available when editing a book. Book Details, Your Comments, Loan Book and Anthology Titles. 
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_editbook_tabs.png!
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_editbook_tabs.png!
 
 h3. Editing Books - Edit Book
 
@@ -73,45 +73,45 @@ This is the same screen as "add book". The only difference is the "Anthology" ch
 
 h3. Editing Books - Your Comments
 
-This tab is to enter any personal information regarding this book; these are fields such as have you read the book, your rating, any notes, is your copy signed, etc. Press !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_savebook.png! to save your changes
+This tab is to enter any personal information regarding this book; these are fields such as have you read the book, your rating, any notes, is your copy signed, etc. Press !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_savebook.png! to save your changes
 
 h3. Editing Books - Loan Book
 
 This screen allows you to record who you have loaned a book to. This, in combination with "Sort by Loan" is useful to keep track of people who have your books. The Name field will try and suggest people based on existing your contact list.
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_loan.png!
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_loan.png!
 
 Once a book has been returned you simply press the "Returned" button to mark it as returned
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_loanreturn.png!
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_loanreturn.png!
 
 h3. Editing Books - Anthology Titles
 
 If your book is an anthology of stories, this will let you store the titles of each story in the book. 
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_anthology.png!
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_anthology.png!
 
 Select the checkbox at top of the screen is all of the stories in the anthology are written by the primary author. This will save space on the screen and remove the author field from the add section below. You can add as many titles as you want by typing them in the boxes at the bottom of the screen. 
 
-Each new title will appear at the bottom of the list, though using the !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_anthology.png! buttons you can move a title up or down in the list. If you want to edit a title, just click on it and it will appear in the fields at the bottom, and the "Add" button will change to a "Save" button. To delete a title, just long click on it and a context menu will appear with the delete option. 
+Each new title will appear at the bottom of the list, though using the !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_anthology.png! buttons you can move a title up or down in the list. If you want to edit a title, just click on it and it will appear in the fields at the bottom, and the "Add" button will change to a "Save" button. To delete a title, just long click on it and a context menu will appear with the delete option. 
 
 There is an experimental function to try and automatically populate the anthology titles. Simply click on the menu button and the option will appear. 
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_anthology.png!
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_anthology.png!
 
 This will only work about 50% of the time, and may not be 100% correct in that case. If it finds any it will confirm the titles before they get saved into the database.
 
 h2. Help & Admin
 
-In the main menu (on the book list screen) you can select !http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_admin.png! to goto the administration screen. There are 4 tabs available Help (this information), Administration, Donate and About this App. 
+In the main menu (on the book list screen) you can select !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_admin.png! to goto the administration screen. There are 4 tabs available Help (this information), Administration, Donate and About this App. 
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_admintabs.png!
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_widget_admintabs.png!
 
 h3. Administration
 
 There are 5 links on the Administration page; Manage Bookshelves, Manage Field Visibility, Export Books, Import Books, Update Thumbnails. 
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_admin.png!
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_admin.png!
 
 h4. Manage Bookshelves
 
@@ -121,7 +121,7 @@ h4. Manage Field Visibility
 
 As more and more people have requested fields it the screen became full of fields that many people weren't using. Unchecking a field allows you to hide it from the list and edit screen. This also includes the cover thumbnail.
 
-!http://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_visbility.png!
+!https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_visbility.png!
 
 h4. Export Books
 

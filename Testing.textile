@@ -11,6 +11,7 @@ Load emulator with existing data (at least one book)
 # Menu: "Field Visibility"
 # Button: "Date Published"
 # Key: Back
+# Edit a book note and include the text: '$5,","","' (to try to confuse import parser)
 # Export Books
 # Key: Back
 # Delete any book (from long click)
@@ -38,7 +39,10 @@ Load emulator with existing data (at least one book)
 # Link: Edit Book
 # Verify AutoComplete Author, Series, Publisher
 # Add Thumb by Camera11. Add Thumb by Gallery
-# Rotate Thumb
+# Rotate Thumb Clockwise
+# Rotate Thumb Anti-Clockwise
+# Rotate Thumb 180
+# Zoom Thumb
 # Delete Thumb
 # Change bookshelf
 # Save Book (back to list)

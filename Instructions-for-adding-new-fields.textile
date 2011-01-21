@@ -1,0 +1,44 @@
+**CatalogueDBAdapter**
+# Add to CREATE
+# Add to onUpgrade
+# Add to exportBooks
+# Add to fetchAllBooks
+# Add to fetchAllBooksByAuthor
+# Add to fetchAllBooksByLoan
+# Add to fetchAllBooksBySeries
+# Add to fetchBook
+# Add to fetchBookByISBN
+# fetchBookByISBNOrCombo
+# Add to searchBooks
+# Add to createBook
+# Add to updateBook
+
+**edit_book / edit_book_notes.xml**
+# Update edit_book.xml
+
+**BookEditFields / BookEditNotes / BookEditAnthology**
+# Add private class variable
+# Add to onCreate
+# Update populateFields (from database)
+# Update populateFields (from variable / activity - Fields only)
+# Update saveState
+
+**BookISBNSearch**
+# Update comment in go
+# Update searchGoogle
+# Update searchAmazon
+
+**SearchAmazonHandler**
+# Create public class variable
+# update GetBook
+
+**SearchGoogleBooksEntryHandler**
+# Create public class variable
+# update GetBook
+
+**FieldVisibility**
+# Add to setupFields (fields, fieldRs and compulsary)
+
+**AdminstrationFunctions**
+# Add to exportData (title and rows)
+# Add to ImportData

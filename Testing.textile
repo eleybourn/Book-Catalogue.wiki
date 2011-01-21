@@ -27,7 +27,7 @@ Load emulator with existing data (at least one book)
 # Link: "Source Code"
 # Link: "Contact"
 
-Create Book
+**Create Book**
 # Menu: Add Book
 # Fill in all details (Isaac Asimov, I Robot)
 # Button: "Add Book"
@@ -69,7 +69,7 @@ Create Book
 # Sort by Read
 # Sort by Author
 
-ISBN Book
+**ISBN Book**
 # Menu: Add Book by ISBN
 # Add 0586 057 242
 # Set Anthology = true
@@ -83,12 +83,12 @@ ISBN Book
 # Edit Title #1
 # Delete title
 
-Name Book
+**Name Book**
 # Menu: Add Book by Name
 # Add Terry Pratchett, Nation
 # Button: Add Book
 # Button: Save Book
 
-Fresh Start
+**Fresh Start**
 # Restart and wipe
 # Do ISBN Book

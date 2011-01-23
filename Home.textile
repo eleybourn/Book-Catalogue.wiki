@@ -26,7 +26,7 @@ This is a simple book catalogue application, to store a list of your books. Book
 * When downloading book information, authors and titles are converted to proper case. e.g. "The murder on the links" becomes "The Murder on the Links"
 * Using ISBN or Barcode scanning will also download a thumbnail (if available)
 
-New in v3.2
+*New in v3.2*
 * Books can now be automatically added by searching for the author name and book title
 * Updating thumbnails, genre and description fields will also search by author name and title is the isbn does not exist
 * Expand/Collapse all bug fixed
@@ -86,30 +86,30 @@ Don't forget you can hide any of the new fields that you do not want to see.
 * "All Books" should now be saved as a bookshelf preference correctly
 * When adding books the bookshelf will default to your currently selected bookshelf (Thanks Martin)
 
-New in v2.4.2
+*New in v2.4.2*
 * You can now delete individual thumbnails by holding on the image and selecting delete.
 
-New in v2.4
+*New in v2.4*
 * Adding books will now (finally) search Amazon
 * A field for list price has been included (Requested by Brenda)
 * You can bulk update the thumbnails for all books with ISBN's from the Admin page
 
-New in v2.3
+*New in v2.3*
 * The book thumbnail now appears in the list view
 * Emailing the developer now works from the admin page
 * The Change Bookshelf option is now more obvious (Thanks Mike)
 * The exports have been renamed to csv, use the correct published date and are now unicode safe (Thanks Mike)
 
-New in v2.2
+*New in v2.2*
 * There are two additional sort functions, by series and by loaned (Request from N4ppy)
 * Your bookshelf and current location will be saved when you exit (Feedback from Martin)
 * Minor interface improvements when sorting by title 
 
-New in v2.1
+*New in v2.1*
 * Your sort order will be automatically saved when to close the application (Requested by Martin)
 * There is a new "about this app" view available from the administration tabs (Also from Martin)
 
-New in v2.0
+*New in v2.0*
 * There is a new tabbed "edit" interface to simplify editing books. 
 * The new comments tab also includes a notes field where you can add personal notes for any book (Requested by Luke).
 * The new loaned books tab allows you to record books loaned to friends. This will lookup your phone contacts to pre-populate the list (Requested by Luke)
@@ -117,38 +117,38 @@ New in v2.0
 * After adding a book, the main view will now scroll to a appropriate location. 
 * Searching has been made significantly faster.
 
-New in v1.10
+*New in v1.10*
 * Fixed a crash on the phone (SQL Exception) 
 
-New in v1.09
+*New in v1.09*
 * Amazon unfortunately doesn’t allow using their web services (search) on any 
   mobile devices, so this has been disabled until I can come up with a work-around.
 
-New in v1.08
+*New in v1.08*
 * Add by ISBN will now search Amazon as well as Google Books (thanks Sue)
 * The series field will attempt to guess the value based on Amazon data 
 * Fixed an issue for books where the date of publication is just a year
 
-New in v1.07
+*New in v1.07*
 * Fixes a crash if zxing (barcode scanner) if not installed (as found by Jesse)
 * Adds a book count number to the main page (as requested by Keridel)
 * The administration page now has a paypal donation link. Please use :-)
 
-New in v1.06
+*New in v1.06*
 * Import / Export and Manage Bookshelves have been moved to an admin page.
 * Bug fixes in the Sort by Title view
 * The options menu has been enhanced
 
-New in v1.04
+*New in v1.04*
 * There is now an option in the main menu to export all data to the SDCard. This will be saved as a tab separated file in the bookCatalogue directory.
 * There is now an option in the main menu to import data from the SDCard. The import function, expects a file in the same format, location and name as the export function created. 
 * Improvements have been made to the search results screen to make it more  obvious
 
-New in v1.03
+*New in v1.03*
 * Authors like "Marianne De Pierres" and "Ursula Le Guin" are now listed correctly. They will list as;
 	De Pierres, Marianne
 	Le Guin, Ursula
 
-New in v1.02
+*New in v1.02*
 * The, An, and A should be listed after the title. e.g. "The Trigger" becomes "Trigger, The"
 * Books lists should sort by Series, Series #, then Author (or Title)

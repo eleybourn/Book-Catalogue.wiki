@@ -1,0 +1,44 @@
+# To Do (In No Particular Order)
+
+## New Fields
+
+* Language ([112](https://github.com/eleybourn/Book-Catalogue/issues#issue/112))
+* Date Loaned ([115](https://github.com/eleybourn/Book-Catalogue/issues#issue/115))
+* Date to Return ([148](https://github.com/eleybourn/Book-Catalogue/issues#issue/148))
+* Date Purchased ([113](https://github.com/eleybourn/Book-Catalogue/issues#issue/113))
+* Maxi/Meta/Multi Series ([105](https://github.com/eleybourn/Book-Catalogue/issues#issue/105), [101](https://github.com/eleybourn/Book-Catalogue/issues#issue/101))
+* Series name & no for anthologies ([106](https://github.com/eleybourn/Book-Catalogue/issues#issue/106))
+Some of these really foreshadowed improved features eg. Loan and return stuff could be enhanced and # of copies presupposes a solution to duplicate management.
+
+But I wonder if there is any value in considering allowing the user to add fields at runtime (see below).
+
+## Features
+
+* Expanded 'Loan' system (integration with mail, calendar, auto-sending reminders etc)
+* Multiple Authors and Author Aliases ([8](https://github.com/eleybourn/Book-Catalogue/issues#issue/8), [7](https://github.com/eleybourn/Book-Catalogue/issues#issue/7))
+* Bulk operations (bulk assign bookshelf, bulk change author); search and replace ([126](https://github.com/eleybourn/Book-Catalogue/issues#issue/126), [90](https://github.com/eleybourn/Book-Catalogue/issues#issue/90))
+* Duplicate books ([104](https://github.com/eleybourn/Book-Catalogue/issues#issue/104), [169](https://github.com/eleybourn/Book-Catalogue/issues#issue/169))
+* Book details view as a way of browsing. ([170](https://github.com/eleybourn/Book-Catalogue/issues#issue/170))
+* Bulk Import : scan or ISBN ([89](https://github.com/eleybourn/Book-Catalogue/issues#issue/89))
+* LCCN Import ([67](https://github.com/eleybourn/Book-Catalogue/issues#issue/67))
+* ASIN import (this is Amazon-specific and they have differenT ASINs across amazon sites. Seems dubious).([165]((https://github.com/eleybourn/Book-Catalogue/issues#issue/165))
+* Clear DB ([147](https://github.com/eleybourn/Book-Catalogue/issues#issue/147))
+* Search local DB ([133](https://github.com/eleybourn/Book-Catalogue/issues#issue/133))
+* Custom fields displayed in catalogue ([97](https://github.com/eleybourn/Book-Catalogue/issues#issue/97), [4](https://github.com/eleybourn/Book-Catalogue/issues#issue/4), [171](https://github.com/eleybourn/Book-Catalogue/issues#issue/171))
+* Cover edit/crop ([75](https://github.com/eleybourn/Book-Catalogue/issues#issue/75))
+* Clean up series name display ([158](https://github.com/eleybourn/Book-Catalogue/issues#issue/158))
+
+## Integration
+
+* Library Thing ([116](https://github.com/eleybourn/Book-Catalogue/issues#issue/116))
+* Google Books ([149](https://github.com/eleybourn/Book-Catalogue/issues#issue/149))
+* Google Docs ([38](https://github.com/eleybourn/Book-Catalogue/issues#issue/38))
+* GoodReads ([156](https://github.com/eleybourn/Book-Catalogue/issues#issue/156))
+* Email ([37](https://github.com/eleybourn/Book-Catalogue/issues#issue/37))
+
+## More Research
+
+* Get Series numbers ([9](https://github.com/eleybourn/Book-Catalogue/issues#issue/9))
+* Fill in series ([24](https://github.com/eleybourn/Book-Catalogue/issues#issue/24))
+* CD and DVD support ([68](https://github.com/eleybourn/Book-Catalogue/issues#issue/68))
+

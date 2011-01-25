@@ -2,6 +2,8 @@
 
 ## New Fields
 
+See [Instructions for adding new fields](https://github.com/eleybourn/Book-Catalogue/wiki/Instructions-for-adding-new-fields).
+
 * Language ([112](https://github.com/eleybourn/Book-Catalogue/issues#issue/112))
 * Date Loaned ([115](https://github.com/eleybourn/Book-Catalogue/issues#issue/115))
 * Date to Return ([148](https://github.com/eleybourn/Book-Catalogue/issues#issue/148))

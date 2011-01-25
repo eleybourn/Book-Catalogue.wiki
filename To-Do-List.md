@@ -8,6 +8,7 @@
 * Date Purchased ([113](https://github.com/eleybourn/Book-Catalogue/issues#issue/113))
 * Maxi/Meta/Multi Series ([105](https://github.com/eleybourn/Book-Catalogue/issues#issue/105), [101](https://github.com/eleybourn/Book-Catalogue/issues#issue/101))
 * Series name & no for anthologies ([106](https://github.com/eleybourn/Book-Catalogue/issues#issue/106))
+
 Some of these really foreshadowed improved features eg. Loan and return stuff could be enhanced and # of copies presupposes a solution to duplicate management.
 
 But I wonder if there is any value in considering allowing the user to add fields at runtime (see below).

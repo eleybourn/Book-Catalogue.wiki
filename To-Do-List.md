@@ -45,9 +45,8 @@ But I wonder if there is any value in considering allowing the user to add field
 * GoodReads ([156](https://github.com/eleybourn/Book-Catalogue/issues#issue/156))
 * Email ([37](https://github.com/eleybourn/Book-Catalogue/issues#issue/37))
 
-## More Research
+## More Research Needed
 
 * Get Series numbers ([9](https://github.com/eleybourn/Book-Catalogue/issues#issue/9))
 * Fill in series ([24](https://github.com/eleybourn/Book-Catalogue/issues#issue/24))
 * CD and DVD support ([68](https://github.com/eleybourn/Book-Catalogue/issues#issue/68))
-

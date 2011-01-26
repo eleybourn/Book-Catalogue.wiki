@@ -48,9 +48,9 @@ Use a separate view dialog and treat the editor as a popup dialog; you then cant
 
 Track all field changes and prevent leaving the edit dialog if a field has been changed. Much like the standard 'Document has been changed...' dialogs.
 
-#1 is probably my preferred
+Number 1 is probably my preferred
 
-#2 may work, but I am not sure how to track field changes. Any suggestion as to the best way would be good.
+Number 2 may work, but I am not sure how to track field changes. Any suggestion as to the best way would be good.
 
 ## eleybourn
 You've actually raised a current issue with the software. If you are in the edit tab, make a change and then goto the "your comments" or "loan book" tab it will lose your changes.

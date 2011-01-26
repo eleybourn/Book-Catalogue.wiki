@@ -27,7 +27,7 @@ But I wonder if there is any value in considering allowing the user to add field
 * ASIN import (this is Amazon-specific and they have differenT ASINs across amazon sites. Seems dubious).([165]((https://github.com/eleybourn/Book-Catalogue/issues#issue/165))
 * Clear DB ([147](https://github.com/eleybourn/Book-Catalogue/issues#issue/147))
 * Search local DB ([133](https://github.com/eleybourn/Book-Catalogue/issues#issue/133))
-* Custom fields displayed in catalogue ([97](https://github.com/eleybourn/Book-Catalogue/issues#issue/97), [4](https://github.com/eleybourn/Book-Catalogue/issues#issue/4), [171](https://github.com/eleybourn/Book-Catalogue/issues#issue/171))
+* Custom fields displayed in catalogue ([97](https://github.com/eleybourn/Book-Catalogue/issues#issue/97), [4](https://github.com/eleybourn/Book-Catalogue/issues#issue/4), [Discussion Page](https://github.com/eleybourn/Book-Catalogue/wiki/Discussion---Book-Details-View))
 * Cover edit/crop ([75](https://github.com/eleybourn/Book-Catalogue/issues#issue/75))
 * Clean up series name display ([158](https://github.com/eleybourn/Book-Catalogue/issues#issue/158))
 

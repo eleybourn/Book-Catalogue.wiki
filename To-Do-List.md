@@ -31,6 +31,12 @@ But I wonder if there is any value in considering allowing the user to add field
 * Cover edit/crop ([75](https://github.com/eleybourn/Book-Catalogue/issues#issue/75))
 * Clean up series name display ([158](https://github.com/eleybourn/Book-Catalogue/issues#issue/158))
 
+## UI/Theme Updates
+
+* as the catalogue grows the 'Browse by Author' is going to become too big ([4](https://github.com/eleybourn/Book-Catalogue/issues#issue/4))
+* Hiding/showing covers in list vs. details would be a good option ([4](https://github.com/eleybourn/Book-Catalogue/issues#issue/4))
+ 
+
 ## Integration
 
 * Library Thing ([116](https://github.com/eleybourn/Book-Catalogue/issues#issue/116))

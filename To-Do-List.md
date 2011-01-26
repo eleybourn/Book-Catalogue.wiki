@@ -20,7 +20,7 @@ But I wonder if there is any value in considering allowing the user to add field
 * Expanded 'Loan' system (integration with mail, calendar, auto-sending reminders etc)
 * Multiple Authors and Author Aliases ([8](https://github.com/eleybourn/Book-Catalogue/issues#issue/8), [7](https://github.com/eleybourn/Book-Catalogue/issues#issue/7))
 * Bulk operations (bulk assign bookshelf, bulk change author); search and replace ([126](https://github.com/eleybourn/Book-Catalogue/issues#issue/126), [90](https://github.com/eleybourn/Book-Catalogue/issues#issue/90))
-* Duplicate books ([104](https://github.com/eleybourn/Book-Catalogue/issues#issue/104), [169](https://github.com/eleybourn/Book-Catalogue/issues#issue/169))
+* Duplicate books ([104](https://github.com/eleybourn/Book-Catalogue/issues#issue/104), [Discussion Page](https://github.com/eleybourn/Book-Catalogue/wiki/Discussion:-Duplicate-books))
 * Book details view as a way of browsing. ([Discussion Page](https://github.com/eleybourn/Book-Catalogue/wiki/Discussion---Book-Details-View))
 * Bulk Import : scan or ISBN ([89](https://github.com/eleybourn/Book-Catalogue/issues#issue/89))
 * LCCN Import ([67](https://github.com/eleybourn/Book-Catalogue/issues#issue/67))

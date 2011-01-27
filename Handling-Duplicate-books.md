@@ -1,18 +1,28 @@
 #Plan (Evolving, Based on discussion)
+<ul>
+<li>Modify existing code that ignores duplicate books when adding to say "A book with this ISBN or title/author is already recorded. Dou you want to add a duplicate?"
 
-- Modify existing code that ignores duplicate books when adding to say "A book with this ISBN or title/author is already recorded. Dou you want to add a duplicate?"
+<li>If the answer is 'yes', then present the 'Add' screen.
 
-- If the answer is 'yes', then present the 'Add' screen.
+<li>The user could use the "Notes" area to record distinctive features of the book ("torn cover", "blood stains" etc)
 
-- The user could use the "Notes" area to record distinctive features of the book ("torn cover", "blood stains" etc)
+<li>When showing book details, have a read only field showing # of copies IF there are more than 1. Otherwise don't even show the field.
 
-- When showing book details, have a read only field showing # of copies IF there are more than 1. Otherwise don't even show the field.
+<li>modify Import code (see below)
+</ul>
 
-- modify Import code: currently it looks for ISBN (or title/author if ISBN blank). If it finds a book, it updates. The logic should be:
+##Export/Import
+
+Export is fine; it will export and ID for each which means more than one record will be imported/updated.
+
+Import is fine for records with IDs. Records without IDs are more problematic. 
+
+Import looks for ISBN (or title/author if ISBN blank). If it finds a book, it updates. The new logic should be:
 <ul>
 <li>If there is am ID, kist update
 <li>If no ID, .... thinking ....
 </ul>
+
 
 #Discussion
 

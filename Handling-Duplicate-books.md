@@ -1,4 +1,4 @@
-#Plan (Evolving, Based on discussion)
+##Plan (Evolving, Based on discussion)
 <ul>
 <li>Modify existing code that ignores duplicate books when adding to say "A book with this ISBN or title/author is already recorded. Dou you want to add a duplicate?"
 

@@ -1,3 +1,21 @@
+#Plan (Evolving, Based on discussion)
+
+- Modify existing code that ignores duplicate books when adding to say "A book with this ISBN or title/author is already recorded. Dou you want to add a duplicate?"
+
+- If the answer is 'yes', then present the 'Add' screen.
+
+- The user could use the "Notes" area to record distinctive features of the book ("torn cover", "blood stains" etc)
+
+- When showing book details, have a read only field showing # of copies IF there are more than 1. Otherwise don't even show the field.
+
+- modify Import code: currently it looks for ISBN (or title/author if ISBN blank). If it finds a book, it updates. The logic should be:
+<ul>
+<li>If there is am ID, kist update
+<li>If no ID, .... thinking ....
+</ul>
+
+#Discussion
+
 ## Grunthos
 
 I have several books with more than one copy, but the same ISBN. There seem to be two solutions to this:
@@ -29,3 +47,6 @@ Minor aside: any idea why Issue 169 & 170 never appear in my list of open issues
 
 ## eleybourn
 Sorry, I meant the copy number should be unchangable. If they are stored as separate books in the database you should be able to manage/edit each of them completely independently. And I have no idea why you wouldn't be able to see issue 169/170 in your list.
+
+## Grunthos
+Not sure about this; if it is fixed, and they lose book '1', having copy '2' will be confusing. I think I'd vote for a combination of using Notes and having the system show '2 copies available'...or something like that.

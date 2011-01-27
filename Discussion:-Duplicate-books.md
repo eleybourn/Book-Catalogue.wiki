@@ -19,10 +19,9 @@ Import is fine for records with IDs. Records without IDs are more problematic.
 
 Import looks for ISBN (or title/author if ISBN blank). If it finds a book, it updates. The new logic should be:
 <ul>
-<li>If there is am ID, kist update
-<li>If no ID, .... thinking ....
+<li>If there is an ID, just update
+<li>If no ID, .... thinking .... maybe add if no record *exactly* matches?
 </ul>
-
 
 #Discussion
 

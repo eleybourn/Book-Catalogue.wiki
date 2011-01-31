@@ -8,7 +8,7 @@ See [Instructions for adding new fields](https://github.com/eleybourn/Book-Catal
 * Date Loaned ([115](https://github.com/eleybourn/Book-Catalogue/issues#issue/115))
 * Date to Return ([148](https://github.com/eleybourn/Book-Catalogue/issues#issue/148))
 * Date Purchased ([113](https://github.com/eleybourn/Book-Catalogue/issues#issue/113))
-* Maxi/Meta/Multi Series ([105](https://github.com/eleybourn/Book-Catalogue/issues#issue/105), [101](https://github.com/eleybourn/Book-Catalogue/issues#issue/101))
+* Multi Series (and Maxi/Meta) ([105](https://github.com/eleybourn/Book-Catalogue/issues#issue/105), [101](https://github.com/eleybourn/Book-Catalogue/issues#issue/101)). Allowing multiple series per book seems the best solution.
 * Series name & no for anthologies ([106](https://github.com/eleybourn/Book-Catalogue/issues#issue/106))
 
 Some of these really foreshadowed improved features eg. Loan and return stuff could be enhanced and # of copies presupposes a solution to duplicate management.

@@ -39,7 +39,7 @@ But I wonder if there is any value in considering allowing the user to add field
 
 ## Integration
 
-* Library Thing ([116](https://github.com/eleybourn/Book-Catalogue/issues#issue/116))
+* Library Thing  ([Notes](https://github.com/eleybourn/Book-Catalogue/wiki/Library-Thing-Integration)) ([116](https://github.com/eleybourn/Book-Catalogue/issues#issue/116))
 * Google Books ([149](https://github.com/eleybourn/Book-Catalogue/issues#issue/149))
 * Google Docs ([38](https://github.com/eleybourn/Book-Catalogue/issues#issue/38))
 * GoodReads ([156](https://github.com/eleybourn/Book-Catalogue/issues#issue/156))

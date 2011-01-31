@@ -6,7 +6,7 @@ There have  been a few requests for new fields:
 - Date to return
 - Language
 - Date purchased
-- Maxi series (edit 21/1/2011) I think we should just allow multiple series per book as per LibraryThing
+- Maxi series (edit 31/1/2011) I think we should just allow multiple series per book as per LibraryThing
 - No of copies
 
 Some of these really foreshadowed improved features eg. Loan and return stuff could be enhanced and # of copies presupposes a solution to duplicate management.

@@ -7,18 +7,18 @@ Load emulator with existing data (at least one book)
 # Link: Manage Bookshelves
 # Add 3x Bookshelf
 # Delete Bookshelf
-# Key: Back
+
+# Menu: "Backup Database"
 # Menu: "Field Visibility"
 # Button: "Date Published"
-# Key: Back
+
 # Edit a book note and include the text: '$5,","","' (to try to confuse import parser)
 # Export Books
-# Key: Back
 # Delete any book (from long click)
 # Menu: Admin
 # Import Books
-# Key: Back
 # Verify that the deleted book has been restored
+
 # Menu: Admin
 # Tab: Donate
 # Button: "Amazon Wishlist"

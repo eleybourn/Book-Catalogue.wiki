@@ -31,18 +31,19 @@ Load emulator with existing data (at least one book)
 
 **Create Book**
 # Menu: Add Book
-# Fill in all details (Isaac Asimov, I Robot)
+# Add "Isaac Asimov" as a single author
+# Fill in all other details (Isaac Asimov, I Robot)
+# Assign to the two new bookshelves
 # Button: "Add Book"
 # Fill in all details ("Your Comments") + Read
-# Assign to the two new bookshelves
+# Click on the "Edit Book" tab without saving
+# Verify that the changes are retained 
 # Button: "Save Book"
 # Verify Listing in Main List (inc Read tick)
 # Link: Edit Book
 # Verify AutoComplete Author, Series, Publisher
-# Add Thumb by Camera11. Add Thumb by Gallery
-# Rotate Thumb Clockwise
-# Rotate Thumb Anti-Clockwise
-# Rotate Thumb 180
+# Add Thumb by Camera, Add Thumb by Gallery, Add thumb by Edition
+# Rotate Thumb Clockwise, Anti-Clockwise and 180
 # Zoom Thumb
 # Delete Thumb
 # Change bookshelf

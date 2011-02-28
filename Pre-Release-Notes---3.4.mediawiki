@@ -1,4 +1,5 @@
 ==Outstanding Issues==
+
 Issues will be crossed out as they are solved; they will be added here even if not reported elsewhere to help avoid duplication.
 
 # <del>All admin functions seem to work fine</del>
@@ -16,6 +17,7 @@ Issues will be crossed out as they are solved; they will be added here even if n
 # <del>Crash when searching if sorted by genre</del>
 
 ==Release Notes (Preliminary)==
+
 * The scanner and book search screens remain active after a book has been added or a search fails. It was viewed that this more closely represents the work-flow of people adding or scanning books.
 * Displays a progress dialog while searching for a book on the internet.
 * Adding by Amazon's ASIN is supported on the "Add by ISBN" page

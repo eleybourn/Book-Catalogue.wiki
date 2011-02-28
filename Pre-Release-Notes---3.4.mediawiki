@@ -20,7 +20,7 @@ Issues will be crossed out as they are solved; they will be added here even if n
 ==Discussion==
 
 ===Item 10===
-<blockquote>The text string when updating fields automatically should be explicit as to which fields will be updated, e.g. Author, series as well as genre, description and thumbnails.</blockquote>
+<blockquote><i>The text string when updating fields automatically should be explicit as to which fields will be updated, e.g. Author, series as well as genre, description and thumbnails.</i></blockquote>
 
 I suspect we may need to make this into an activity with checkboxes for all internet-sourced fields. The search code just grabs everything, but the results should then be filtered based on the user selections and applied.
 
@@ -33,7 +33,7 @@ This is probably worth doing before release...any thoughts?
 
 ===Item 11===
 
-<blockquote>I get a (correctly caught) null pointer exception when going from into the catalogue view. Line 1398 (BookCatalogue.java - my HEAD). Are those intents still being used?</blockquote>
+<blockquote><i>I get a (correctly caught) null pointer exception when going from into the catalogue view. Line 1398 (BookCatalogue.java - my HEAD). Are those intents still being used?</i></blockquote>
 
 Found it. Happend when cancelling out of editing an existing book. I believe it is fixed now.
 

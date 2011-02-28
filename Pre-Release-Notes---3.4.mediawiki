@@ -24,6 +24,7 @@ Issues will be crossed out as they are solved; they will be added here even if n
 
 I can not reproduce this in the current head of my repo...can you check and let me know if/how you can?
 
+Ah-hah. Found it. Happend editing an existing book, but works with new book...
 
 ==Release Notes (Preliminary)==
 

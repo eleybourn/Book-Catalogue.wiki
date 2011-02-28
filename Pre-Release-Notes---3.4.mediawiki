@@ -20,7 +20,7 @@ Issues will be crossed out as they are solved; they will be added here even if n
 
 ===Item 11===
 
-<quote>I get a (correctly caught) null pointer exception when going from into the catalogue view. Line 1398 (BookCatalogue.java - my HEAD). Are those intents still being used?</quote>
+<blockquote>I get a (correctly caught) null pointer exception when going from into the catalogue view. Line 1398 (BookCatalogue.java - my HEAD). Are those intents still being used?</blockquote>
 
 I can not reproduce this in the current head of my repo...can you check and let me know if/how you can?
 

@@ -8,7 +8,7 @@ See [Instructions for adding new fields](https://github.com/eleybourn/Book-Catal
 * Date Loaned ([115](https://github.com/eleybourn/Book-Catalogue/issues#issue/115))
 * Date to Return ([148](https://github.com/eleybourn/Book-Catalogue/issues#issue/148))
 * Date Purchased ([113](https://github.com/eleybourn/Book-Catalogue/issues#issue/113))
-* Multi Series (and Maxi/Meta) ([105](https://github.com/eleybourn/Book-Catalogue/issues#issue/105), [101](https://github.com/eleybourn/Book-Catalogue/issues#issue/101)). Allowing multiple series per book seems the best solution.
+* (Done in 3.4) Multi Series (and Maxi/Meta) ([105](https://github.com/eleybourn/Book-Catalogue/issues#issue/105), [101](https://github.com/eleybourn/Book-Catalogue/issues#issue/101)). Allowing multiple series per book seems the best solution.
 * Series name & no for anthologies ([106](https://github.com/eleybourn/Book-Catalogue/issues#issue/106))
 
 Some of these really foreshadowed improved features eg. Loan and return stuff could be enhanced and # of copies presupposes a solution to duplicate management.
@@ -18,10 +18,10 @@ But I wonder if there is any value in considering allowing the user to add field
 ## Features
 
 * Expanded 'Loan' system (integration with mail, calendar, auto-sending reminders etc)
-* Multiple Authors and Author Aliases ([8](https://github.com/eleybourn/Book-Catalogue/issues#issue/8), [7](https://github.com/eleybourn/Book-Catalogue/issues#issue/7))
-* Multiple Series per book (eg. Ringworld should be part of the Ringworld series as well as the Known Space series).
-* Bulk operations (bulk assign bookshelf, bulk change author); search and replace ([126](https://github.com/eleybourn/Book-Catalogue/issues#issue/126), [90](https://github.com/eleybourn/Book-Catalogue/issues#issue/90))
-* Duplicate books ([104](https://github.com/eleybourn/Book-Catalogue/issues#issue/104), [Discussion Page](https://github.com/eleybourn/Book-Catalogue/wiki/Discussion:-Duplicate-books))
+* Multiple Authors (Done in 3.4) and Author Aliases ([8](https://github.com/eleybourn/Book-Catalogue/issues#issue/8), [7](https://github.com/eleybourn/Book-Catalogue/issues#issue/7))
+* (Done in 3.4) Multiple Series per book (eg. Ringworld should be part of the Ringworld series as well as the Known Space series).
+* Bulk operations (bulk assign bookshelf, bulk change author (Done in 3.4)); search and replace ([126](https://github.com/eleybourn/Book-Catalogue/issues#issue/126), [90](https://github.com/eleybourn/Book-Catalogue/issues#issue/90))
+* (Done in 3.4) Duplicate books ([104](https://github.com/eleybourn/Book-Catalogue/issues#issue/104), [Discussion Page](https://github.com/eleybourn/Book-Catalogue/wiki/Discussion:-Duplicate-books))
 * Book details view as a way of browsing. ([Discussion Page](https://github.com/eleybourn/Book-Catalogue/wiki/Discussion---Book-Details-View))
 * Bulk Import : scan or ISBN ([89](https://github.com/eleybourn/Book-Catalogue/issues#issue/89))
 * LCCN Import ([67](https://github.com/eleybourn/Book-Catalogue/issues#issue/67))
@@ -30,7 +30,7 @@ But I wonder if there is any value in considering allowing the user to add field
 * Search local DB ([133](https://github.com/eleybourn/Book-Catalogue/issues#issue/133))
 * Custom fields displayed in catalogue ([97](https://github.com/eleybourn/Book-Catalogue/issues#issue/97), [4](https://github.com/eleybourn/Book-Catalogue/issues#issue/4), [Discussion Page](https://github.com/eleybourn/Book-Catalogue/wiki/Discussion:-Custom-Fields))
 * Cover edit/crop ([75](https://github.com/eleybourn/Book-Catalogue/issues#issue/75))
-* Clean up series name display ([158](https://github.com/eleybourn/Book-Catalogue/issues#issue/158))
+* (Done in 3.4) Clean up series name display ([158](https://github.com/eleybourn/Book-Catalogue/issues#issue/158))
 
 ## UI/Theme Updates
 
@@ -40,7 +40,7 @@ But I wonder if there is any value in considering allowing the user to add field
 
 ## Integration
 
-* Library Thing  ([Notes](https://github.com/eleybourn/Book-Catalogue/wiki/Library-Thing-Integration)) ([116](https://github.com/eleybourn/Book-Catalogue/issues#issue/116))
+* Library Thing (Lookup done in 3.4)  ([Notes](https://github.com/eleybourn/Book-Catalogue/wiki/Library-Thing-Integration)) ([116](https://github.com/eleybourn/Book-Catalogue/issues#issue/116))
 * Google Books ([149](https://github.com/eleybourn/Book-Catalogue/issues#issue/149))
 * Google Docs ([38](https://github.com/eleybourn/Book-Catalogue/issues#issue/38))
 * GoodReads ([156](https://github.com/eleybourn/Book-Catalogue/issues#issue/156))
@@ -48,7 +48,7 @@ But I wonder if there is any value in considering allowing the user to add field
 
 ## More Research Needed
 
-* Get Series numbers ([9](https://github.com/eleybourn/Book-Catalogue/issues#issue/9))
-* Fill in series ([24](https://github.com/eleybourn/Book-Catalogue/issues#issue/24))
+* (Lookup done in 3.4) Get Series numbers ([9](https://github.com/eleybourn/Book-Catalogue/issues#issue/9))
+* (Lookup done in 3.4) Fill in series ([24](https://github.com/eleybourn/Book-Catalogue/issues#issue/24))
 * CD and DVD support ([68](https://github.com/eleybourn/Book-Catalogue/issues#issue/68))
 * Problems with 'next' button and auto-complete fields ([41](https://github.com/eleybourn/Book-Catalogue/issues#issue/41))

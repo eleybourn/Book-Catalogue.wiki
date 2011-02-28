@@ -53,4 +53,4 @@ Issues will be crossed out as they are solved; they will be added here even if n
   It will display a gallery of thumbnails; clicking on the small thumbnail will display a 
   larger version. Clicking on the larger version will select it.
 
-
+This section will be updated from the change log at a later date...

@@ -15,6 +15,7 @@ Issues will be crossed out as they are solved; they will be added here even if n
 # (Fixed) <del>I get a (correctly caught) null pointer exception when going from into the catalogue view. Line 1398 (BookCatalogue.java - my HEAD). Are those intents still being used?</del>
 # <del>Crash when searching if sorted by series</del>
 # <del>Crash when searching if sorted by genre</del>
+# Reintroduced crash when searching via ISBN and rotatin screen.
 
 ==Discussion==
 

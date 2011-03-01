@@ -42,6 +42,8 @@ Found it. Happend when cancelling out of editing an existing book. I believe it 
 
 ==Release Notes (Preliminary)==
 
+===Features===
+
 * The scanner and book search screens remain active after a book has been added or a search fails. It was viewed that this more closely represents the work-flow of people adding or scanning books.
 * Displays a progress dialog while searching for a book on the internet.
 * Adding by Amazon's ASIN is supported on the "Add by ISBN" page
@@ -78,3 +80,17 @@ Found it. Happend when cancelling out of editing an existing book. I believe it 
   larger version. Clicking on the larger version will select it.
 
 This section will be updated from the change log at a later date...
+
+=== Issues Addressed in this Release===
+
+* Allow Duplicates: https://github.com/eleybourn/Book-Catalogue/issues#issue/104
+* Multiple Authors: https://github.com/eleybourn/Book-Catalogue/issues#issue/8
+* Populating Series: https://github.com/eleybourn/Book-Catalogue/issues#issue/9
+* Multiple Series: https://github.com/eleybourn/Book-Catalogue/issues#issue/101
+* Maxi-Series (via Multiple Series): https://github.com/eleybourn/Book-Catalogue/issues#issue/105
+* Author replace-all: https://github.com/eleybourn/Book-Catalogue/issues#issue/126
+* Defect Logger: https://github.com/eleybourn/Book-Catalogue/issues#issue/178
+* Removed Contacts permission: https://github.com/eleybourn/Book-Catalogue/issues#issue/179
+* Reduced auto-correction: https://github.com/eleybourn/Book-Catalogue/issues#issue/182
+* Edit thumb wipes edits: https://github.com/eleybourn/Book-Catalogue/issues#issue/183
+

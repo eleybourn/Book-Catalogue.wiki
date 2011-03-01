@@ -1,4 +1,4 @@
-==Outstanding Issues==
+Z==Outstanding Issues==
 
 Issues will be crossed out as they are solved; they will be added here even if not reported elsewhere to help avoid duplication.
 
@@ -17,6 +17,7 @@ Issues will be crossed out as they are solved; they will be added here even if n
 # (Fixed) <del>Crash when searching if sorted by genre</del>
 # (Fixed) <del>Reintroduced crash when searching via ISBN and rotatin screen.</del>
 # (Fixed) <del>Odd issue when scanning barcodes; it looks like more than one scanner gets started and/or more than one book instance gets added. Needs investigation.</del> Caused by zombie search results being kept on rotate.
+# similar bug causes a finished export to restart after screen rotation.
 
 ==Discussion==
 

@@ -1,6 +1,6 @@
 ==Outstanding Issues==
 
-<b> Time for lots of testing!</b> I don't plan to ass much more in the short term...
+<b> Time for lots of testing!</b> I don't plan to add much more in the short term...
 
 Issues will be crossed out as they are solved; they will be added here even if not reported elsewhere to help avoid duplication.
 

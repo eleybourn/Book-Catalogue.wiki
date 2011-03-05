@@ -86,7 +86,7 @@ Load emulator with existing data (at least one book)
 # Sort by Series
 # Change Bookshelf to 'All Books'
 # Sort by Loaned
-# Change Bookshelf to some other shelf
+# Change Bookshelf to some other shelf (NOTE: This does not currently take into account the current bookshelf)
 # Sort by Read
 # Change Bookshelf to 'All Books'
 # Sort by Author

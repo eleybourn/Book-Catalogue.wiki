@@ -146,6 +146,32 @@ Load emulator with existing data (at least one book)
 # 'Automatically Update Fields'
 # Verify authors are recreated and old authors remain
 
+**Book editing**
+
+# Click on 'Complete robot'
+# Remove Nerk Fred as Author
+# Remove 'Isaac Asimov's Robot Series' as series.
+# Save
+# Verify not under author or series 
+# Click on 'Complete robot'
+# Edit Series
+# Click on 'Robot/Foundation'
+# Change name to 'Robot/Foundationzz'
+# Change number to 2
+# Click 'Save'
+# Select 'All Books'
+# Cancel editing this book
+# Verify series HAS changed
+# Edit book, edit series 'Robot/Foundationzz', change name to 'Robot/Foundation'
+# Save and select 'This Book', save all the way back to the catalogue
+# Verify the two series exist
+# Long-click on series 'Robot/Foundationzz'
+# Change name to ''Robot/Foundation'
+# Verify book is now in correct series 'Robot/Foundation'
+
+
+
+
 
 
 

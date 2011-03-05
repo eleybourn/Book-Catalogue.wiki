@@ -65,20 +65,32 @@ Load emulator with existing data (at least one book)
 
 
 **Book Listing**
+# Change Bookshelf to 'All Books'
 # Sort by title
+# Change Bookshelf to some other shelf
 # Sort by Series
+# Change Bookshelf to 'All Books'
 # Sort by Genre
+# Change Bookshelf to some other shelf
 # Sort by Loaned
+# Change Bookshelf to 'All Books'
 # Sort by Read
+# Change Bookshelf to some other shelf
 # Sort by Author
+# Change Bookshelf to 'All Books'
 # Collapse All
 # Expand All
 # Search for Book
 # Sort by title
+# Change Bookshelf to some other shelf
 # Sort by Series
+# Change Bookshelf to 'All Books'
 # Sort by Loaned
+# Change Bookshelf to some other shelf
 # Sort by Read
+# Change Bookshelf to 'All Books'
 # Sort by Author
+# Change Bookshelf to some other shelf
 
 
 **ISBN Book**

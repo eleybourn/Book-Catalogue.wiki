@@ -114,6 +114,40 @@ Load emulator with existing data (at least one book)
 # Button: Add Book
 # Button: Save Book
 
+**Series Editing**
+
+# Go to catalogue view, sort by Series, set bookshelf to 'All Books'
+# Long-click on 'Legend of the Raven 4' (series name)
+# Edit Series
+# Change to Foo
+# Verify change
+# Long-click on 'Foo'
+# Edit Series
+# Change name to 'Legends of the Raven'
+# Confirm series are merged.
+# Long-click on 'Isaac Asminov's Robot Series'
+# Select 'Delete Series'
+# 'Automatically Update Fields'
+# Verify series are recreated
+
+**Author Editing**
+
+# Sort by Author
+# Long-click on "Bloggs, Fred'
+# Select "Edit Author"
+# Change to 'Nerk, Fred'
+# Verify change
+# Long-click on "Asimov, Isaac'
+# Change to "Asimov, I."
+# Check that anthology titles and books are updated.
+# Long-click on "Asimov, I.'
+# Change to "Nerk, Fred"
+# Check that anthology titles and books are updated.
+# 'Automatically Update Fields'
+# Verify authors are recreated and old authors remain
+
+
+
 
 **Fresh Start**
 # Restart and wipe

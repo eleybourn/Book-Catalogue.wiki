@@ -6,7 +6,8 @@ Load emulator with existing data (at least one book)
 # Tab: Administration
 # Link: Manage Bookshelves
 # Add 3x Bookshelf
-# Delete Bookshelf
+# Click Bookshelf to Edit bookshelf name
+# Long-click to Delete Bookshelf
 
 # Menu: "Backup Database"
 # Menu: "Field Visibility"
@@ -52,9 +53,9 @@ Load emulator with existing data (at least one book)
 # Change bookshelf
 # Save Book (back to list)
 # Menu: Admin
-# Automatically Update Fields / Thumbnails
+# Automatically Update Fields / Thumbnails. Leave everything selected.
 # Key: Back
-# Verify that the thumbnail has been added
+# Verify that the thumbnail has been added and series, ISBN (and probably others) set
 # Link: Edit Book
 # Tab: Loan Book
 # Loan Book

@@ -5,14 +5,14 @@
 Issues will be crossed out as they are solved; they will be added here even if not reported elsewhere to help avoid duplication.
 
 # <del>All admin functions seem to work fine</del>
-# IGNORED <del>Using keys in the emulator to navigate between fields causes a FC (java.lang.IndexOutOfBoundsException: charAt: -2 < 0). However since I can't replicate this on my phone I suppose it is ok.</del> FWIW, only seems to happen to me on unicode chars.
+# (Fixed - The button was being treated as a textfield) <del>Using keys in the emulator to navigate between fields causes a FC (java.lang.IndexOutOfBoundsException: charAt: -2 < 0). However since I can't replicate this on my phone I suppose it is ok.</del> FWIW, only seems to happen to me on unicode chars.
 # (Fixed) <del>Authors/Series: Its too easy to forget to press add and just hit save. It should prompt to add</del>
 # (Fixed) <del>Authors/Series: The field doesn't blank when you press add</del>
-# Authors/Series: There is a small string "title" at the top of the view. Remove this?
+# (Done?) <del>Authors/Series: There is a small string "title" at the top of the view. Remove this?</del>
 # (Fixed) <del>Series: Should be able to have more than 1 of the same series in a book</del>
 # (Answered) <del>How does replace thumbnail from other editions work?</del>
 # (Fixed) <del>A toast validation alert pops up for invisible fields</del>
-# (Done) <del>When a book has multiple authors on the catalogue screen, deleting a book from one author deletes from all authors. This is absolutely the correct behaviour, but I think we need a prompt alerting the user that "You are deleting Trigger by Arthur C Clarke and Michael McDowell"</del>. Now confirms all book deletions in Catalogue view.
+# (Done) <del>When a book has multiple authors on the catalogue screen, deleting a book from one author deletes from all authors. This is absolutely the correct behaviour, but I think we need a prompt alerting the user that "You are deleting Trigger by Arthur C Clarke and Michael McDowell"</del>. Now confirms all book deletions in Catalogue view (minor fix by EL).
 # (Done) <del>The text string when updating fields automatically should be explicit as to which fields will be updated, e.g. Author, series as well as genre, description and thumbnails.</del>
 # (Fixed) <del>I get a (correctly caught) null pointer exception when going from into the catalogue view. Line 1398 (BookCatalogue.java - my HEAD). Are those intents still being used?</del>
 # (Fixed) <del>Crash when searching if sorted by series</del>
@@ -24,6 +24,9 @@ Issues will be crossed out as they are solved; they will be added here even if n
 
 ==Discussion==
 
+===Item 3===
+I have removed this for the time being. If we want to add it in, thats ok too
+
 ===Item 10===
 <blockquote><i>The text string when updating fields automatically should be explicit as to which fields will be updated, e.g. Author, series as well as genre, description and thumbnails.</i></blockquote>
 
@@ -33,8 +36,7 @@ We may also want to advise them to 'Export your data before doing this in case y
 
 This is probably worth doing before release...any thoughts?
 
-
-
+EL: I've made it so it finishes the activity when the thread finishes. I don't think the notification is necessary at this stage.
 
 ===Item 11===
 

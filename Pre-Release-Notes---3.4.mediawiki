@@ -93,13 +93,13 @@ This section will be updated from the change log at a later date...
 === Issues Addressed in this Release===
 
 * Allow Duplicates: https://github.com/eleybourn/Book-Catalogue/issues#issue/104
-* Multiple Authors: https://github.com/eleybourn/Book-Catalogue/issues#issue/8
-* Populating Series: https://github.com/eleybourn/Book-Catalogue/issues#issue/9
-* Multiple Series: https://github.com/eleybourn/Book-Catalogue/issues#issue/101
-* Maxi-Series (via Multiple Series): https://github.com/eleybourn/Book-Catalogue/issues#issue/105
-* Author replace-all: https://github.com/eleybourn/Book-Catalogue/issues#issue/126
-* Defect Logger: https://github.com/eleybourn/Book-Catalogue/issues#issue/178
-* Removed Contacts permission: https://github.com/eleybourn/Book-Catalogue/issues#issue/179
-* Reduced auto-correction: https://github.com/eleybourn/Book-Catalogue/issues#issue/182
-* Edit thumb wipes edits: https://github.com/eleybourn/Book-Catalogue/issues#issue/183
+* Multiple Authors: <del>https://github.com/eleybourn/Book-Catalogue/issues#issue/8</del>
+* Populating Series: <del>https://github.com/eleybourn/Book-Catalogue/issues#issue/9</del>
+* Multiple Series: <del>https://github.com/eleybourn/Book-Catalogue/issues#issue/101</del>
+* Maxi-Series (via Multiple Series): <del>https://github.com/eleybourn/Book-Catalogue/issues#issue/105</del>
+* Author replace-all: <del>https://github.com/eleybourn/Book-Catalogue/issues#issue/126</del>
+* Defect Logger: <del>https://github.com/eleybourn/Book-Catalogue/issues#issue/178</del>
+* Removed Contacts permission: <del>https://github.com/eleybourn/Book-Catalogue/issues#issue/179</del>
+* Reduced auto-correction: <del>https://github.com/eleybourn/Book-Catalogue/issues#issue/182</del>
+* Edit thumb wipes edits: <del>https://github.com/eleybourn/Book-Catalogue/issues#issue/183</del>
 

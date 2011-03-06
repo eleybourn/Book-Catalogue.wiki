@@ -52,6 +52,9 @@ EL: I've made it so it finishes the activity when the thread finishes. I don't t
 
 Found it. Happend when cancelling out of editing an existing book. I believe it is fixed now.
 
+===Item 19===
+That seems like the best option. Though when the user enters the new key, the app should test it before completely accepting it. Given the complexity of the key, the likelyhood of making a mistake when entering it is rather high. 
+
 ==Release Notes (Preliminary)==
 
 ===Features===

@@ -5,7 +5,7 @@
 Issues will be crossed out as they are solved; they will be added here even if not reported elsewhere to help avoid duplication.
 
 # <del>All admin functions seem to work fine</del>
-# (Fixed - The button was being treated as a textfield) <del>Using keys in the emulator to navigate between fields causes a FC (java.lang.IndexOutOfBoundsException: charAt: -2 < 0). However since I can't replicate this on my phone I suppose it is ok.</del> FWIW, only seems to happen to me on unicode chars.
+# (Fixed) <del>Using keys in the emulator to navigate between fields causes a FC (java.lang.IndexOutOfBoundsException: charAt: -2 < 0). However since I can't replicate this on my phone I suppose it is ok.</del> FWIW, only seems to happen to me on unicode chars.
 # (Fixed) <del>Authors/Series: Its too easy to forget to press add and just hit save. It should prompt to add</del>
 # (Fixed) <del>Authors/Series: The field doesn't blank when you press add</del>
 # (Done?) <del>Authors/Series: There is a small string "title" at the top of the view. Remove this?</del>
@@ -24,7 +24,10 @@ Issues will be crossed out as they are solved; they will be added here even if n
 
 ==Discussion==
 
-===Item 3===
+===Item 1===
+The button was being treated as a textfield. Updated edit_book.xml
+
+===Item 5===
 I have removed this for the time being. If we want to add it in, thats ok too
 
 ===Item 10===

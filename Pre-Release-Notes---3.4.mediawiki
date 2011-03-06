@@ -21,7 +21,7 @@ Issues will be crossed out as they are solved; they will be added here even if n
 # (Fixed) <del>Odd issue when scanning barcodes; it looks like more than one scanner gets started and/or more than one book instance gets added. Needs investigation.</del> Caused by zombie search results being kept on rotate.
 # (Gone? Can't reproduce) <i>similar bug causes a finished export to restart after screen rotation.</i>
 # (Done) <del><b>MANDATORY</b> for relase: ensure LibraryThing ToR are enforced -- specifically, no more than 1 request/second (I'd just add a static 'mLastRequest' time and a thread.sleep() call. We only have oNE UI thread request to LT and it needs to be put in BG.</del>
-# Doesn't save multiple of the same series (with different numbers) #101
+# (Fixed) <del>Doesn't save multiple of the same series (with different numbers) </del> - Could you double check and test. Ensure that I haven't broken anything!
 
 ==Discussion==
 

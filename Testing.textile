@@ -46,7 +46,7 @@ Load emulator with existing data (at least one book)
 # Verify Listing in Main List (inc Read tick)
 # Link: Edit Book
 # Verify AutoComplete Author, Series, Publisher
-# Add Thumb by Camera, Add Thumb by Gallery, Add thumb by Edition
+# Add Thumb by Camera, Add Thumb by Gallery
 # Rotate Thumb Clockwise, Anti-Clockwise and 180
 # Zoom Thumb
 # Delete Thumb
@@ -55,8 +55,9 @@ Load emulator with existing data (at least one book)
 # Menu: Admin
 # Automatically Update Fields / Thumbnails. Leave everything selected.
 # Key: Back
-# Verify that the thumbnail has been added and series, ISBN (and probably others) set
 # Link: Edit Book
+# Verify that the thumbnail has been added and series, ISBN (and probably others) set
+# Add thumb by Edition
 # Tab: Loan Book
 # Loan Book
 # Return book

@@ -22,6 +22,8 @@ Issues will be crossed out as they are solved; they will be added here even if n
 # (Gone? Can't reproduce) <i>similar bug causes a finished export to restart after screen rotation.</i>
 # (Done) <del><b>MANDATORY</b> for relase: ensure LibraryThing ToR are enforced -- specifically, no more than 1 request/second (I'd just add a static 'mLastRequest' time and a thread.sleep() call. We only have oNE UI thread request to LT and it needs to be put in BG.</del>
 # (Fixed) <del>Doesn't save multiple of the same series (with different numbers) </del> - Could you double check and test. Ensure that I haven't broken anything!
+# LibraryThing people have not got back to me after 3 weeks and a couple of requests. The current rules for the Dev Key say that only 1000 requests/day will be allowed. Most likely, this will be exceeded the first day to the great frustration of users. My suggestion is that we have a library thing setup page where a user can enter their own developer key, along with a link to the page for registering in LibraryThing and for the page requesting a developer key. This seems like not a bad compromise, and may be what they intended since in one post they suggest their users should get dev keys.
+
 
 ==Discussion==
 
@@ -30,6 +32,8 @@ The button was being treated as a textfield. Updated edit_book.xml
 
 ===Item 5===
 I have removed this for the time being. If we want to add it in, thats ok too
+
+G: NP. It's fine with me.
 
 ===Item 10===
 <blockquote><i>The text string when updating fields automatically should be explicit as to which fields will be updated, e.g. Author, series as well as genre, description and thumbnails.</i></blockquote>

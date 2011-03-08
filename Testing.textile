@@ -46,8 +46,9 @@ Load emulator with existing data (at least one book)
 # Verify Listing in Main List (inc Read tick)
 # Link: Edit Book
 # Verify AutoComplete Author, Series, Publisher
-# Add Thumb by Camera, Add Thumb by Gallery
+# Run 'Authmatically Update Fields' and verify it now has an ISBN and image
 # Rotate Thumb Clockwise, Anti-Clockwise and 180
+# Add Thumb by Camera, Add Thumb by Gallery
 # Zoom Thumb
 # Delete Thumb
 # Change bookshelf

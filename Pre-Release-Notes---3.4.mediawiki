@@ -2,10 +2,26 @@
 
 Testing so far...
 
-#Tested under 1.6
-#Made changes to allow user-based LT dev key
-#Retested search and new screens under 1.6
-#Tested Under 2.1
+;Tested under 1.6
+;Made changes to allow user-based LT dev key
+;Retested search and new screens under 1.6
+;Tested Under 2.1; got a non-reproducible FC while testing:
+:<code>
+E/AndroidRuntime(  228): Caused by: java.lang.IllegalStateException: get field slot from row 0 col -1 failed
+E/AndroidRuntime(  228): 	at android.database.CursorWindow.getString_native(Native Method)
+E/AndroidRuntime(  228): 	at android.database.CursorWindow.getString(CursorWindow.java:329)
+E/AndroidRuntime(  228): 	at android.database.AbstractWindowedCursor.getString(AbstractWindowedCursor.java:49)
+E/AndroidRuntime(  228): 	at com.eleybourn.bookcatalogue.BookCatalogue$SeriesViewManager.getChildrenCursor(BookCatalogue.java:543)
+E/AndroidRuntime(  228): 	at com.eleybourn.bookcatalogue.BookCatalogue$BasicBookListAdapter.getChildrenCursor(BookCatalogue.java:353)
+E/AndroidRuntime(  228): 	at android.widget.CursorTreeAdapter.getChildrenCursorHelper(CursorTreeAdapter.java:106)
+</code>
+:Which is very odd since the call that failed, BookCatalogue.java:543, was a result of getColumnIndex returning -1. Which imples that the SERIES_NAME field was no in the groupCursor...which seem impossible unless the groupCursor was incorrect in some way.
+:Best guess is that mViewManager was changed but somehow the groupCursor was old; perhaps out of sync with mBooksAdapter, but both are set in fillData(), so that seems unlikely.
+:On the assumption this is what happened (perhaps if a binder operates in a different thread), I have changed BasiCBookListAdapter to be an inner class of ViewManager so that it always has the correct instance of ViewManager available.
+:This has resulted in cleaner code...and less instance variables
+
+; Will retest under 2.1...
+
 
 ==Outstanding Issues==
 

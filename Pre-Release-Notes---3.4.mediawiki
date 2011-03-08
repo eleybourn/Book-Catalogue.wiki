@@ -20,8 +20,8 @@ E/AndroidRuntime(  228): 	at android.widget.CursorTreeAdapter.getChildrenCursorH
 :On the assumption this is what happened (perhaps if a binder operates in a different thread), I have changed BasiCBookListAdapter to be an inner class of ViewManager so that it always has the correct instance of ViewManager available.
 :This has resulted in cleaner code...and less instance variables
 
-; Will retest under 2.1...
-:
+; Retested under 2.1...
+: No crashes. New bugs noted (anthology and loans not deleted when books are deleted)
 
 ==Outstanding Issues==
 
@@ -49,8 +49,8 @@ Issues will be crossed out as they are solved; they will be added here even if n
 # (Fixed) <del>Doesn't save multiple of the same series (with different numbers) </del> - Could you double check and test. Ensure that I haven't broken anything!
 # (Done) <del> LibraryThing people have not got back to me after 3 weeks and a couple of requests. The current rules for the Dev Key say that only 1000 requests/day will be allowed. Most likely, this will be exceeded the first day to the great frustration of users. My suggestion is that we have a library thing setup page where a user can enter their own developer key, along with a link to the page for registering in LibraryThing and for the page requesting a developer key. This seems like not a bad compromise, and may be what they intended since in one post they suggest their users should get dev keys. </del> Now asks user to get a dev key when required. Runs without as well.
 # Deleting a book that is the last under an author (or series) results in the author (or series) still being displayed.
-# Anthology table entries not being deleted when book is deleted.
-# loans table entries not being deleted when book is deleted.
+# Anthology table entries not being deleted when book is deleted. These should probably become 'On Delete Cascade' refs
+# loans table entries not being deleted when book is deleted. These should probably become 'On Delete Cascade' refs
 
 ==Discussion==
 

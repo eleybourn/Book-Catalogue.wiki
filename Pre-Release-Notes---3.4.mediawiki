@@ -51,6 +51,7 @@ Issues will be crossed out as they are solved; they will be added here even if n
 # (Fixed) <del> Deleting a book that is the last under an author (or series) results in the author (or series) still being displayed. </del>
 # Anthology table entries not being deleted when book is deleted. These should probably become 'On Delete Cascade' refs
 # loans table entries not being deleted when book is deleted. These should probably become 'On Delete Cascade' refs
+# (Fixed) <del> EditObjectList not closing DB. </del> Added an onDestroy() handler.
 
 ==Discussion==
 

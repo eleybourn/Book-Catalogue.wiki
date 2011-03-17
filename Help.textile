@@ -4,6 +4,15 @@ h2. In a Nutshell
 
 Book Catalogue is exactly what it sounds like; a simple application that allows you to create a list of all your books. Books can be added either manually, by ISBN, or by barcode. This is an open source android application - for more information please visit "http://wiki.github.com/eleybourn/Book-Catalogue/":http://wiki.github.com/eleybourn/Book-Catalogue/
 
+h2. When disaster strikes...
+
+If something nasty happens, the first thing to do is plug your phone into a computer, connect it as a disk drive, and copy the entire 'bookCatalogue' directory.
+
+Next, post an issue in our forums at: https://github.com/eleybourn/Book-Catalogue/issues
+We will get back to you as soon as we can.
+
+And remember, it is always a good idea to export your data before an upgrade or after lots of new data has been added.
+
 h2. Home Screen
 
 [[https://github.com/eleybourn/Book-Catalogue/raw/master/marketplace_info/screenshot%201.png]] [[https://github.com/eleybourn/Book-Catalogue/raw/master/marketplace_info/screenshot%202.png]]

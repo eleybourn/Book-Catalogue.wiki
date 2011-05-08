@@ -1,4 +1,4 @@
-The easiest way is to run an export (add 1 book first) and copy the format.
+The easiest way is to run an import (add 1 book first) and copy the format.
 
 There are 24 potential fields in a standard CSV file (with " enclosing cells) All fields expect for author and title can be left blank.
 

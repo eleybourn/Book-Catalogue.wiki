@@ -1,7 +1,11 @@
 The easiest way is to run an import (add 1 book first) and copy the format.
 
-There are 24 potential fields in a standard CSV file (with " enclosing cells) All fields expect for author and title can be left blank.
+Notes:
+1. There are 24 potential fields in a standard CSV file (with " enclosing cells). 
+1. All fields except for author and title can be left blank.
+1. Each book should be on 1 line. Replace any newlines in fields (such as notes) with "\n" (minus the quotes)
 
+Fields:
 1. _id: For new books this would be blank
 1. author_details: The names of the authors - e.g. a book by Richard Morgan would be `Morgan, Richard` and a book by Buzz Aldrin and John Barnes would be `Aldrin, Buzz|Barnes, John`
 1. title

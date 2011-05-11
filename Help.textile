@@ -148,7 +148,7 @@ You can export your complete collection to a csv file on the sdcard. This will c
 
 h4. Import Books
 
-If you have modified the bookCatalogue/export.tab file, you can load it back into the database. 
+If you have modified the bookCatalogue/export.csv file, you can load it back into the database, however you must ensure that the sdcard is mounted in your phone (unmounted on the computer). 
 
 Be warned: If the id in the import file is the same as an existing id, importing data will update existing book records with new information. This is usually fine if you changed a field in an exported file. If you created a new book record, ensure the id field is blank.
 

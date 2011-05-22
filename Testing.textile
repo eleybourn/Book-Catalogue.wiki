@@ -96,15 +96,15 @@ Load emulator with existing data (at least one book)
 
 
 **ISBN Book**
-# Menu: Add Book by ISBN
-# Add 0586 057 242
-# Set Anthology = true
-# Button: Add Book
-# Tab: Anthology
-# Add Title + Author
+# Menu: Add Book by ISBN //unit test written
+# Add 0586 057 242 //unit test written
+# Set Anthology = true //unit test written
+# Button: Add Book //unit test written
+# Tab: Anthology //unit test written
+# Add Title + Author //unit test written
 # Menu: Automatically populate
 # Verify list appears
-# Button: Same author
+# Button: Same author //unit test written
 # Move up/down
 # Edit Title #1
 # Delete title

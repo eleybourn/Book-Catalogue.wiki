@@ -1,17 +1,17 @@
 Load emulator with existing data (at least one book)
 
 **Admin Pages**
-# Menu: Admin
-# Verify Help is visible
-# Tab: Administration
-# Link: Manage Bookshelves
-# Add 3x Bookshelf
-# Click Bookshelf to Edit bookshelf name
-# Long-click to Delete Bookshelf
+# -Menu: Admin-
+# -Verify Help is visible-
+# -Tab: Administration-
+# -Link: Manage Bookshelves-
+# -Add 3x Bookshelf-
+# -Click Bookshelf to Edit bookshelf name-
+# -Long-click to Delete Bookshelf-
 
-# Menu: "Backup Database"
-# Menu: "Field Visibility"
-# Button: "Date Published"
+# -Menu: "Backup Database"-
+# -Menu: "Field Visibility"-
+# -Button: "Date Published"-
 
 # Edit a book note and include the text: '$5,","","' (to try to confuse import parser)
 # Export Books

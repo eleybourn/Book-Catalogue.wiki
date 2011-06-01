@@ -102,19 +102,19 @@ Load emulator with existing data (at least one book)
 # -Button: Add Book-
 # -Tab: Anthology-
 # -Add Title + Author-
-# Menu: Automatically populate
-# Verify list appears
+# -Menu: Automatically populate-
+# -Verify list appears-
 # -Button: Same author-
-# Move up/down
-# Edit Title #1
-# Delete title
+# -Move up/down-
+# -Edit Title #1-
+# -Delete title-
 
 
 **Name Book**
-# Menu: Add Book by Name
-# Add Terry Pratchett, Nation
-# Button: Add Book
-# Button: Save Book
+# -Menu: Add Book by Name-
+# -Add Terry Pratchett, Nation-
+# -Button: Add Book-
+# -Button: Save Book-
 
 **Series Editing**
 

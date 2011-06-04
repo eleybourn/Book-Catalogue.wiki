@@ -13,12 +13,12 @@ Load emulator with existing data (at least one book)
 # -Menu: "Field Visibility"-
 # -Button: "Date Published"-
 
-# Edit a book note and include the text: '$5,","","' (to try to confuse import parser)
-# Export Books
-# Delete any book (from long click)
-# Menu: Admin
-# Import Books
-# Verify that the deleted book has been restored
+# -Edit a book note and include the text: '$5,","","' (to try to confuse import parser)-
+# -Export Books-
+# -Delete any book (from long click)-
+# -Menu: Admin-
+# -Import Books-
+# -Verify that the deleted book has been restored-
 
 # Manually Add book by with ISBN 9780575073333, Title 'Demonstorm' by 'Fred Bloggs'. Set no other fields.
 # Run 'Authmatically Update Fields' and verify that the other fields are filled in and the correct author, James Barclay, is added.

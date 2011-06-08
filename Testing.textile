@@ -34,15 +34,15 @@ Load emulator with existing data (at least one book)
 
 
 **Create Book**
-# Menu: Add Book
-# Add "Isaac Asimov" as a single author
-# Fill in all other details (Isaac Asimov, I Robot)
-# Assign to the two new bookshelves
-# Button: "Add Book"
-# Fill in all details ("Your Comments") + Read
+# -Menu: Add Book-
+# -Add "Isaac Asimov" as a single author-
+# -Fill in all other details (Isaac Asimov, I Robot)-
+# -Assign to the two new bookshelves-
+# -Button: "Add Book"-
+# -Fill in all details ("Your Comments") + Read-
 # Click on the "Edit Book" tab without saving
 # Verify that the changes are retained 
-# Button: "Save Book"
+# -Button: "Save Book"-
 # Verify Listing in Main List (inc Read tick)
 # Link: Edit Book
 # Verify AutoComplete Author, Series, Publisher

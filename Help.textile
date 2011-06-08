@@ -39,7 +39,7 @@ h2. Adding Books
 
 From the menu you can choose to add a book in one of four methods. 
 1. By Barcode !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addbarcode.png!
-2. By ISBN !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addisbn.png!
+2. By ISBN (or amazon ASIN) !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addisbn.png!
 3. By Author Name and Title !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addname.png!
 4. Manually !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_menu_addbook.png!
 
@@ -53,9 +53,11 @@ If you point the camera at the barcode (ISBN) on the back of the book it will sc
 
 That is actually a rather large issue with ISBN's. For full info have a read of "http://en.wikipedia.org/wiki/International_Standard_Book_Number":http://en.wikipedia.org/wiki/International_Standard_Book_Number
 
-h3. Adding Books by ISBN
+h3. Adding Books by ISBN (or Amazon ASIN)
 
 Books published in the 70's and early 80's may have an ISBN but not a barcode. In this situation you can type in the ISBN from the back of the book and it will, once again, search the internet for information regarding the book. ISBN's can either be a 13 digit ISBN or a 10 digit ISBN, where only the first three and last characters are different. In this situation both are correct and will return the correct search. 
+
+You can also use the standard android keyboard to key in an Amazon ASIN, which is useful for eBooks. 
 
 !https://github.com/eleybourn/Book-Catalogue/raw/master/res/drawable/help_screen_addisbn.png!
 

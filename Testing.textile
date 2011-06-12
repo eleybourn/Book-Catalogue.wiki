@@ -37,15 +37,14 @@ Load emulator with existing data (at least one book)
 # -Menu: Add Book-
 # -Add "Isaac Asimov" as a single author-
 # -Fill in all other details (Isaac Asimov, I Robot)-
-# -Assign to the two new bookshelves-
+# Assign to the two new bookshelves
 # -Button: "Add Book"-
 # -Fill in all details ("Your Comments") + Read-
-# Click on the "Edit Book" tab without saving
-# Verify that the changes are retained 
+# -Click on the "Edit Book" tab without saving-
+# -Verify that the changes are retained-
 # -Button: "Save Book"-
-# Verify Listing in Main List (inc Read tick)
-# Link: Edit Book
-# Verify AutoComplete Author, Series, Publisher
+# -Verify Listing in Main List-
+# Verify Read tick
 # Run 'Authmatically Update Fields' and verify it now has an ISBN and image
 # Rotate Thumb Clockwise, Anti-Clockwise and 180
 # Add Thumb by Camera, Add Thumb by Gallery

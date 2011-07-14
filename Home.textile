@@ -26,6 +26,52 @@ This is a simple book catalogue application, to store a list of your books. Book
 * When downloading book information, authors and titles are converted to proper case. e.g. "The murder on the links" becomes "The Murder on the Links"
 * Using ISBN or Barcode scanning will also download a thumbnail (if available)
 
+New in v3.6
+* Fixed several small defects
+* Fixed bug in moving to SDcard (2.2 and above only)
+* Fixed defect in the "All Books" bookshelf (French version only)
+
+New in v3.5.5
+* Add by ISBN also works to Amazon ASIN (use the android keyboard not the onscreen buttons) 
+
+New in v3.5.4
+* French translation available
+* There is an option to create a duplicate book (requested by Vinika)
+* Fixed errors caused by failed upgrades
+* Fixed errors caused by trailing spaces in bookshelf names
+
+New in v3.5.3
+* Fixes for honeycomb tablets
+* Fixes several reported crashes
+
+New in v3.5
+* Sorting by Author has been fixed (it will correctly sort series)
+* A new sort option "Sort by Author Given Name" has been added
+* You can delete books directly from the edit book screen.
+* Minor fixes to the import process
+
+New in v3.4 - Most updates courtesy of Grunthos
+* Multiple Authors per book (Editing a book now displays an author button which takes the user to a new activity for managing the authors of this book.)
+* Multiple Series per book (Editing a book now displays an series button which takes the user to a new activity for managing the series of this book.)
+* Fetches series (and other stuff) from LibraryThing
+* Can now make global changes to Author and Series (Access this feature via the catalogue screen; long-click on an author or series name Editing can also be accessed while editing series or authors in an individual books.)
+* Can replace a cover thumbnail from a different edition via LibraryThing. (Access this via long-clicking the cover while editing the book. It will display a gallery of thumbnails; clicking on the small thumbnail will display a larger version. Clicking on the larger version will select it.)
+* Does concurrent ISBN searches at Amazon, Google and LibraryThing (it's faster)
+* Displays a progress dialog while searching for a book on the internet.
+* Adding by Amazon's ASIN is supported on the "Add by ISBN" page
+* Duplicate books allowed, with a warning message
+* User-selectable fields when reloading data from internet (eg. just update authors).
+* Unsaved edits are retained when rotating the screen.
+* Changed the ISBN data entry screen when the device is in landscape mode.
+* Displays square brackets around the series name when displaying a list of books.
+* Suggestions available when searching
+* Removed the need for contacts permission. Though it does mean you will need to manually enter everyone you want to loan to.
+* Preserves *all* open groups when closing application.
+* The scanner and book search screens remain active after a book has been added or a search fails. It was viewed that this more closely represents the work-flow of people adding or scanning books.
+* Import & Export improvements
+* Bug fixes for the 'collapse/expand' button, series selection/de-selection
+* Bug fixes for sorting of book titles, series and authors.
+* Ensure that search results can now be sorted correctly. Expanding, eg, an author name in search results will just show matching books.
 
 *New in v3.3* - Updates courtesy of Grunthos
 * The application should be significantly faster now - Fixed a bug with database index creation

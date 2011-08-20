@@ -20,8 +20,8 @@ Load emulator with existing data (at least one book)
 # -Import Books-
 # -Verify that the deleted book has been restored-
 
-# Manually Add book by with ISBN 9780575073333, Title 'Demonstorm' by 'Fred Bloggs'. Set no other fields.
-# Run 'Authmatically Update Fields' and verify that the other fields are filled in and the correct author, James Barclay, is added.
+# -Manually Add book by with ISBN 9780575073333, Title 'Demonstorm' by 'Fred Bloggs'. Set no other fields.-
+# -Run 'Authmatically Update Fields' and verify that the other fields are filled in and the correct author, James Barclay, is added.-
 
 # Menu: Admin
 # Tab: Donate

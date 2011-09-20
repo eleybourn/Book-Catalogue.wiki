@@ -7,6 +7,10 @@ This is an open source android application. Please feel free to fork, bug fix an
 
 This is a simple book catalogue application, to store a list of your books. Books can be added either manually, by ISBN, or by barcode. 
 
+*Links*
+"Main Help":https://github.com/eleybourn/Book-Catalogue/wiki/Help
+"Export / Import Format":https://github.com/eleybourn/Book-Catalogue/wiki/Export-Import-Format
+
 *Features include;*
 * The obvious; you can add, edit, and display a list of books
 * Books can be sorted by Author or Title. 
@@ -16,6 +20,18 @@ This is a simple book catalogue application, to store a list of your books. Book
 * When adding or editing books author, series and publisher should display a suggestion list
 * When downloading book information, authors and titles are converted to proper case. e.g. "The murder on the links" becomes "The Murder on the Links"
 * Using ISBN or Barcode scanning will also download a thumbnail (if available)
+
+*New in v3.7*
+Hint: The export function will create an export.csv file on the sdcard
+* You can crop cover thumbnails (both from the menu and after taking a camera image)
+* You can tweet about a book directly from the book edit screen.
+* Sort by Date Published added
+* Will check for network connection prior to searching for details (new permission required)
+* Fixed crash when opening search results
+
+*New in v3.6.2*
+* Optionally restrict "Sort By Author" to only the first Author (where there are multiple listed)
+* Minor bug fixes
 
 *New in v3.6 / v3.6.1*
 * The LibraryThing Key will be verified when added

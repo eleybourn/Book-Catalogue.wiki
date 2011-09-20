@@ -23,14 +23,14 @@ Load emulator with existing data (at least one book)
 # -Manually Add book by with ISBN 9780575073333, Title 'Demonstorm' by 'Fred Bloggs'. Set no other fields.-
 # -Run 'Authmatically Update Fields' and verify that the other fields are filled in and the correct author, James Barclay, is added.-
 
-# Menu: Admin
-# Tab: Donate
-# Button: "Amazon Wishlist"
-# Button: "Paypal Link"
-# Tab: "About this App"
-# Link: Webpage
-# Link: "Source Code"
-# Link: "Contact"
+# -Menu: Admin-
+# -Tab: Donate-
+# -Button: "Amazon Wishlist"-
+# -Button: "Paypal Link"-
+# -Tab: "About this App"-
+# -Link: Webpage-
+# -Link: "Source Code"-
+# -Link: "Contact"-
 
 
 **Create Book**

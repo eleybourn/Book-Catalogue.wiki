@@ -17,7 +17,7 @@ In GR, 'works' are placed on shelves, NOT books or ownedBooks. This means that a
 
 GR allows shelves to be renamed. BC does not.
 
-##GR API Features
+##GR Features
 ###GR Features Deemed Essential
 
 - Shelves
@@ -28,7 +28,7 @@ GR allows shelves to be renamed. BC does not.
 
 ###GR Features To Implement Some Time
 
-- Persoanal status update
+- Personal status update
 - Adding/updating reviews
 
 ###GR Features Deemed Low Priority
@@ -41,35 +41,66 @@ GR allows shelves to be renamed. BC does not.
 
 ##'Complete' list of GR APIs and their initial importance to BC
 
-###Planned Supported APIs
+###Essential APIs in First Release
 
 #####auth.user   —   Get id of user who authorized OAuth.
 
-HIGH. **Done**
+ESSENTIAL. **Done**
 
 #####book.isbn_to_id   —   Get the Goodreads book ID given an ISBN.
 
-HIGH. **Done**
+ESSENTIAL. **Done**
+
+#####book.show   —   Get the reviews for a book given a Goodreads book id.
+
+ESSENTIAL. This gets the full details of a book; ID, ISBN, covers, publishing info, authors, rating, every(?) review. This could be a lot of data, and may need to go into the database to reduce memory usage. Items notably missing from this data are the list of SERIES a book appears in.
+
+#####owned_book.create   —   Add to books owned.
+
+ESSENTIAL. **Done**
+
+#####shelves.add_to_shelf   —   Add a book to a shelf.
+
+ESSENTIAL. **Done.**
+
+###High Priority APIs
+
+#####review.create   —   Add review.
+HIGH. This is not only the means by which personal star-ratings of books are updating, it is also the method used to update comments, date-read, 'owned' etc.
+
+#####review.destroy   —   Destroy a review.
+
+HIGH. See review.create.
+
+#####review.show   —   Get a review.
+
+HIGH. 
+
+#####search.books   —   Find books by title, author, or ISBN.
+
+HIGH...I think. Another source of books is good. This also returns a great deal of data, eg. reviews.
+
+#####series.work   —   See all series a work is in.
+
+HIGH.
+
+#####shelves.list   —   Get a user's shelves.
+
+HIGH. Useful for sync. Issues may occur because shelves can be renamed in GR.
+
+###Low Priority APIs
 
 #####book.review_counts   —   Get review statistics given a list of ISBNs.
 
 LOW. Fast way to get review summaries for a list of books
 
-#####book.show   —   Get the reviews for a book given a Goodreads book id.
-
-HIGH. This gets the full details of a book; ID, ISBN, covers, publishing info, authors, rating, every(?) review. This could be a lot of data, and may need to go into the database to reduce memory usage. Items notably missing from this data are the list of SERIES a book appears in.
-
 #####book.show_by_isbn   —   Get the reviews for a book given an ISBN.
 
-See book.show; probably lower priority.
+LOW. See book.show; probably lower priority.
 
 #####notifications   —   See the current user's notifications.
 
 LOW. Not in first implementation
-
-#####owned_book.create   —   Add to books owned.
-
-HIGH. **Done**
 
 #####owned_book.list   —   List books owned by a user.
 
@@ -87,18 +118,11 @@ LOW - see owned_book.show
 
 #####quotes.create   —   Add a quote.
 
-ONE DAY. Maybe
+ONE DAY. Maybe. Kind of nice feature.
 
 #####ratings.create   —   Rate a review.
 
 LOW. Comes after adding/editing reviews.
-
-#####review.create   —   Add review.
-HIGH. This is not only the means by which personal star-ratings of books are updating, it is also the method used to update comments, date-read, 'owned' etc.
-
-#####review.destroy   —   Destroy a review.
-
-HIGH. See review.create.
 
 #####reviews.list   —   Get the books on a members shelf. {Actually, it gets the REVIEWS for books on a shelf}
 
@@ -107,10 +131,6 @@ LOW.
 #####review.recent_reviews   —   Recent reviews from all members..
 
 ONE DAY. Maybe. Use GR web site, or GR app for this.
-
-#####review.show   —   Get a review.
-
-HIGH. 
 
 #####review.show_by_user_and_book   —   Get a user's review for a given book.
 
@@ -124,10 +144,6 @@ LOW.
 
 LOW. BC does not do much with authors at the current time. It *could* be useful in finding a book, but not in the first release.
 
-#####search.books   —   Find books by title, author, or ISBN.
-
-HIGH...I think. Another source of books is good. This also returns a great deal of data, eg. reviews.
-
 #####series.show   —   See a series.
 
 LOW. See all the works in a series.
@@ -136,18 +152,6 @@ LOW. See all the works in a series.
 #####series.list   —   See all series by an author.
 
 ONE DAY MAYBE.
-
-#####series.work   —   See all series a work is in.
-
-HIGH.
-
-#####shelves.add_to_shelf   —   Add a book to a shelf.
-
-HIGH. **Done.**
-
-#####shelves.list   —   Get a user's shelves.
-
-HIGH. Useful for sync. Issues may occur because shelves can be renamed in GR.
 
 #####user_shelves.create   —   Add book shelf. {Actually, add a SHELF}
 
@@ -177,6 +181,7 @@ LOW. Seems nice to do, but probably not in first release.
 #####work.editions   —   See all editions by work. 
 
 LOW. Seems nice to do, but probably not in first release. Also requires extra permissions.
+
 
 ###GR API - No Plans to Implement in short to medium term.
 

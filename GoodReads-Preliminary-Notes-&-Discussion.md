@@ -41,6 +41,8 @@ GR allows shelves to be renamed. BC does not.
 
 ##Synchronization
 
+Many of the data items relating to books are considered read-only in GR; they sensibly guard this data. Some may be updated by 'Librarians', but only via the web. A 'Librarian' seems to be defined as someone with 50 or more books.
+
 ###What will be synchronized?
 
 * New books
@@ -48,18 +50,21 @@ GR allows shelves to be renamed. BC does not.
 * New shelves
 * Books on shelves
 
+The ONLY fields relevant to BC that can be updated in GR are: shelf, review, read_start and rating.
+
 ### What MAY be synchronized?
 
-* Publisher
-* Publication date
-* Read Start/End Date
-* Pages
-* Genre
-* Series
+* Read End Date (GR does not support start date)
+* Publisher (one-way: GR -> BC)
+* Publication date (one-way: GR -> BC)
+* Pages (one-way: GR -> BC)
+* Genre (one-way: GR -> BC)
+* Series (one-way: GR -> BC)
+
 
 ###What will NOT be synchronized?
 
-* Book descriptions. These are derived from many sources; it is not appropriate to copy from site to site.
+* General book metadata. These are derived from many sources; it is not appropriate to copy from site to site.
 * Any author info
 
 ###Data Changes to support GR

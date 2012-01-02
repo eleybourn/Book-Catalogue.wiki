@@ -39,6 +39,85 @@ GR allows shelves to be renamed. BC does not.
 - queries about other GR users
 - Followers
 
+##Synchronization
+
+###What will be synchronized?
+
+* New books
+* Updated ratings and notes on books
+* New shelves
+* Books on shelves
+
+### What MAY be synchronized?
+
+* Publisher
+* Publication date
+* Read Start/End Date
+* Pages
+* Genre
+* Series
+
+###What will NOT be synchronized?
+
+* Book descriptions. These are derived from many sources; it is not appropriate to copy from site to site.
+* Any author info
+
+###Data Changes to support GR
+
+* Add goodreads_book_id(int) and (maybe) goodreads_owned_book_id(int) to the books table. ESSENTIAL for sync.
+* Add goodreads_author_id to the authors table. MAYBE.
+* Add goodreads_shelf_id to the bookshelves table. ESSENTIAL for sync.
+
+Alternatively, in order to keep core tables 'clean', consider adding a goodreads_books table that has a 1:1 relationship with the books table; ditto bookshelves and authors. This is logically equivalent to adding fields to the base tables.
+
+###Synchronization Method
+
+Synchronization needs to be developed with large personal libraries in mind (where large is defined as more than 1000 books).
+
+In that context, GR does not provide useful APIs for retrieving lists of books: ideally, it would be possible to get a sorted list consisting just of GR IDs and 'last-update-date', so that we could perform a mix-and-match search with our own database and update as appropriately. What IS provided by GR is a huge dump of books including reviews, author details etc, which would be unmanageable for synchronizing large libraries.
+
+#### New Items
+
+#####New Items in BC (OK)
+
+If any of the good_reads_* IDs are null/0, it implies that the item is new and need to be added to GR.
+
+#####New Books in GR
+
+Detecting new books in GR is not possible due to the size of the list-based API output. The best solution here might be to implement a new Add option: 'Add From GoodReads Collection', which would lookup the named book or isbn in the users personal collection and add it to BC.
+
+#####New Shelves in GR
+
+See 'Deleted Shelves', below.
+
+####Deleted Items
+
+#####Deleted Books
+GR provides no means to detect a book was deleted. The only way this could be implemented would be to lookup each book in BC based on its GR ID, and check it still exists. This would be extremeny cumbersome.
+
+#####Deleted Authors
+
+Don't matter.
+
+#####Deleted Shelves
+
+Since the number of shelves is relatively small, it is possible to mix-and-match bookshelf lists. A deletion in BC could be detected by using a trigger to log bookshelf deletions, and a deletion in GR could be detected if a BC sheld has a GD ID that no longer exists. However, no shelf should be deleted in BC without asking the user, and shelves can never be deleted if it leaves a book without a shelf.
+
+####Updated Items
+
+It would be possible to log changes in BC so that we could sync all changed books since the last sync to GR, but the reverse is not possible. GR does not provide an API that returns a list of books updated since a given time.
+
+The simplest first pass solution may be to add a 'Send to GR' and 'Update from GR' option while displaying book details, possibly allowing specific fields to be selected.
+
+#####Tracking Updates in BC
+
+When updating book details in BC it would be desirable to update GR instantaneously, but this will not always be possible. When a book is saved, it may be desirable to check if any GR-exported fields have been updated, and if so, queue a GR update for those fields.
+
+To achieve this, book editing will need to load the book details before saving book details, and check what has been changed, if anything. It will also be necessary to add a new table, perhaps 'goodreads_exported_book_fields', to flag what is relevant. If an exported field has been changed, and GR is unavailble, the old and new images will need to be saved.
+
+Alternatively, every time a book is edited and saved, mark it as in need of export to GR. This approach is much simpler but risks overwriting updates make directly in GR. **This is a good method for the first release.**
+
+ 
 ##'Complete' list of GR APIs and their initial importance to BC
 
 ###Essential APIs in First Release

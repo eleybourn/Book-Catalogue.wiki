@@ -7,7 +7,7 @@ BC just has the concept of a 'Book'. Each book has an (optional) ISBN and a uniq
 GR has:
 
 - 'Book' -- roughly analagous to BC 'book', typically unique by ISBN and/or unique ID from GR
-- 'Work' -- fits above 'Book' in the logical hierarchy and seems to encompass all versions of a 'book'
+- 'Work' -- fits above 'Book' in the logical hierarchy and seems to encompass all versions of a 'book'; eg. editions apply to works, and works (not books) go in series. Every book has an associated work.
 - 'OwnedBook' -- corresponds to physical items
 - 'Edition' -- note sure this is really relevant to BC integration. It is assumed  to fit below 'Book' on the hierarchy.
 
@@ -79,7 +79,7 @@ Unfortunately, there seems to be no other API for listing books, so syncing with
 
 LOW - at least until we work out how to handle the BC-Book vs. the GR-Book relationship.
 
-owned_book.update   —   Update an owned book.
+#####owned_book.update   —   Update an owned book.
 
 LOW - see owned_book.show
 
@@ -98,14 +98,39 @@ HIGH. This is not only the means by which personal star-ratings of books are upd
 
 HIGH. See review.create.
 
-reviews.list   —   Get the books on a members shelf.
-review.recent_reviews   —   Recent reviews from all members..
-review.show   —   Get a review.
-review.show_by_user_and_book   —   Get a user's review for a given book.
-review.update   —   Update book reviews.
-search.authors   —   Find an author by name.
-search.books   —   Find books by title, author, or ISBN.
-series.show   —   See a series.
+#####reviews.list   —   Get the books on a members shelf. {Actually, it gets the REVIEWS for books on a shelf}
+
+LOW.
+
+#####review.recent_reviews   —   Recent reviews from all members..
+
+ONE DAY. Maybe. Use GR web site, or GR app for this.
+
+#####review.show   —   Get a review.
+
+HIGH. 
+
+#####review.show_by_user_and_book   —   Get a user's review for a given book.
+
+LOW.
+
+#####review.update   —   Update book reviews.
+
+LOW.
+
+#####search.authors   —   Find an author by name.
+
+LOW. BC does not do much with authors at the current time. It *could* be useful in finding a book, but not in the first release.
+
+#####search.books   —   Find books by title, author, or ISBN.
+
+HIGH...I think. Another source of books is good. This also returns a great deal of data, eg. reviews.
+
+#####series.show   —   See a series.
+
+LOW. See all the works in a series.
+
+
 series.list   —   See all series by an author.
 series.work   —   See all series a work is in.
 shelves.add_to_shelf   —   Add a book to a shelf.

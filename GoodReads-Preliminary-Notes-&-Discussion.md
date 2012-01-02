@@ -41,6 +41,8 @@ GR allows shelves to be renamed. BC does not.
 
 ##'Complete' list of GR APIs and their initial importance to BC
 
+###Planned Supported APIs
+
 #####auth.user   —   Get id of user who authorized OAuth.
 
 HIGH. **Done**
@@ -131,48 +133,74 @@ HIGH...I think. Another source of books is good. This also returns a great deal 
 LOW. See all the works in a series.
 
 
-series.list   —   See all series by an author.
-series.work   —   See all series a work is in.
-shelves.add_to_shelf   —   Add a book to a shelf.
-shelves.list   —   Get a user's shelves.
+#####series.list   —   See all series by an author.
+
+ONE DAY MAYBE.
+
+#####series.work   —   See all series a work is in.
+
+HIGH.
+
+#####shelves.add_to_shelf   —   Add a book to a shelf.
+
+HIGH. **Done.**
+
+#####shelves.list   —   Get a user's shelves.
+
+HIGH. Useful for sync. Issues may occur because shelves can be renamed in GR.
+
+#####user_shelves.create   —   Add book shelf. {Actually, add a SHELF}
+
+LOW? It seems that shelves.add_to_shelf automatically creates the shelf.
+
+#####user_shelves.destroy   —   Delete book shelf.
+
+LOW. Probably do this from web or GR app. Deleting a shelf is not really something to play with in first release.
+
+#####user_shelves.update   —   Edit book shelf.
+
+LOW (Not sure). BC really does not do much with shelves. If a shelf needs editing, probably best to do it in GR.
 
 
-user_shelves.create   —   Add book shelf.
-user_shelves.destroy   —   Delete book shelf.
-user_shelves.update   —   Edit book shelf.
+#####user_status.create   —   Update user status.
 
+LOW. Seems nice to do, but probably not in first release.
 
+#####user_status.destroy   —   Delete user status.
 
-user_status.create   —   Update user status.
-user_status.destroy   —   Delete user status.
-user_status.index   —   View user status.
-work.editions   —   See all editions by work. 
+LOW. Seems nice to do, but probably not in first release.
 
+#####user_status.index   —   View user status.
 
+LOW. Seems nice to do, but probably not in first release.
 
-GR API - Low Priority
+#####work.editions   —   See all editions by work. 
 
-author.books   —   Paginate an author's books.
-author.show   —   Get info about an author by id.
-book.title   —   Get the reviews for a book given a title string.
-comment.create   —   Create a comment.
-comment.list   —   List comments on a subject.
-events.list   —   Events in your area.
-followers.create   —   Follow a user.
-friends.create   —   Add a friend.
-group.list   —   List groups for a given user.
-group.members   —   Return members of a particular group.
-group.show   —   Get info about a group by id.
-list.book   —   Get the listopia lists for a given book.
-list.show   —   Get the books from a listopia list. This API requires extra permission please contact us.
-list.tag   —   Get the listopia lists for a given tag. This API requires extra permission please contact us.
-topic.create   —   Create a new topic via OAuth.
-topic.group_folder   —   Get list of topics in a group's folder.
-topic.show   —   Get info about a topic by id.
-topic.unread_group   —   Get a list of topics with unread comments.
-updates.friends   —   Get your friend updates.
-user.show   —   Get info about a member by id or username.
-user.compare   —   Compare books with another member.
-user.followers   —   Get a user's followers.
-user.following   —   Get people a user is following.
-user.friends   —   Get a user's friends.
+LOW. Seems nice to do, but probably not in first release. Also requires extra permissions.
+
+###GR API - No Plans to Implement in short to medium term.
+
+#####author.books   —   Paginate an author's books.
+#####author.show   —   Get info about an author by id.
+#####book.title   —   Get the reviews for a book given a title string.
+#####comment.create   —   Create a comment.
+#####comment.list   —   List comments on a subject.
+#####events.list   —   Events in your area.
+#####followers.create   —   Follow a user.
+#####friends.create   —   Add a friend.
+#####group.list   —   List groups for a given user.
+#####group.members   —   Return members of a particular group.
+#####group.show   —   Get info about a group by id.
+#####list.book   —   Get the listopia lists for a given book.
+#####list.show   —   Get the books from a listopia list. This API requires extra permission please contact us.
+#####list.tag   —   Get the listopia lists for a given tag. This API requires extra permission please contact us.
+#####topic.create   —   Create a new topic via OAuth.
+#####topic.group_folder   —   Get list of topics in a group's folder.
+#####topic.show   —   Get info about a topic by id.
+#####topic.unread_group   —   Get a list of topics with unread comments.
+#####updates.friends   —   Get your friend updates.
+#####user.show   —   Get info about a member by id or username.
+#####user.compare   —   Compare books with another member.
+#####user.followers   —   Get a user's followers.
+#####user.following   —   Get people a user is following.
+#####user.friends   —   Get a user's friends.

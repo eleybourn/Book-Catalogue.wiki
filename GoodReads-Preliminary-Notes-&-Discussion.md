@@ -1,4 +1,14 @@
-##GoodReads Integration
+##GoodReads (GR) Integration
+
+###Benefits to BookCatalogue (BC)
+
+* user ratings and reviews
+* often requested feature
+* more series data; ability to 'show other books in series', and 'show other books by author'
+
+**Aside:**
+We may want to consider updating book search to include GR **and** to show a list of several matching books (and covers) before going to the 'Add Book' screen. We also may want to add 'I own this book' flag to the books table since GR makes a distinction.
+
 
 ###Important Structural Data Differences
 

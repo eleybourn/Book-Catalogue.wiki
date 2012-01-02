@@ -1,0 +1,153 @@
+##GoodReads Integration
+
+###Important Structural Data Differences
+
+BC just has the concept of a 'Book'. Each book has an (optional) ISBN and a unique ID. It is possible to have more than one 'BOOK' with the same ISBN -- ie. more than one copy, but each will have a different unique ID in BC. Each 'BOOK' can be assigned to more than one shelf, and individual books with the same ISBN can be assigned to different shelves.
+
+GR has:
+
+- 'Book' -- roughly analagous to BC 'book', typically unique by ISBN and/or unique ID from GR
+- 'Work' -- fits above 'Book' in the logical hierarchy and seems to encompass all versions of a 'book'
+- 'OwnedBook' -- corresponds to physical items
+- 'Edition' -- note sure this is really relevant to BC integration. It is assumed  to fit below 'Book' on the hierarchy.
+
+In GR, 'works' are placed on shelves, NOT books or ownedBooks. This means that all items that share the same ISBN will be on the same shelf, unlike BC.
+
+###Important Update Differences
+
+GR allows shelves to be renamed. BC does not.
+
+##GR API Features
+###GR Features Deemed Essential
+
+- Shelves
+- Books
+- GET reviews
+- lookup book details
+
+
+###GR Features To Implement Some Time
+
+- Persoanal status update
+- Adding/updating reviews
+
+###GR Features Deemed Low Priority
+
+- Listopia
+- Discussions interface
+- Friends management
+- queries about other GR users
+- Followers
+
+##'Complete' list of GR APIs and their initial importance to BC
+
+#####auth.user   —   Get id of user who authorized OAuth.
+
+HIGH. **Done**
+
+#####book.isbn_to_id   —   Get the Goodreads book ID given an ISBN.
+
+HIGH. **Done**
+
+#####book.review_counts   —   Get review statistics given a list of ISBNs.
+
+LOW. Fast way to get review summaries for a list of books
+
+#####book.show   —   Get the reviews for a book given a Goodreads book id.
+
+HIGH. This gets the full details of a book; ID, ISBN, covers, publishing info, authors, rating, every(?) review. This could be a lot of data, and may need to go into the database to reduce memory usage. Items notably missing from this data are the list of SERIES a book appears in.
+
+#####book.show_by_isbn   —   Get the reviews for a book given an ISBN.
+
+See book.show; probably lower priority.
+
+#####notifications   —   See the current user's notifications.
+
+LOW. Not in first implementation
+
+#####owned_book.create   —   Add to books owned.
+
+HIGH. **Done**
+
+#####owned_book.list   —   List books owned by a user.
+
+LOW. Maybe. This returns every owned book in one request. It also gets all reviews, authors, etc etc. It will be a huge amount of data, again best stored temporarily in the database. The sheer volume of data will probably make this API useless.
+
+Unfortunately, there seems to be no other API for listing books, so syncing with GR will not be easily automated.
+ 
+#####owned_book.show   —   Show an owned book.
+
+LOW - at least until we work out how to handle the BC-Book vs. the GR-Book relationship.
+
+owned_book.update   —   Update an owned book.
+
+LOW - see owned_book.show
+
+#####quotes.create   —   Add a quote.
+
+ONE DAY. Maybe
+
+#####ratings.create   —   Rate a review.
+
+LOW. Comes after adding/editing reviews.
+
+#####review.create   —   Add review.
+HIGH. This is not only the means by which personal star-ratings of books are updating, it is also the method used to update comments, date-read, 'owned' etc.
+
+#####review.destroy   —   Destroy a review.
+
+HIGH. See review.create.
+
+reviews.list   —   Get the books on a members shelf.
+review.recent_reviews   —   Recent reviews from all members..
+review.show   —   Get a review.
+review.show_by_user_and_book   —   Get a user's review for a given book.
+review.update   —   Update book reviews.
+search.authors   —   Find an author by name.
+search.books   —   Find books by title, author, or ISBN.
+series.show   —   See a series.
+series.list   —   See all series by an author.
+series.work   —   See all series a work is in.
+shelves.add_to_shelf   —   Add a book to a shelf.
+shelves.list   —   Get a user's shelves.
+
+
+user_shelves.create   —   Add book shelf.
+user_shelves.destroy   —   Delete book shelf.
+user_shelves.update   —   Edit book shelf.
+
+
+
+user_status.create   —   Update user status.
+user_status.destroy   —   Delete user status.
+user_status.index   —   View user status.
+work.editions   —   See all editions by work. 
+
+
+
+GR API - Low Priority
+
+author.books   —   Paginate an author's books.
+author.show   —   Get info about an author by id.
+book.title   —   Get the reviews for a book given a title string.
+comment.create   —   Create a comment.
+comment.list   —   List comments on a subject.
+events.list   —   Events in your area.
+followers.create   —   Follow a user.
+friends.create   —   Add a friend.
+group.list   —   List groups for a given user.
+group.members   —   Return members of a particular group.
+group.show   —   Get info about a group by id.
+list.book   —   Get the listopia lists for a given book.
+list.show   —   Get the books from a listopia list. This API requires extra permission please contact us.
+list.tag   —   Get the listopia lists for a given tag. This API requires extra permission please contact us.
+topic.create   —   Create a new topic via OAuth.
+topic.group_folder   —   Get list of topics in a group's folder.
+topic.show   —   Get info about a topic by id.
+topic.unread_group   —   Get a list of topics with unread comments.
+updates.friends   —   Get your friend updates.
+user.show   —   Get info about a member by id or username.
+user.compare   —   Compare books with another member.
+user.followers   —   Get a user's followers.
+user.following   —   Get people a user is following.
+user.friends   —   Get a user's friends.

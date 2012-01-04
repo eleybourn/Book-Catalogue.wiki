@@ -1,5 +1,7 @@
 ##Initial Features
 
+a.k.a. Woo-Hoo we get to write a batch system!
+
 ###Import from GoodReads
 
 This is pretty straight-forward. There are few fields that BC uses that are not provided by GR; we can simply request a sump of all of the users books, and load our database and shelves.
@@ -103,6 +105,10 @@ The background task will:
 - if GR ID can not be determined, mark the record as 'user_intervention_required'
 - retrieve the GR data
 - update relevant book fields and shelves
+- queue 'Import Cover from GR' tasks for each book
+* on network error, perform a back-off wait
+* on other error, mark the task as 'user-intervention required'
+* on success, delete the record
 
 This task *may* be fast enough to complete synchronously. Or give the user the option.
 
@@ -131,7 +137,7 @@ The task will:
   http://www.goodreads.com/review/list/{user-id}.xml?key=KEY&v=2&sort=position&shelf=all&page={PAGE}&per_page=10
 * on error, start a back-off wait.
 * Add book records for all on page
-* queue 'Import GR Cover' tasks for each book
+* queue 'Import Cover from GR' tasks for each book
 * Add one to last page procesed for this task
 * loop
 
@@ -152,7 +158,7 @@ The task will:
 
 * Find next record with user_intervention_required NOT set
 * if the image URL is not specified, then get book details from GR to get URL
-* if the URL is a GR 'nocover' URL, get the image URL from amazon/google
+* if the URL is a GR 'nocover' URL, queue an 'Import Cover' task
 * retrieve the image
 * on network error, perform a back-off wait
 * on other error, mark the task as 'user-intervention required'

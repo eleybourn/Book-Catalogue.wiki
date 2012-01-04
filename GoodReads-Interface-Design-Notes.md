@@ -30,5 +30,57 @@ The GR API terms require a limit of one update per second, so 1000 books, all on
 
 Current thinking is:
 
+##Background Processing
+
+Given that all of the major GR tasks will be lengthy, they all require to be run in a background task. My suggestion here is either a service or just a thread. The service has the huge advantage of not stopping when the app is quit, or so it seems.
+
+The idea would be to add tables to the database with pending tasks and related info.
+
+###Tasks
+
+*Export All to GR
+*Export 1 to GR
+*Import all from GR
+*Import 1 from GR
+*Sync with GR????
+
+####Export 1 to GR
+
+Data stored:
+#####ID
+#####Date of request
+#####book ID to process
+#####user_intervention_required flag indicating 'needs user intervention'
+
+The background task will:
+
+- find a task with flag NOT set
+- process book (takes several seconds)
+- on success, delete record
+- on book-not-found error, set flag, inform user (perhaps with option to go to a search results dialogue based on author/title?), and loop 
+- on network or other error, save last error and inform user (if app running, otherwise inform them when app is started), perform a back-off wait (1,5,10,20,60 mins, 2hr, 4, hr, 8hr, 24hr) and loop. After waiting 24 hours, don't retry, let the user decide
+
+Some books will fail because they are not in GR; the user needs to manually add them using the GR web interface and then retry the export.
+
+
+####Export All to GR
+
+Data stored:
+#####ID
+#####Date of request
+#####Last book ID processed (NULL/0 if not started)
+#####user_intervention_required flag indicating 'needs user intervention'
+
+The background task will:
+
+- find first export job with flag not set
+- get last book ID processed
+- determine next id in ascending ID order; if none, delete record and exit
+- process book (takes several seconds)
+- on success, update last id processed and loop
+- on book-not-found error, save specific book as an 'Export 1 to GR' task with 'user_intervention_required' flag set, inform user via Notifications (perhaps with option to go to a search results dialogue based on author/title?), update last ID and loop 
+- on network or other error, save last error and inform user via notifications, perform a back-off wait (1,5,10,20,60 mins, 2hr, 4, hr, 8hr, 24hr) and loop. After waiting 24 hours, don't retry, mark record as 'user_intervention_required' and let the user decide
+
+Some books will fail because they are not in GR; the user needs to manually add them using the GR web interface and then retry the export.
 
 

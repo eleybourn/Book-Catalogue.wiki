@@ -38,19 +38,20 @@ The idea would be to add tables to the database with pending tasks and related i
 
 ###Tasks
 
-*Export All to GR
-*Export 1 to GR
-*Import all from GR
-*Import 1 from GR
-*Sync with GR????
+* Export All to GR
+* Export 1 to GR
+* Import all from GR
+* Import 1 from GR
+* Sync with GR????
 
 ####Export 1 to GR
 
 Data stored:
-#####ID
-#####Date of request
-#####book ID to process
-#####user_intervention_required flag indicating 'needs user intervention'
+* ID
+* Date of request
+* book ID to process
+* user_intervention_required flag indicating 'needs user intervention'
+* error description
 
 The background task will:
 
@@ -66,10 +67,11 @@ Some books will fail because they are not in GR; the user needs to manually add 
 ####Export All to GR
 
 Data stored:
-#####ID
-#####Date of request
-#####Last book ID processed (NULL/0 if not started)
-#####user_intervention_required flag indicating 'needs user intervention'
+* ID
+* Date of request
+* Last book ID processed (NULL/0 if not started)
+* user_intervention_required flag indicating 'needs user intervention'
+* error description
 
 The background task will:
 
@@ -83,4 +85,76 @@ The background task will:
 
 Some books will fail because they are not in GR; the user needs to manually add them using the GR web interface and then retry the export.
 
+####Import 1 from GR
+
+This would be fired by the user from a book edit page.
+
+Task Data stored:
+* task ID
+* Date of request
+* Book ID to process
+* user_intervention_required flag indicating 'needs user intervention'
+* error description
+
+The background task will:
+
+- if the GR ID is stored on the book, use it
+- if the GR is is not stored on the book record, use the ISBN/Author/Title to find the book. 
+- if GR ID can not be determined, mark the record as 'user_intervention_required'
+- retrieve the GR data
+- update relevant book fields and shelves
+
+This task *may* be fast enough to complete synchronously. Or give the user the option.
+
+####Import All from GR
+
+This would be fired by the user from a admin page (and perhaps after initial install). Or even the new 'Front Page'.
+
+GoodReads does not allow retrieving of books in 'ID'-based order specifically, but review.list does have a 'sort=position' parameter, that one can **hope** retrieves books in a relaible order. We can retrieve books in pages of at most 200, and can retrieve a specific page, so the page size should be determined by the number we can process in the 1 second we have to leave between queries. 
+
+Since we also have to retrieve book covers, there is little advantage in retrieving more than one at a time. 
+
+An optimization might be to retrieve the book details first then retrieve the covers later.
+
+Task Data stored:
+* task ID
+* Date of request
+* Last page processed (0/null if none)
+* user_intervention_required flag indicating 'needs user intervention'
+* error description
+
+The task will:
+
+* Find next record with user_intervention_required NOT set
+* get last page processed
+* add one to the page number and retrieve it using:
+  http://www.goodreads.com/review/list/{user-id}.xml?key=KEY&v=2&sort=position&shelf=all&page={PAGE}&per_page=10
+* on error, start a back-off wait.
+* Add book records for all on page
+* queue 'Import GR Cover' tasks for each book
+* Add one to last page procesed for this task
+* loop
+
+####Import Cover from GR
+
+This could be fired by the user from the book details as well as from the other GR import tasks.
+
+Task Data stored:
+* task ID
+* Date of request
+* BC ID of book
+* GR ID of book
+* URL of image (if available)
+* user_intervention_required flag indicating 'needs user intervention'
+* error description
+
+The task will:
+
+* Find next record with user_intervention_required NOT set
+* if the image URL is not specified, then get book details from GR to get URL
+* if the URL is a GR 'nocover' URL, get the image URL from amazon/google
+* retrieve the image
+* on network error, perform a back-off wait
+* on other error, mark the task as 'user-intervention required'
+* on success, delete the task
 

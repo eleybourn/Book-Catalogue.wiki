@@ -164,3 +164,24 @@ The task will:
 * on other error, mark the task as 'user-intervention required'
 * on success, delete the task
 
+####Import Cover
+
+This could be fired by the user from the book details as well as from the other GR import tasks.
+
+Task Data stored:
+* task ID
+* Date of request
+* BC ID of book
+* URL of image (if available)
+* user_intervention_required flag indicating 'needs user intervention'
+* error description
+
+The task will:
+
+* Find next record with user_intervention_required NOT set
+* get an image URL from Amazon/Google/LT
+* retrieve the image
+* on network error, perform a back-off wait
+* on other error, mark the task as 'user-intervention required'
+* on success, delete the task
+

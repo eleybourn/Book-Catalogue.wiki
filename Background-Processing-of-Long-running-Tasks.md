@@ -1,5 +1,9 @@
 ## a.k.a. Back-to-the-Future, a.k.a. We Get to write a Batch System, a.k.a. if it's good enough for Oracle, it's good enough for us, a.k.a. if it's good enough for Oracle, we should reconsider...
 
+###Status: Implemented
+
+Implemented in a separate open source library stored in git: TaskQueue. The jar files are included in the BookCatalogue project.
+
 ###Why?
 
 * GoodReads integration (especially export/import/sync) will create very long running tasks for large libraries (perhaps 1 hour for 1000 books).

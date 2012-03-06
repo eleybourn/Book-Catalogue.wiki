@@ -173,6 +173,10 @@ Load emulator with existing data (at least one book)
 # Verify book is now in correct series 'Robot/Foundation'
 
 
+**Fresh Start**
+# Check each of the 'builtin' styles work
+# create a new style consisting of ALL groups (except 'Loaned') and verify it has one book per (large) group.
+
 
 
 

@@ -117,6 +117,7 @@ Load emulator with existing data (at least one book)
 
 **Series Editing**
 
+# For V4.0+: go into Booklist Prefrerences and make sure 'Books In Multiple Series' = 'Under Each Series'
 # Go to catalogue view, sort by Series, set bookshelf to 'All Books'
 # Long-click on 'Legend of the Raven 4' (series name)
 # Edit Series
@@ -134,6 +135,7 @@ Load emulator with existing data (at least one book)
 **Author Editing**
 
 # Sort by Author
+# For V4.0+: go into Booklist Prefrerences and make sure 'Books With Multiple Authors' = 'Under Each Author'
 # Long-click on "Bloggs, Fred'
 # Select "Edit Author"
 # Change to 'Nerk, Fred'

@@ -173,13 +173,17 @@ Load emulator with existing data (at least one book)
 # Verify book is now in correct series 'Robot/Foundation'
 
 
-**Fresh Start**
+**Styles**
 # Check each of the 'builtin' styles work
 # create a new style consisting of ALL groups (except 'Loaned') and verify it has one book per (large) group.
 
-
-
-
+**Goodreads (if necessary set up a dummy godreads account)**
+# Send all to goodreads
+# Import all from goodreads
+# Edit a book
+# Sync with goodreads and verify details in goodreads web site
+# Edit a book on the goodreads web site
+# Sync with goodreads and verify details locally
 
 
 **Fresh Start**

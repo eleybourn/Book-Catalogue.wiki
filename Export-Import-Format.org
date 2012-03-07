@@ -3,7 +3,7 @@ Export Import Format
 The easiest way is to run an export (add 1 book first) and copy the format.
 
 Notes:
-1. There are 29 potential fields in a standard CSV file (with " enclosing cells). 
+1. Up to version 3.8.x there were up to 24 fields, in version 4.0 there are 29 potential fields in a standard CSV file (with " enclosing cells). 
 1. All fields except for author and title can be left blank.
 1. Each book should be on 1 line. Replace any newlines in fields (such as notes) with "\n" (minus the quotes)
 1. It is *strongly suggested* that you edit the CSV file as text: if using a spreadsheet it is essential that you import all fields as 'text' otherwise ISBNs may lose leading zeroes, and dates may be truncated.
@@ -33,8 +33,8 @@ Fields:
 1. anthology_titles: A pipe (|) delimited list of anthology titles. Each title is split into two parts. Part 1 the title itself, part 2 is the author. e.g. `All Cats Are Grey * Norton, Andre|The Assassin * Silverberg, Robert`
 1. description: Free text description
 1. genre: 
-1. date_added: The date when the book was added to the catalogue; leave blank for new books
-1. goodreads_book_id: The internal goodreads Book ID for the book. Do not edit this field unless you are sure what you are doing
-1. last_goodreads_sync_date: The last date/time that this book was sent to goodreads
-1. last_update_date: the last date/time that this book was updated
-1. book_uuid: the global unique ID for this book. As of version 4.0 this supersedes the ID in terms of identifying a book. If book_uuid is present in a CSV file, the ID field is ignored when searching for an existing book. This makes it possible to scan books on multiple devices and combine collections by copying CSV files and .jpg files from one device to another. 
+1. (V4.0) date_added: The date when the book was added to the catalogue; leave blank for new books
+1. (V4.0) goodreads_book_id: The internal goodreads Book ID for the book. Do not edit this field unless you are sure what you are doing
+1. (V4.0) last_goodreads_sync_date: The last date/time that this book was sent to goodreads
+1. (V4.0) last_update_date: the last date/time that this book was updated
+1. (V4.0) book_uuid: the global unique ID for this book. As of version 4.0 this supersedes the ID in terms of identifying a book. If book_uuid is present in a CSV file, the ID field is ignored when searching for an existing book. This makes it possible to scan books on multiple devices and combine collections by copying CSV files and .jpg files from one device to another. 

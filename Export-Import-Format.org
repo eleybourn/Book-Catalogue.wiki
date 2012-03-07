@@ -6,7 +6,7 @@ Notes:
 1. Up to version 3.8.x there were up to 24 fields, in version 4.0 there are 29 potential fields in a standard CSV file (with " enclosing cells). 
 1. All fields except for author and title can be left blank.
 1. Each book should be on 1 line. Replace any newlines in fields (such as notes) with "\n" (minus the quotes)
-1. It is *strongly suggested* that you edit the CSV file as text: if using a spreadsheet it is essential that you import all fields as 'text' otherwise ISBNs may lose leading zeroes, and dates may be truncated.
+1. It is *strongly suggested* that you edit the CSV file as text: if using a spreadsheet it is essential that you import all fields as 'text' otherwise ISBNs may lose leading zeroes, and dates may be truncated or reformatted in ways that make them unreadable.
 
 Fields:
 1. _id: For new books this would be blank. See also book_uuid, below.

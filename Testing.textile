@@ -32,6 +32,7 @@ Load emulator with existing data (at least one book)
 # -Link: "Source Code"-
 # -Link: "Contact"-
 
+For some reason the send-mail links (Help page and contacts) DO NOT fill in the data correctly in the AVD. They seem to work in real phones however.
 
 **Create Book**
 # -Menu: Add Book-

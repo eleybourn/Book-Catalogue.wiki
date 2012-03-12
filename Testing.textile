@@ -186,7 +186,31 @@ For some reason the send-mail links (Help page and contacts) DO NOT fill in the 
 # Edit a book on the goodreads web site
 # Sync with goodreads and verify details locally
 
-
 **Fresh Start**
 # Restart and wipe
 # Do ISBN Book
+
+
+**Import**
+# Create a CSV file with an ID column, but no UUID column and two books. Use new IDs. Create images to match ID.
+# Copy all to bookCatalogue directory on phone
+# Import. Verify two books CREATED *with* covers showing.
+# Verify images have been renamed, not copied
+# Edit both books. Delete a cover, change a title.
+# Import. Verify two books UPDATED *with* covers showing.
+# Add a UUID column to the same data file, with a new UUID (not matching ones in database).
+# Import. Verify two books CREATED *with* covers showing.
+# Edit both books. Delete a cover, change a title.
+# Import. Verify two books UPDATED *with* covers showing.
+# Delete all books just created (4 in total)
+# Verify images were deleted as well
+# Copy original CSV file and images to a *secondary* storage device (probably has to be on a real phone, as AVD does not seem to support more than one).
+# Import. Verify two books CREATED *with* covers showing.
+# Edit both books. Delete a cover, change a title.
+# Import. Verify two books UPDATED *with* covers showing.
+# Add a UUID column to the same data file, with a new UUID (not matching ones in database).
+# Import. Verify two books CREATED *with* covers showing.
+# Edit both books. Delete a cover, change a title.
+# Import. Verify two books UPDATED *with* covers showing.
+# Verify images and files still in secondary storage
+

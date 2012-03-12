@@ -1,5 +1,7 @@
-Rather than clutter the 'production' issues list with beta test stuff, I thought it might be good to centralize stuff here...
+Rather than clutter the production issues list with beta test stuff, I thought it might be good to centralize stuff here
 
 **Known Bugs**
+
 # -Not importing images when CSV file not in standard location-
 # Not deleting cached images when main image is deleted
+

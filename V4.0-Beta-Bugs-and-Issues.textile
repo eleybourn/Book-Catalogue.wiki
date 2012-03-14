@@ -7,6 +7,7 @@ Rather than clutter the production issues list with beta test stuff, I thought i
 # Book description not updating when synchronizing with goodreads
 # Check icon for notifications; seems too big
 # Notification icon doesn't disappear when you click on it (good read integration)
+# Logo needs to go into main menu an book lists
 
 **Non-critical Issues**
 

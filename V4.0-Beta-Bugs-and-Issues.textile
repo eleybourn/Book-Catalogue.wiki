@@ -5,3 +5,7 @@ Rather than clutter the production issues list with beta test stuff, I thought i
 # -Not importing images when CSV file not in standard location-
 # Not deleting cached images when main image is deleted
 # Book description not updating when synchronizing with goodreads
+
+**Non-critical Issues**
+
+# [4.1, 4.2] It shouldn't re-get books if there has been no change when returning from the book edit view. Need to implement broadcast messages when global stuff changes. 

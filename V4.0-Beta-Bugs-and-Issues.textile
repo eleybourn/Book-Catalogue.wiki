@@ -5,8 +5,8 @@ Rather than clutter the production issues list with beta test stuff, I thought i
 # -Not importing images when CSV file not in standard location-
 # Not deleting cached images when main image is deleted
 # Book description not updating when synchronizing with goodreads
-# Check icon for notifications; seems too big
-# Notification icon doesn't disappear when you click on it (good read integration)
+# -Check icon for notifications; seems too big-
+# -Notification icon doesn't disappear when you click on it (good read integration)-
 # Logo needs to go into main menu an book lists
 # Add a hint that is displayed when the user fist selects the 'Select Style' menu option to let them know what can be don in terms of customization
 # -Sorting broken in ICS (see Issue 301): no longer case-insensitive-

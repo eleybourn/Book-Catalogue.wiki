@@ -9,7 +9,7 @@ Rather than clutter the production issues list with beta test stuff, I thought i
 # Notification icon doesn't disappear when you click on it (good read integration)
 # Logo needs to go into main menu an book lists
 # Add a hint that is displayed when the user fist selects the 'Select Style' menu option to let them know what can be don in terms of customization
-# Sorting broken in ICS (see Issue 301): no longer case-insensitive
+# -Sorting broken in ICS (see Issue 301): no longer case-insensitive-
 
 
 **Non-critical Issues**

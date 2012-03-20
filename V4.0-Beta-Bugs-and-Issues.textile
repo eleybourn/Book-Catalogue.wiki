@@ -14,8 +14,8 @@ Rather than clutter the production issues list with beta test stuff, I thought i
 
 **Non-critical Issues**
 
+# [4.0.x] Add editing to formats (like Author/Series edit) as a way to cleanup data.
+# [4.1] AUTO EDITING of data. We really need this.
 # [4.1, 4.2] It shouldn't re-get books if there has been no change when returning from the book edit view. Need to implement broadcast messages when global stuff changes.
-
 # [4.x] Add 'Search' support to 'Main menu'.
-
 # [4.X] Store 'Sort Title' as well as 'Title' for books so that we can display titles correctly while also sorting correctly. Need to allow users to edit the 'sort title'...perhaps a button next to the title?

@@ -8,6 +8,12 @@ Further, BookCatalogue gets its data from multiple sources and it is possible th
 
 We do! It's called 'Bookshelves'. OK, it's not well named, but simply create a bookshelf called 'Wishlist' or 'To Read' and start putting books on it. Books can be on multiple shelves.
 
+### Can we have batch scanning?
+
+We'd like to add it. Technically it would be easy. But...from a UI design, it is really complex. Feel free to submit a design, but have a look at this thread first 
+
+https://github.com/eleybourn/Book-Catalogue/issues/10
+
 ### Can we integrate with XXX service?
 
 We could, but each integration takes considerable time and we have to prioritize. We did goodreads because (a) they were very supportive and helpful and (b) we used their service.

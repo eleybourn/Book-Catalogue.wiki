@@ -4,6 +4,10 @@ h2. In a Nutshell
 
 Book Catalogue is exactly what it sounds like; a simple application that allows you to create a list of all your books. Books can be added either manually, by ISBN, or by barcode. This is an open source android application - for more information please visit "http://wiki.github.com/eleybourn/Book-Catalogue/":http://wiki.github.com/eleybourn/Book-Catalogue/
 
+h2. Frequently Asked Quesions
+
+Please check out or small but growing list of "Frequently Asked Questions":https://github.com/eleybourn/Book-Catalogue/wiki/Frequently-Asked-Questions-(FAQ)
+
 h2. When disaster strikes...
 
 If something nasty happens, the first thing to do is plug your phone into a computer, connect it as a disk drive, and copy the entire 'bookCatalogue' directory.

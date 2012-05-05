@@ -22,6 +22,9 @@ We add the ones that seem useful in general, especially if they relate to data w
 
 We are looking into a way to allow 'user-defined fields', but that is currently a low priority.
 
+### Can I upload a new cover image to my phone?
+
+Yes. Put it in your gallery. Anything in the gallery can be used to replace/set a book cover.
 
 ### Why are there so few questions?
 

@@ -30,7 +30,7 @@ Yes. Put it in your gallery. Anything in the gallery can be used to replace/set 
 
 This is a fake FAQ question. It is rarely asked. But the answer is we don't know. 
 
-We can say that the upgrade from 3.8 to 4.0 took mode than 370 hours development time, and added more than 30,000 lines of code. It's anybodies guess what versions 1.0, 2.0 and 3.0 took. And that does not include support.
+We can say that the upgrade from 3.8 to 4.0 took more than 370 hours development time, and added more than 30,000 lines of code. It's anybodies guess what versions 1.0, 2.0 and 3.0 took. And that does not include support.
 
 ### Why are there so few questions?
 

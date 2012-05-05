@@ -4,6 +4,10 @@ This is most likely because you have selected a list that sorts by Author or ser
 
 Further, BookCatalogue gets its data from multiple sources and it is possible that two sources list the same author in different ways: eg. 'Isaac Asimov' and 'I. Asimov'. In this case you can edit the book to remove one of the authors, or you can long-click on the author name to edit it -- if you edit an author name to match an existing name, it will be merged with that name.
 
+### Why don't you have a wish list? Or a way to mark a book as 'To Read' or 'To Buy'?
+
+We do! It's called 'Bookshelves'. OK, it's not well named, but simply create a bookshelf called 'Wishlist' or 'To Read' and start putting books on it. Books can be on multiple shelves.
+
 ### Why are there so few questions?
 
 This is still a work-in-progress.

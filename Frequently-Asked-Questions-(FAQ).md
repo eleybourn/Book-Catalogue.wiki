@@ -16,6 +16,13 @@ We do provide a CSV export, perhaps it's worth asking XXX service to support CSV
 
 If anyone comes up with an open standard for a 'bibliographic interchange format', and if the major sites support it, we'll support it.
 
+### Can we add a new field XYZ?
+
+We add the ones that seem useful in general, especially if they relate to data we can retrieve from our sources, but there are many such requests.
+
+We are looking into a way to allow 'user-defined fields', but that is currently a low priority.
+
+
 ### Why are there so few questions?
 
 This is still a work-in-progress.

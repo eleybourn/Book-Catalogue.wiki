@@ -14,6 +14,8 @@ We could, but each integration takes considerable time and we have to prioritize
 
 We do provide a CSV export, perhaps it's worth asking XXX service to support CSV files?
 
+If anyone comes up with an open standard for a 'bibliographic interchange format', and if the major sites support it, we'll support it.
+
 ### Why are there so few questions?
 
 This is still a work-in-progress.

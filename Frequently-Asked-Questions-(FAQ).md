@@ -24,7 +24,7 @@ We are looking into a way to allow 'user-defined fields', but that is currently 
 
 ### Can I upload a new cover image to my phone?
 
-Yes. Put it in your gallery. Anything in the gallery can be used to replace/set a book cover.
+Yes. Put it in your gallery. Anything in the gallery can be used to replace/set a book cover. You can also use the camera in the phone to add new covers.
 
 ### How much time did it take to develop BookCatalogue?
 

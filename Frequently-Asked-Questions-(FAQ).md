@@ -8,6 +8,12 @@ Further, BookCatalogue gets its data from multiple sources and it is possible th
 
 We do! It's called 'Bookshelves'. OK, it's not well named, but simply create a bookshelf called 'Wishlist' or 'To Read' and start putting books on it. Books can be on multiple shelves.
 
+### Can we integrate with XXX service?
+
+We could, but each integration takes considerable time and we have to prioritize. We did goodreads because (a) they were very supportive and helpful and (b) we used their service.
+
+We do provide a CSV export, perhaps it's worth asking XXX service to support CSV files?
+
 ### Why are there so few questions?
 
 This is still a work-in-progress.

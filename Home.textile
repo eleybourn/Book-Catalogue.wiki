@@ -8,6 +8,7 @@ This is an open source android application. Please feel free to fork, bug fix an
 This is a simple book catalogue application, to store a list of your books. Books can be added either manually, by ISBN, or by barcode. 
 
 *Links*
+"FAQ":https://github.com/eleybourn/Book-Catalogue/wiki/Frequently-Asked-Questions-(FAQ)
 "Main Help":https://github.com/eleybourn/Book-Catalogue/wiki/Help
 "Export / Import Format":https://github.com/eleybourn/Book-Catalogue/wiki/Export-Import-Format
 

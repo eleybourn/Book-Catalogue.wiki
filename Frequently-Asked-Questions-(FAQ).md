@@ -13,6 +13,7 @@ We do! It's called 'Bookshelves'. OK, it's not well named, but simply create a b
 You are probably running a Samsung Galaxy. This is a known bug with some of their firmware:
 
 http://forum.xda-developers.com/showthread.php?t=978012
+
 http://kmansoft.com/2011/04/10/js5-firmware-for-samsung-galaxy-s-i9000-is-garbage/
 
 ### Can we have batch scanning?

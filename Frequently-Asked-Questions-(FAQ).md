@@ -8,6 +8,13 @@ Further, BookCatalogue gets its data from multiple sources and it is possible th
 
 We do! It's called 'Bookshelves'. OK, it's not well named, but simply create a bookshelf called 'Wishlist' or 'To Read' and start putting books on it. Books can be on multiple shelves.
 
+### My preferences won't save, or they seem to save, then get lost. What's going on?
+
+You are probably running a Samsung Galaxy. This is a known bug with some of their firmware:
+
+http://forum.xda-developers.com/showthread.php?t=978012
+http://kmansoft.com/2011/04/10/js5-firmware-for-samsung-galaxy-s-i9000-is-garbage/
+
 ### Can we have batch scanning?
 
 We'd like to add it. Technically it would be easy. But...from a UI design, it is really complex. Feel free to submit a design, but have a look at this thread first 

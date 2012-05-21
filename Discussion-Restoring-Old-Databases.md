@@ -45,5 +45,8 @@ We could modify CatalogueDbAdapter to accept a DB file name, and override getWri
 - open it (and upgrade -- which is why we made a copy)
 - copy authors/series/books/etc from the old DB to the new DB
 
-This has the advantage of being kosher, and probably faster, and no force close required.
+This has the advantage of being kosher, and probably faster, and no force close required. 
+
+But it is probably a lot more work.
+
  

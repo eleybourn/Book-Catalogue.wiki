@@ -37,3 +37,13 @@ The export/import can be ignored if the user just wants to restore an old DB.
 
 (after emitting a message to the user to restart the app).
 
+#Alternative
+
+We could modify CatalogueDbAdapter to accept a DB file name, and override getWritableDatabase() in DbHelper to allow acccess to old DB files. Then we would need to:
+
+- copy the old DB file
+- open it (and upgrade -- which is why we made a copy)
+- copy authors/series/books/etc from the old DB to the new DB
+
+This has the advantage of being kosher, and probably faster, and no force close required.
+ 

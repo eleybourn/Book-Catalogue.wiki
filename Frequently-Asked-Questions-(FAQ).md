@@ -8,6 +8,14 @@ Further, BookCatalogue gets its data from multiple sources and it is possible th
 
 We do! It's called 'Bookshelves'. OK, it's not well named, but simply create a bookshelf called 'Wishlist' or 'To Read' and start putting books on it. Books can be on multiple shelves.
 
+### Can you support books from <Some-Country>?
+
+We rely on freely available book data that supports some kind of API that allows programatic access to that data. Currently we use Amazon (US), Google, goodreads and LibraryThing.
+
+We have two difficulties in supporting book databases from other countries: (1) we need to be able to read the API documentation (chances are, we can't), and (2) there are a lot of countries out there.
+
+The good news is that this is an open source project: if someone from one of those countries wants to build the relevant search interface for the app (we'll help), we will most likely include it in the app.
+
 ### My preferences won't save, or they seem to save, then get lost. What's going on?
 
 You are probably running a Samsung Galaxy. This is a known bug with some of their firmware:

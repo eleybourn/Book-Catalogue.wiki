@@ -8,7 +8,7 @@ Further, BookCatalogue gets its data from multiple sources and it is possible th
 
 We do! It's called 'Bookshelves'. OK, it's not well named, but simply create a bookshelf called 'Wishlist' or 'To Read' and start putting books on it. Books can be on multiple shelves.
 
-### Can you support books from <Some-Country>?
+### Can you support books from [Some-Country]?
 
 We rely on freely available book data that supports some kind of API that allows programatic access to that data. Currently we use Amazon (US), Google, goodreads and LibraryThing.
 

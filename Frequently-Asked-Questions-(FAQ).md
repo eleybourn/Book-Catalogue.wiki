@@ -1,3 +1,19 @@
+### How do I backup/restore/export by catalogue to a new phone?
+
+**On old phone**
+
+* Go to 'Admin & Prefs'->'Export Books'
+* Copy the entire 'bookCatalogue' directory from your phone to a PC or
+other device. This should contain the 'export.csv' file created in the
+previous step as well as all the cover images.
+
+**On the new phone**
+
+* install 'Book Catalogue' if not already installed
+* copy the export.csv and all .png or .jpg files from the PC to the
+'bookCatalogue' directory on the new phone
+* Go to 'Admin & Prefs'->'Import Books'
+
 ###  When I add a book, it appears more than once in the list. If I delete one of them, they are all deleted. What's going on?
 
 This is most likely because you have selected a list that sorts by Author or series. Books can have multiple authors and be in multiple series. Depending on your preferences this means that the book may appear under *each* author or series, and can thus appear more than once in the list.

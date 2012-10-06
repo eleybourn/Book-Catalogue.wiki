@@ -185,5 +185,30 @@ then...old import code should cope, and new import code will work as expected.
     1. add duplicate fields with different names for renamed fields
     2. update 'restore' code to use new field name if present, otherwise use oldname
 
+# Refined Approach
+
+## Keep it simple
+
+* Use existing 'export.csv' as a model
+* 'book' is the basic currency
+* books can have a bunch of data fields, dependant on version
+* a book has a cover image
+* books can have one or more:
+    * authors
+    * series
+    * bookshelves
+    * anthology titles
+
+## Implementation
+
+Archive Object
+   new(DBHelper db, String location) // Copies the DB to location and loads the cover table from the images
+   Archive.BooksCursor getBooks() // returns an Archive.BooksCursor (distinct from the existing 'BooksCursor')
+
+Archive.BooksCursor Interface extends Cursor
+   Archive.AuthorsCursor getAuthors() // Returns a cursor of authors (first name, last name)
+   Archive.SeriesCursor getSeries() // Returns a cursor of series (name, position)
+   Archive.BookshelvesCursor getBookshelves() // returns a cursor of bookshelves (name)
+   Archive.AnthologyTitlesCursor getAnthologyTitles() // returns a cursor of anthology titles (name)
 
 

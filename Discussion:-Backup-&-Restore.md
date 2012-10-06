@@ -201,11 +201,11 @@ then...old import code should cope, and new import code will work as expected.
 
 ## Implementation
 
-Archive Object
+ Archive Object
    new(DBHelper db, String location) // Copies the DB to location and loads the cover table from the images
    Archive.BooksCursor getBooks() // returns an Archive.BooksCursor (distinct from the existing 'BooksCursor')
 
-Archive.BooksCursor Interface extends Cursor
+ Archive.BooksCursor Interface extends Cursor
    Archive.AuthorsCursor getAuthors() // Returns a cursor of authors (first name, last name)
    Archive.SeriesCursor getSeries() // Returns a cursor of series (name, position)
    Archive.BookshelvesCursor getBookshelves() // returns a cursor of bookshelves (name)

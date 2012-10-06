@@ -128,7 +128,7 @@ We define certain objects like a 'booksCursor'. The 'booksCursor' implements get
 
 Back to this (from above):
 
-   BookCatalogueArchive (Interface)
+    BookCatalogueArchive (Interface)
        public Cursor getObjects(id int);
        public Cursor getSubObjects(id int, id int);
 

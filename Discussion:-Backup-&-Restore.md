@@ -98,7 +98,7 @@ while this approach would seem to work it still does not isolate us from field n
 
 Which leads to the view we need to encapsulate each cursor as well.
 
-We define certain objects like a 'booksCursor'. The 'booksCursor' implements a 'given_names' getter, and potentially later, a 'names_other' getter. Because given_names will always be implemented, old versions will always be able to import the file. Newer versions will always have access to their preferred representation.
+We define certain objects like a 'booksCursor'. The 'booksCursor' implements getAuthors() method and the bookAuthors cursor implements a 'given_names' getter, and potentially later, a 'names_other' getter. Because given_names will always be implemented, old versions will always be able to import the file. Newer versions will always have access to their preferred representation.
 
 ## Downsides
 

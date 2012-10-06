@@ -210,5 +210,7 @@ then...old import code should cope, and new import code will work as expected.
         Archive.SeriesCursor getSeries() // Returns a cursor of series (name, position)
         Archive.BookshelvesCursor getBookshelves() // returns a cursor of bookshelves (name)
         Archive.AnthologyTitlesCursor getAnthologyTitles() // returns a cursor of anthology titles (name)
+        Archive.CoverCursor getCover(); // Returns the blob cursor for the cover of the current book
 
+    Archive.BooksCursor40 implements Archive.BooksCursor extends Cursor...
 

@@ -100,9 +100,86 @@ Which leads to the view we need to encapsulate each cursor as well.
 
 We define certain objects like a 'booksCursor'. The 'booksCursor' implements getAuthors() method and the bookAuthors cursor implements a 'given_names' getter, and potentially later, a 'names_other' getter. Because given_names will always be implemented, old versions will always be able to import the file. Newer versions will always have access to their preferred representation.
 
-## Downsides
+### Downsides
 
 * May be a maintenance nightmare. Not sure. Once the initial version is written...it won't change at a huge rate.
 * lots of really boring code to write. Probably worth automating.
+
+
+### Example: changing or adding a field name
+
+* do all the same current steps
+    1. change/add the constant value
+    2. create an upgrade script
+    3. update all related queries
+
+* new steps
+    1. subclass the existing archive cursor object
+    2. add a new getter (for new name)
+    3. (if a changed name) override old getter to use new field name
+    4. update 'restore' code to use new field name if present, otherwise use oldname...HMMMM...don't reallt want to use reflection....so maybe back to plan A...no more encapsulation
+
+
+## Don't encapsulate
+
+Back to this (from above):
+
+   BookCatalogueArchive (Interface)
+       public Cursor getObjects(id int);
+       public Cursor getSubObjects(id int, id int);
+
+    BookCatalogueArchive40 (version 4.0 Implementation -- would work for 4.1 as well)
+       public Cursor getObjects(id int) {
+            switch(id) {
+                case BOOKS_ID:
+                    return getBooks();
+                ...
+                case else:
+                    return null; // Unknown object type
+            }
+       }
+
+       private Cursor getBooks() {
+           return newCursor("select * from books");
+       }
+
+       public Cursor getSubObjects(id int, curr Cursor, sub int) {
+            switch(id) {
+                case BOOKS_ID:
+                    return getBooksSubObject();
+                ...
+                case else:
+                    return null; // Unknown object type
+            }
+       }
+
+       private Cursor getBooksSubObjects(curr Cursor, sub int) {
+            switch(id) {
+                case AUTHORS_ID:
+                    int bookId = curr.getLong("_id"); // get the current book ID
+                    return newCursor("Select a.* from authors a, book_author ba where...") ;
+                ...
+                case else:
+                    return null; // Unknown object type
+            }
+       }
+
+and then we need to make sure that the new cursor also returns old field names. eg.
+
+    select ..., newName as oldName, newName as newName, ...
+
+then...old import code should cope, and new import code will work as expected.
+
+### Example: changing or adding a field name
+
+* do all the same current steps
+    1. change/add the constant value
+    2. create an upgrade script
+    3. update all related queries
+
+* new steps
+    1. add duplicate fields with different names for renamed fields
+    2. update 'restore' code to use new field name if present, otherwise use oldname
+
 
 

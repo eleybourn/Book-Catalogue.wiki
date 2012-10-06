@@ -50,8 +50,59 @@ Need to consider sub-objects. How to get book-authors. Perhaps:
 
 The basic idea is to support the flexibility we have with 'export.csv' -- no fixed IDs, no knowledge of structure beyond the obvious.
 
+To achieve this we would probably need some more tables, OR just a BookCatalogueArchive *implementation* that is version specific (though easily subclassed).
 
+eg.
 
+   BookCatalogueArchive (Interface)
+       public Cursor getObjects(id int);
+       public Cursor getSubObjects(id int, id int);
 
+    BookCatalogueArchive40 (version 4.0 Implementation -- would work for 4.1 as well)
+       public Cursor getObjects(id int) {
+            switch(id) {
+                case BOOKS_ID:
+                    return getBooks();
+                ...
+                case else:
+                    return null; // Unknown object type
+            }
+       }
+
+       private Cursor getBooks() {
+           return newCursor("select * from books");
+       }
+
+       public Cursor getSubObjects(id int, curr Cursor, sub int) {
+            switch(id) {
+                case BOOKS_ID:
+                    return getBooksSubObject();
+                ...
+                case else:
+                    return null; // Unknown object type
+            }
+       }
+
+       private Cursor getBooksSubObjects(curr Cursor, sub int) {
+            switch(id) {
+                case AUTHORS_ID:
+                    int bookId = curr.getLong("_id"); // get the current book ID
+                    return newCursor("Select a.* from authors a, book_author ba where...") ;
+                ...
+                case else:
+                    return null; // Unknown object type
+            }
+       }
+
+while this approach would seem to work it still does not isolate us from field name changes very well. eg. simply changing the 'given_names' field to 'names_other' would break prior importers.
+
+Which leads to the view we need to encapsulate each cursor as well.
+
+We define certain objects like a 'booksCursor'. The 'booksCursor' implements a 'given_names' getter, and potentially later, a 'names_other' getter. Because given_names will always be implemented, old versions will always be able to import the file. Newer versions will always have access to their preferred representation.
+
+## Downsides
+
+* May be a maintenance nightmare. Not sure. Once the initial version is written...it won't change at a huge rate.
+* lots of really boring code to write. Probably worth automating.
 
 

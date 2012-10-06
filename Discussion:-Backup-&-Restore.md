@@ -1,3 +1,7 @@
+# Backup/Restore/Archiving
+
+This is more of a stream of consciousness. Skip to the end for more refined/recent thoughts. Read the whole thing if you want to understand the reasons.
+
 ## Initial Thoughts
 
 1. We need an 'export' format that contains all data in a single file

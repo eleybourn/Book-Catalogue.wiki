@@ -199,7 +199,7 @@ then...old import code should cope, and new import code will work as expected.
     * bookshelves
     * anthology titles
 
-## Implementation
+## Interface
 
     Archive Object
         new(DBHelper db, String location) // Copies the DB to location and loads the cover table from the images
@@ -214,3 +214,11 @@ then...old import code should cope, and new import code will work as expected.
 
     Archive.BooksCursor40 implements Archive.BooksCursor extends Cursor...
 
+## Implementation
+
+First thoughts:
+
+- copy existing DB
+- add a covers table
+- store image files as blobs (optional)
+- require each DB update to build a compatible loader (see interfaces above)

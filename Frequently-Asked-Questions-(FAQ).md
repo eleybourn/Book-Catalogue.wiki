@@ -14,6 +14,15 @@ previous step as well as all the cover images.
 'bookCatalogue' directory on the new phone
 * Go to 'Admin & Prefs'->'Import Books'
 
+### When I authorize with goodreads I just get a blank page; when I try to sync, it says I need to authorize. What should I do?
+
+First, try another browser. The default internet client has been known to cause problems. Try Firefox or Chrome.
+
+If that does not work, then check is if the app is authorized, and the best way to do that is use a web browser (preferably on your phone), to go to the goodreads site, log in (preferably not via Facebook), click on the profile icon in the top right, and select 'Edit Profile'. Then go to the 'Apps' tab and you should see a section entitled "Applications You've Given Access To", and Book Catalogue will be in the list if it is authorized.
+
+If after trying different browsers, the app is still not registered, send us an email!
+
+
 ###  When I add a book, it appears more than once in the list. If I delete one of them, they are all deleted. What's going on?
 
 This is most likely because you have selected a list that sorts by Author or series. Books can have multiple authors and be in multiple series. Depending on your preferences this means that the book may appear under *each* author or series, and can thus appear more than once in the list.

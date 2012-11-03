@@ -1,7 +1,7 @@
 Load emulator with existing data (at least one book)
 
 **Main Menu**
-# -Verify: Admin & Prefs visible and works
+# -Verify: Admin & Prefs visible and works-
 # -Verify Help is visible-
 # -Verify About is visible-
 # -Verify Donate is visible-
@@ -12,7 +12,7 @@ Load emulator with existing data (at least one book)
 # -Click Bookshelf to Edit bookshelf name-
 # -Long-click to Delete Bookshelf-
 
-# -Click 'back'
+# -Click 'back'-
 # -Menu: "Backup Database"-
 # -Menu: "Field Visibility"-
 # -Button: "Date Published"-

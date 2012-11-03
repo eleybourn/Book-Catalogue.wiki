@@ -1,50 +1,50 @@
 Load emulator with existing data (at least one book)
 
 **Admin Pages**
-# -Menu: Admin-
-# -Verify Help is visible-
-# -Tab: Administration-
-# -Link: Manage Bookshelves-
-# -Add 3x Bookshelf-
-# -Click Bookshelf to Edit bookshelf name-
-# -Long-click to Delete Bookshelf-
+# Menu: Admin-
+# Verify Help is visible-
+# Tab: Administration-
+# Link: Manage Bookshelves-
+# Add 3x Bookshelf-
+# Click Bookshelf to Edit bookshelf name-
+# Long-click to Delete Bookshelf-
 
-# -Menu: "Backup Database"-
-# -Menu: "Field Visibility"-
-# -Button: "Date Published"-
+# Menu: "Backup Database"-
+# Menu: "Field Visibility"-
+# Button: "Date Published"-
 
-# -Edit a book note and include the text: '$5,","","' (to try to confuse import parser)-
-# -Export Books-
-# -Delete any book (from long click)-
-# -Menu: Admin-
-# -Import Books-
-# -Verify that the deleted book has been restored-
+# Edit a book note and include the text: '$5,","","' (to try to confuse import parser)-
+# Export Books-
+# Delete any book (from long click)-
+# Menu: Admin-
+# Import Books-
+# Verify that the deleted book has been restored-
 
-# -Manually Add book by with ISBN 9780575073333, Title 'Demonstorm' by 'Fred Bloggs'. Set no other fields.-
-# -Run 'Authmatically Update Fields' and verify that the other fields are filled in and the correct author, James Barclay, is added.-
+# Manually Add book by with ISBN 9780575073333, Title 'Demonstorm' by 'Fred Bloggs'. Set no other fields.-
+# Run 'Authmatically Update Fields' and verify that the other fields are filled in and the correct author, James Barclay, is added.-
 
-# -Menu: Admin-
-# -Tab: Donate-
-# -Button: "Amazon Wishlist"-
-# -Button: "Paypal Link"-
-# -Tab: "About this App"-
-# -Link: Webpage-
-# -Link: "Source Code"-
-# -Link: "Contact"-
+# Menu: Admin-
+# Tab: Donate-
+# Button: "Amazon Wishlist"-
+# Button: "Paypal Link"-
+# Tab: "About this App"-
+# Link: Webpage-
+# Link: "Source Code"-
+# Link: "Contact"-
 
 For some reason the send-mail links (Help page and contacts) DO NOT fill in the data correctly in the AVD. They seem to work in real phones however.
 
 **Create Book**
-# -Menu: Add Book-
-# -Add "Isaac Asimov" as a single author-
-# -Fill in all other details (Isaac Asimov, I Robot)-
+# Menu: Add Book-
+# Add "Isaac Asimov" as a single author-
+# Fill in all other details (Isaac Asimov, I Robot)-
 # Assign to the two new bookshelves
-# -Button: "Add Book"-
-# -Fill in all details ("Your Comments") + Read-
-# -Click on the "Edit Book" tab without saving-
-# -Verify that the changes are retained-
-# -Button: "Save Book"-
-# -Verify Listing in Main List-
+# Button: "Add Book"-
+# Fill in all details ("Your Comments") + Read-
+# Click on the "Edit Book" tab without saving-
+# Verify that the changes are retained-
+# Button: "Save Book"-
+# Verify Listing in Main List-
 # Verify Read tick
 # Run 'Authmatically Update Fields' and verify it now has an ISBN and image
 # Rotate Thumb Clockwise, Anti-Clockwise and 180
@@ -96,25 +96,25 @@ For some reason the send-mail links (Help page and contacts) DO NOT fill in the 
 
 
 **ISBN Book**
-# -Menu: Add Book by ISBN-
-# -Add 0586 057 242-
-# -Set Anthology = true-
-# -Button: Add Book-
-# -Tab: Anthology-
-# -Add Title + Author-
-# -Menu: Automatically populate-
-# -Verify list appears-
-# -Button: Same author-
-# -Move up/down-
-# -Edit Title #1-
-# -Delete title-
+# Menu: Add Book by ISBN-
+# Add 0586 057 242-
+# Set Anthology = true-
+# Button: Add Book-
+# Tab: Anthology-
+# Add Title + Author-
+# Menu: Automatically populate-
+# Verify list appears-
+# Button: Same author-
+# Move up/down-
+# Edit Title #1-
+# Delete title-
 
 
 **Name Book**
-# -Menu: Add Book by Name-
-# -Add Terry Pratchett, Nation-
-# -Button: Add Book-
-# -Button: Save Book-
+# Menu: Add Book by Name-
+# Add Terry Pratchett, Nation-
+# Button: Add Book-
+# Button: Save Book-
 
 **Series Editing**
 

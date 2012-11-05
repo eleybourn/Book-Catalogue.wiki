@@ -24,50 +24,52 @@ Load emulator with existing data (at least one book)
 # -Import Books-
 # -Verify that the deleted book has been restored-
 
-# Manually Add book by with ISBN 9780575073333, Title 'Demonstorm' by 'Fred Bloggs'. Set no other fields.-
-# Run 'Authmatically Update Fields' and verify that the other fields are filled in and the correct author, James Barclay, is added.-
+# -Manually Add book by with ISBN 9780575073333, Title 'Demonstorm' by 'Fred Bloggs'. Set no other fields.-
+# -Run 'Authmatically Update Fields' and verify that the other fields are filled in and the correct author, James Barclay, is added.-
 
 # Menu: Admin-
 # -Tab: Donate-
-# Button: "Amazon Wishlist"-
-# Button: "Paypal Link"-
+# -Button: "Amazon Wishlist"-
+# -Button: "Paypal Link"-
 # -Tab: "About this App"-
-# Link: Webpage-
-# Link: "Source Code"-
-# Link: "Contact"-
+# -Help->Link: Webpage-
+# -About->Link: Webpage-
+# -About->Link: "Source Code"-
+# -About->Link: "Contact1"-
+# -About->Link: "Contact2"-
 
 For some reason the send-mail links (Help page and contacts) DO NOT fill in the data correctly in the AVD. They seem to work in real phones however.
 
 **Create Book**
-# Menu: Add Book-
-# Add "Isaac Asimov" as a single author-
-# Fill in all other details (Isaac Asimov, I Robot)-
-# Assign to the two new bookshelves
-# Button: "Add Book"-
-# Fill in all details ("Your Comments") + Read-
-# Click on the "Edit Book" tab without saving-
-# Verify that the changes are retained-
-# Button: "Save Book"-
-# Verify Listing in Main List-
-# Verify Read tick
-# Run 'Authmatically Update Fields' and verify it now has an ISBN and image
-# Rotate Thumb Clockwise, Anti-Clockwise and 180
-# Add Thumb by Camera, Add Thumb by Gallery
-# Zoom Thumb
-# Delete Thumb
-# Change bookshelf
-# Save Book (back to list)
-# Menu: Admin
-# Automatically Update Fields / Thumbnails. Leave everything selected.
-# Key: Back
-# Link: Edit Book
-# Verify that the thumbnail has been added and series, ISBN (and probably others) set
-# Add thumb by Edition
-# Tab: Loan Book
-# Loan Book
-# Return book
-# Loan Book again
-# Key: Back
+# -Menu: Add Book->Manually-
+# -Add "Isaac Asimov" as a single author-
+# -Fill in all other details (Isaac Asimov, I Robot)-
+# -Assign to the two new bookshelves
+# -Button: "Add Book"-
+# -Fill in all details ("Your Comments") + Read-
+# -Click on the "Edit Book" tab without saving-
+# -Verify that the changes are retained-
+# -Button: "Save Book"-
+# -Verify Listing in Main List-
+# -Verify Read tick-
+# -Run 'Authmatically Update Fields' and verify it now has an ISBN and image-
+# -Rotate Thumb Clockwise, Anti-Clockwise and 180-
+# -Add Thumb by Camera, Add Thumb by Gallery-
+# -Zoom Thumb-
+# -Delete Thumb-
+# -Change bookshelf-
+# -Save Book (back to list)-
+# -Menu: Admin-
+# -Automatically Update Fields / Thumbnails. Leave everything selected.-
+# -Key: Back-
+# -Link: Edit Book-
+# -Verify that the thumbnail has been added and series, ISBN (and probably others) set-
+# -Add thumb by Edition-
+# -Tab: Loan Book-
+# -Loan Book-
+# -Return book-
+# -Loan Book again-
+# -Key: Back-
 
 
 **Book Listing**
@@ -217,4 +219,3 @@ For some reason the send-mail links (Help page and contacts) DO NOT fill in the 
 # Edit both books. Delete a cover, change a title.
 # Import. Verify two books UPDATED *with* covers showing.
 # Verify images and files still in secondary storage
-

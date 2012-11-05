@@ -102,42 +102,42 @@ For some reason the send-mail links (Help page and contacts) DO NOT fill in the 
 
 
 **ISBN Book**
-# Menu: Add Book by ISBN-
-# Add 0586 057 242-
-# Set Anthology = true-
-# Button: Add Book-
-# Tab: Anthology-
-# Add Title + Author-
-# Menu: Automatically populate-
-# Verify list appears-
-# Button: Same author-
-# Move up/down-
-# Edit Title #1-
-# Delete title-
+# -Menu: Add Book by ISBN-
+# -Add 0586 057 242-
+# -Set Anthology = true-
+# -Button: Add Book-
+# -Tab: Anthology-
+# -Add Title + Author-
+# -Menu: Automatically populate-
+# -Verify list appears-
+# -Button: Same author-
+# -Move up/down-
+# -Edit Title #1-
+# -Delete title-
 
 
 **Name Book**
-# Menu: Add Book by Name-
-# Add Terry Pratchett, Nation-
-# Button: Add Book-
-# Button: Save Book-
+# -Menu: Add Book by Name (as of 4.0, "Add Book"->"Search Internet")-
+# -Add Terry Pratchett, Nation-
+# -Button: Add Book-
+# -Button: Save Book-
 
 **Series Editing**
 
-# For V4.0+: go into Booklist Prefrerences and make sure 'Books In Multiple Series' = 'Under Each Series'
-# Go to catalogue view, sort by Series, set bookshelf to 'All Books'
-# Long-click on 'Legend of the Raven 4' (series name)
-# Edit Series
-# Change to Foo
-# Verify change
-# Long-click on 'Foo'
-# Edit Series
-# Change name to 'Legends of the Raven'
-# Confirm series are merged.
-# Long-click on 'Isaac Asminov's Robot Series'
-# Select 'Delete Series'
-# 'Automatically Update Fields'
-# Verify series are recreated
+# -For V4.0+: go into Booklist Prefrerences and make sure 'Books In Multiple Series' = 'Under Each Series'-
+# -Go to catalogue view, sort by Series, set bookshelf to 'All Books'-
+# -Long-click on 'Legend of the Raven 4' (series name)-
+# -Edit Series-
+# -Change to Foo-
+# -Verify change-
+# -Long-click on 'Foo'-
+# -Edit Series-
+# -Change name to 'Legends of the Raven'-
+# -Confirm series are merged.-
+# -Long-click on 'Isaac Asminov's Robot Series'-
+# -Select 'Delete Series'-
+# -'Automatically Update Fields'-
+# -Verify series are recreated-
 
 **Author Editing**
 

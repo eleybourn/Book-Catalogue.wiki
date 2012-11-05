@@ -73,32 +73,32 @@ For some reason the send-mail links (Help page and contacts) DO NOT fill in the 
 
 
 **Book Listing**
-# Change Bookshelf to 'All Books'
-# Sort by title
-# Change Bookshelf to some other shelf
-# Sort by Series
-# Change Bookshelf to 'All Books'
-# Sort by Genre
-# Change Bookshelf to some other shelf
-# Sort by Loaned
-# Change Bookshelf to 'All Books'
-# Sort by Read
-# Change Bookshelf to some other shelf
-# Sort by Author
-# Change Bookshelf to 'All Books'
-# Collapse All
-# Expand All
-# Search for Book
-# Sort by title
-# Change Bookshelf to some other shelf
-# Sort by Series
-# Change Bookshelf to 'All Books'
-# Sort by Loaned
-# Change Bookshelf to some other shelf (NOTE: This does not currently take into account the current bookshelf)
-# Sort by Read
-# Change Bookshelf to 'All Books'
-# Sort by Author
-# Change Bookshelf to some other shelf
+# -Change Bookshelf to 'All Books'-
+# -Sort by title-
+# -Change Bookshelf to some other shelf-
+# -Sort by Series-
+# -Change Bookshelf to 'All Books'-
+# -Sort by Genre-
+# -Change Bookshelf to some other shelf-
+# -Sort by Loaned-
+# -Change Bookshelf to 'All Books'-
+# -Sort by Read-
+# -Change Bookshelf to some other shelf-
+# -Sort by Author-
+# -Change Bookshelf to 'All Books'-
+# -Collapse All-
+# -Expand All-
+# -Search for Book-
+# -Sort by title-
+# -Change Bookshelf to some other shelf-
+# -Sort by Series-
+# -Change Bookshelf to 'All Books'-
+# -Sort by Loaned-
+# -Change Bookshelf to some other shelf (NOTE: As of 4.0, 'Loaned' does take into account the current bo-okshelf)-
+# -Sort by Read-
+# -Change Bookshelf to 'All Books'-
+# -Sort by Author-
+# -Change Bookshelf to some other shelf-
 
 
 **ISBN Book**

@@ -190,12 +190,12 @@ For some reason the send-mail links (Help page and contacts) DO NOT fill in the 
 
 **Goodreads (if necessary set up a dummy godreads account)**
 # -Import all from goodreads-
-# Add a book
-# Send all to goodreads
-# Edit a book
-# Sync with goodreads and verify details in goodreads web site
-# Edit a book on the goodreads web site
-# Sync with goodreads and verify details locally
+# -Add a book-
+# -Send all to goodreads-
+# -Edit a book-
+# -Sync with goodreads and verify details in goodreads web site (NOTE: incomplete dates will not be updated in goodreads)-
+# -Edit a book on the goodreads web site-
+# -Sync with goodreads and verify details locally-
 
 **Import**
 # Create a CSV file with an ID column, but no UUID column and two books. Use new IDs. Create images to match ID.

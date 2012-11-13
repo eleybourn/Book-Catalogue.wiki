@@ -164,7 +164,7 @@ This will search the internet for thumbnails of any of your books as well as att
 
 h3. Donate
 
-If you like this app, it would be great if you could donate to support me, the developer. This page links to my "amazon wishlist":http://amzn.com/w/23LH4CAJ7776O as well as my "paypal donate"::https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=BookCatalogue&item_number=BCPP&currency_code=AUD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted page. 
+If you like this app, it would be great if you could donate to support me, the developer. This page links to my "amazon wishlist":http://amzn.com/w/23LH4CAJ7776O as well as my "paypal donate":https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=BookCatalogue&item_number=BCPP&currency_code=AUD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted page. 
 
 Being in Australia means I cannot publish a paid version.
 

@@ -11,6 +11,7 @@ This is a simple book catalogue application, to store a list of your books. Book
 "FAQ":https://github.com/eleybourn/Book-Catalogue/wiki/Frequently-Asked-Questions-(FAQ)
 "Main Help":https://github.com/eleybourn/Book-Catalogue/wiki/Help
 "Export / Import Format":https://github.com/eleybourn/Book-Catalogue/wiki/Export-Import-Format
+"README:https://github.com/eleybourn/Book-Catalogue/wiki/README
 
 *Features include;*
 * The obvious; you can add, edit, and display a list of books

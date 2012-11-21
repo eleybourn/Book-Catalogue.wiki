@@ -1,4 +1,3 @@
-
 ## What is this about guidelines?
 
 It seems prudent to set some guidelines for contributions to this project. There are many good reasons for having a consistent style in an application, and these are covered in many other locations.
@@ -60,4 +59,31 @@ Example:
 	 */
 	public void requestAuthorization(Context ctx) throws NetworkException {
 	...
+
+***
+#####Readability trumps brevity. Every time.
+
+Bad:
+
+      if( (i = next()) < count ) {
+          ...do stuff...
+      }
+
+OK:
+      i = next();
+      if ( i < count ) {
+          ...do stuff...
+      }
+
+***
+#####The code is the documentation. If you *rely* on defaults, make them explicit.
+
+Example:
+
+    <LinearLayout
+        ....
+        android:orientation="horizontal"
+        ....
+
+Don't rely on other developers having your intricate knowledge of the current API. Don't rely on yourself having that knowledge in 2 years time.
 

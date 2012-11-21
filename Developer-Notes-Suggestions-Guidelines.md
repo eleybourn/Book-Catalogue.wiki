@@ -80,6 +80,7 @@ Bad:
       }
 
 OK:
+
       i = next();
       if ( i < count ) {
           ...do stuff...

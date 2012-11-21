@@ -39,7 +39,7 @@ See [the Android coding standards](http://source.android.com/source/code-style.h
 
 Where we differ, we will try to document it.
 
-Below, you will find some basic rules.
+Below, you will find some basic rules that have been used so far.
 
 #### Simple stuff
 

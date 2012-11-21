@@ -11,6 +11,10 @@ See above, but as a short list:
 - makes contributions easier to integrate for everyone
 - (in theory) the guidelines should encourage good coding styles
 
+### OK, but why re-invent the wheel?
+
+We're not. See below.
+
 ### What if I don't conform?
 
 If you don't it makes it harder for us to read your code, and harder for us to maintain your code. The result: it is less likely your contribution will be used.
@@ -30,6 +34,12 @@ See below. This is the a new document, so there aren't many. Now is the time to 
 ### We are Borg.
 
 Basic rule: conformity is good. If existing code handles common tasks in a standard way, please try to do them the same way. If you think the way we do it is bad, tell us. We might change. Change is good.
+
+See [the Android coding standards](http://source.android.com/source/code-style.html) for a good starting point.
+
+Where we differ, we will try to document it.
+
+Below, you will find some basic rules.
 
 #### Simple stuff
 

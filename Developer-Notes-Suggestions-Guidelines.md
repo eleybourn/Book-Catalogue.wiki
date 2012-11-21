@@ -35,7 +35,7 @@ See below. This is the a new document, so there aren't many. Now is the time to 
 
 Basic rule: conformity is good. If existing code handles common tasks in a standard way, please try to do them the same way. If you think the way we do it is bad, tell us. We might change. Change is good.
 
-See [the Android coding standards](http://source.android.com/source/code-style.html) for a good starting point.
+See [the Android coding standards](http://source.android.com/source/code-style.html) for a good starting point re Android, and [the Sun/Oracle java style](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) for a more general Java style guide.
 
 Where we differ, we will try to document it.
 

@@ -22,6 +22,17 @@ If that does not work, then check is if the app is authorized, and the best way 
 
 If after trying different browsers, the app is still not registered, send us an email!
 
+### When I try to add book with scan barcode it gives me an unexpected error, fails, or never returns. What's going on?
+
+There are a variety of reasons for this, but the most common are:
+
+* You are using an unusual third party scanner. We recommend the Zxing scanner. Other scanners will respond to the Zxing API but fail to behave in the same way.
+
+* You have a phone with a fixed focus (or front facing) camera. Not even the Zxing scanner can help here; fixed focus lenses are not good at recognizing barcodes. Version 4.2.4 (or 4.3) supports the pic2shop scanner which is capable of working in lower light or with fixed focus lenses but is only available as a beta as of 19-Jan-2013.
+
+Note: Google goggles has the capability to recognize books from their covers but the API is largely useless to us as of the time of writing because it will not return the ISBN or barcode to us.
+
+If you experience problems not listed here, send us an email.
 
 ###  When I add a book, it appears more than once in the list. If I delete one of them, they are all deleted. What's going on?
 

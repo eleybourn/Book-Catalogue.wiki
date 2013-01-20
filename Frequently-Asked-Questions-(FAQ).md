@@ -26,7 +26,7 @@ If after trying different browsers, the app is still not registered, send us an 
 
 There are a variety of reasons for this, but the most common are:
 
-* You are using an unusual third party scanner. We recommend the Zxing scanner. Other scanners will respond to the Zxing API but fail to behave in the same way.
+* You are using an unusual third party scanner. We recommend the Zxing scanner. Other scanners will respond to the Zxing API but fail to behave in the same way. If you have a variable focus camera and already have Zxing installed, try uninstalling and reinstalling; if it is not installed, then install it. 
 
 * You have a phone with a fixed focus (or front facing) camera. Not even the Zxing scanner can help here; fixed focus lenses are not good at recognizing barcodes. Version 4.2.4 (or 4.3) supports the pic2shop scanner which is capable of working in lower light or with fixed focus lenses but is only available as a beta as of 19-Jan-2013.
 

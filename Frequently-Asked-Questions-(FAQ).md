@@ -1,6 +1,6 @@
 ### How do I backup/restore/export by catalogue to a new phone?
 
-#### For version 5.0+ (releasing late Feb 2013)
+#### Option 1. For version 5.0+ (releasing late Feb 2013)
 
 You can still use the old method (below). But there is an easier approach (assuming you have space on an sdcard):
 
@@ -16,7 +16,7 @@ You can still use the old method (below). But there is an easier approach (assum
 
 All your books, covers, settings and preferences will be restored.
 
-#### For versions 1.x->4.x
+#### Option 2. For versions 1.x->4.x and beyond
 
 **On old phone**
 

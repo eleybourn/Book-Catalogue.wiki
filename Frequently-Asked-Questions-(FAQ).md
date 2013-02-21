@@ -1,5 +1,23 @@
 ### How do I backup/restore/export by catalogue to a new phone?
 
+#### For version 5.0+
+
+You can still use the old method. But there is an easier approach (assuming you have space on an sdcard):
+
+**On old phone**
+
+* Go to 'Admin & Prefs'->'Backup to Archive' and save the archive to your phone, preferably on a removable storage card
+
+**On the new phone**
+
+* install 'Book Catalogue' if not already installed
+* copy the archive file created above to your new phone (via a PC or by inserting the removable card if possible)
+* Go to 'Admin & Prefs'->'Import Archive' and navigate to and select the archive file
+
+All your books, covers, settings and preferences will be restored.
+
+#### For versions prior to 5.0
+
 **On old phone**
 
 * Go to 'Admin & Prefs'->'Export Books'

@@ -1,3 +1,4 @@
+* * *
 ### How do I backup/restore/export by catalogue to a new phone?
 
 #### Option 1. For version 5.0+ (releasing late Feb 2013)
@@ -32,6 +33,7 @@ previous step as well as all the cover images.
 'bookCatalogue' directory on the new phone
 * Go to 'Admin & Prefs'->'Import Books'
 
+* * *
 ### When I authorize with goodreads I just get a blank page; when I try to sync, it says I need to authorize. What should I do?
 
 First, try another browser. The default internet client has been known to cause problems. Try Firefox or Chrome.

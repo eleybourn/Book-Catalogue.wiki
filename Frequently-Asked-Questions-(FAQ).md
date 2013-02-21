@@ -56,6 +56,8 @@ There are a variety of reasons for this, but the most common are:
 
 If you have a variable focus camera and already have Zxing installed, try uninstalling and reinstalling; if it is not installed, then install it. 
 
+If you have a fixed focus camera, or no rear-facing camera (as on many tablets), and are running BookCatalogue version 5+, try using the pic2shop scanner. It can handle poor focus and low light quite well, though it is prone to crash.
+
 Note: Google goggles has the capability to recognize books from their covers but the API is largely useless to us as of the time of writing because it will not return the ISBN or barcode to us.
 
 If you experience problems not listed here, send us an email.

@@ -1,5 +1,6 @@
-* * *
+********
 ### How do I backup/restore/export by catalogue to a new phone?
+********
 
 #### Option 1. For version 5.0+ (releasing late Feb 2013)
 
@@ -33,8 +34,9 @@ previous step as well as all the cover images.
 'bookCatalogue' directory on the new phone
 * Go to 'Admin & Prefs'->'Import Books'
 
-* * *
+********
 ### When I authorize with goodreads I just get a blank page; when I try to sync, it says I need to authorize. What should I do?
+********
 
 First, try another browser. The default internet client has been known to cause problems. Try Firefox or Chrome.
 
@@ -42,7 +44,9 @@ If that does not work, then check is if the app is authorized, and the best way 
 
 If after trying different browsers, the app is still not registered, send us an email!
 
+********
 ### When I try to add book with scan barcode it gives me an unexpected error, fails, or never returns. What's going on?
+********
 
 There are a variety of reasons for this, but the most common are:
 
@@ -56,17 +60,23 @@ Note: Google goggles has the capability to recognize books from their covers but
 
 If you experience problems not listed here, send us an email.
 
+********
 ###  When I add a book, it appears more than once in the list. If I delete one of them, they are all deleted. What's going on?
+********
 
 This is most likely because you have selected a list that sorts by Author or series. Books can have multiple authors and be in multiple series. Depending on your preferences this means that the book may appear under *each* author or series, and can thus appear more than once in the list.
 
 Further, BookCatalogue gets its data from multiple sources and it is possible that two sources list the same author in different ways: eg. 'Isaac Asimov' and 'I. Asimov'. In this case you can edit the book to remove one of the authors, or you can long-click on the author name to edit it -- if you edit an author name to match an existing name, it will be merged with that name.
 
+********
 ### Why don't you have a wish list? Or a way to mark a book as 'To Read' or 'To Buy'?
+********
 
 We do! It's called 'Bookshelves'. OK, it's not well named, but simply create a bookshelf called 'Wishlist' or 'To Read' and start putting books on it. Books can be on multiple shelves.
 
+********
 ### Can you support books from [Some-Country]?
+********
 
 We rely on freely available book data that supports some kind of API that allows programatic access to that data. Currently we use Amazon (US), Google, goodreads and LibraryThing.
 
@@ -74,7 +84,9 @@ We have two difficulties in supporting book databases from other countries: (1) 
 
 The good news is that this is an open source project: if someone from one of those countries wants to build the relevant search interface for the app (we'll help), we will most likely include it in the app.
 
+********
 ### My preferences won't save, or they seem to save, then get lost. What's going on?
+********
 
 You are probably running a Samsung Galaxy. This is a known bug with some of their firmware:
 
@@ -82,13 +94,17 @@ http://forum.xda-developers.com/showthread.php?t=978012
 
 http://kmansoft.com/2011/04/10/js5-firmware-for-samsung-galaxy-s-i9000-is-garbage/
 
+********
 ### Can we have batch scanning?
+********
 
 We'd like to add it. Technically it would be easy. But...from a UI design, it is really complex. Feel free to submit a design, but have a look at this thread first 
 
 https://github.com/eleybourn/Book-Catalogue/issues/10
 
+********
 ### Can we integrate with XXX service?
+********
 
 We could, but each integration takes considerable time and we have to prioritize. We did goodreads because (a) they were very supportive and helpful and (b) we used their service.
 
@@ -98,22 +114,30 @@ If anyone comes up with an open standard for a 'bibliographic interchange format
 
 Ideally we would like to have "Sync with Desktop" implemented via some means.
 
+********
 ### Can we add a new field XYZ?
+********
 
 We add the ones that seem useful in general, especially if they relate to data we can retrieve from our sources, but there are many such requests.
 
 We are looking into a way to allow 'user-defined fields', but that is currently a low priority.
 
+********
 ### Can I upload a new cover image to my phone?
+********
 
 Yes. Put it in your gallery. Anything in the gallery can be used to replace/set a book cover. You can also use the camera in the phone to add new covers.
 
+********
 ### How much time did it take to develop BookCatalogue?
+********
 
 This is a fake FAQ question. It is rarely asked. But the answer is we don't know. 
 
 We can say that the upgrade from 3.8 to 4.0 took more than 370 hours development time, and added more than 30,000 lines of code. It's anybodies guess what versions 1.0, 2.0 and 3.0 took. And that does not include support.
 
+********
 ### Why are there so few questions?
+********
 
 This is still a work-in-progress.

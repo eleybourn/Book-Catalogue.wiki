@@ -49,17 +49,20 @@ We may need a forum or something for design discussions, but in the mean time, I
 ## Grunthos (Revised and Updated)
 
 <OL>
-<LI> In the first version, just start with strings. Ultimately define some limited data types we can support: integer, real, date, isbn and string, possibly with some basic validation on some of them (like a range for numbers or a list for strings). Store these in a table called attribute_types (say). Handling of these types will be hard-coded somewhere.
+<LI> In the first version, just start with strings and float. Do two types to reduce the temptation to make too many shortcuts. Ultimately define some other limited data types we can support: integer, date, isbn and string, possibly with some basic validation on some of them (like a range for numbers or a list for strings). Store these in a table called attribute_types (say). Handling of these types will be hard-coded somewhere.
 
-<LI> Version 5.0 introduced a BookData object, which is a layer on top of a Bundle and provides a load-from-cursor option; this would need to be extended to also load user-defined-fields from another cursor.
+<LI> Version 5.0 introduced a BookData object, which is a layer on top of a Bundle and provides a load-from-cursor option; this would need to be extended to also load user-defined-fields from another cursor. Currently it loads a book from a cursor then gets series and authors. This would be easy to add.
 
-<LI> Many of our fields are pretty standard now: they have simple data entry, date-picker or a list-based button picker or editor. We can probably load these from XML files.
+<LI> Many of our fields are pretty standard now: they have simple data entry, date-picker or a list-based button picker or editor. We can probably load the basic item from XML files, or build them manually.
 
-<LI> Add a new table 'field_positions' (say) that includes a unique field ID for each of these fields as well as their position on the screen. Some will be fixed, eg. author, title & cover image always at top in position 1, 2, 3 in the 'Details' section. After that allow the users to edit position AND visibility of all fields (user-defined and intrinsic). This will replace the 'Manage Field Visibility' activity, and become 'Manage Fields'...with an 'Add' button.
+<LI> Add a new table 'field_specifications' (say) that includes a unique field ID for each of these fields as well as their position on the screen. Some will be fixed, eg. author, title & cover image always at top in position 1, 2, 3 in the 'Details' section. After that allow the users to edit position AND visibility of all fields (user-defined and intrinsic). This will replace the 'Manage Field Visibility' activity, and become 'Manage Fields'...with an 'Add' button.
+Table will be something like (field_id (R.id value), group_id (details, notes), position (sort order in chosen group)).
 
-<LI> Simplify the XML files for the read-only view and for 'Details' and 'Notes' to load fields according to the order specified by the user. Keep the same-logic in the read-only code for auto-hiding empty fields.
+<LI> Simplify the XML files for the read-only view and for 'Details' and 'Notes' to load fields according to the order specified by the user. Keep the same-logic in the read-only code for auto-hiding empty fields. May need to split special intrinsic fields (like author, series, format, anthology , all dates, and cover thumbnail into special XML files to capture their special handling. 
 
-<LI> To make all this work we will need to dynamically set the ID on fields. These can only be IDs generated via resources. So we need to add generic 'R.id.custom_field_1' through (say) 'R.id.custom_field_20'.
+<LI> For 'String' fields we may want to allow the user to specify 'edit in situ' (like comments) or 'edit-via-dialog' (like description).
+
+<LI> To make all this work we will need to dynamically set the ID on the new fields. These can only be IDs generated via resources. So we need to add generic 'R.id.custom_field_1' through (say) 'R.id.custom_field_20'.
 
 <LI> When a custom field is added, find the next unused R.id field, and use that as the global ID. Assign it a default position at the end of the 'Notes' tab. In the read-only view this is basically just above the 'Description' field.
 

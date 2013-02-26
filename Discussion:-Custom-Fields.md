@@ -45,3 +45,43 @@ We may need a forum or something for design discussions, but in the mean time, I
 
 <LI>Bear in mind that sorting and searching on these attributes will be slower. We may in fact want to build a real table using the unique attribute IDs then issue the relevant 'ALTER TABLE' commands when a new attribute is defined. In this case, I would start with a table book_attributes(id foregn key ref book) and just append/delete columns as necessary. We would still need book_attribute_definitions to define the type and rules for each attribute.
 </OL>
+
+## Grunthos (Revised and Updated)
+
+<OL>
+<LI> In the first version, just start with strings. Ultimately define some limited data types we can support: integer, real, date, isbn and string, possibly with some basic validation on some of them (like a range for numbers or a list for strings). Store these in a table called attribute_types (say). Handling of these types will be hard-coded somewhere.
+
+<LI> Version 5.0 introduced a BookData object, which is a layer on top of a Bundle and provides a load-from-cursor option; this would need to be extended to also load user-defined-fields from another cursor.
+
+<LI> Many of our fields are pretty standard now: they have simple data entry, date-picker or a list-based button picker or editor. We can probably load these from XML files.
+
+<LI> Add a new table 'field_positions' (say) that includes a unique field ID for each of these fields as well as their position on the screen. Some will be fixed, eg. author, title & cover image always at top in position 1, 2, 3 in the 'Details' section. After that allow the users to edit position AND visibility of all fields (user-defined and intrinsic). This will replace the 'Manage Field Visibility' activity, and become 'Manage Fields'...with an 'Add' button.
+
+<LI> Simplify the XML files for the read-only view and for 'Details' and 'Notes' to load fields according to the order specified by the user. Keep the same-logic in the read-only code for auto-hiding empty fields.
+
+<LI> To make all this work we will need to dynamically set the ID on fields. These can only be IDs generated via resources. So we need to add generic 'R.id.custom_field_1' through (say) 'R.id.custom_field_20'.
+
+<LI> When a custom field is added, find the next unused R.id field, and use that as the global ID. Assign it a default position at the end of the 'Notes' tab. In the read-only view this is basically just above the 'Description' field.
+
+<LI> Handle 'intrinsic' fields based on static data structures in the app, load a full list from the database and sort/hide accordingly.
+ 
+<LI> Each user-defined field must have:
+<UL> 
+<LI> Display name (the little grey headings we use). eg. 'Date Eaten'
+<LI> unique name (string name that is less pretty) eg. 'date_eaten' and will be used in CSV export & archiving
+<LI> sort position
+<LI> the basic type (eg. 'String' in the first instance. or 'Date' or maybe 'intrinsic' for app-defined ones).
+<LI> Later: limits (length for string, min/max for numbers)
+<LI> (Store these in a table called book_attribute_definitions (say)).
+</UL>
+<LI>Alter the 'Comments' tab (or edit tab) to include the custom fields at the end. These will be appended accoring to the provided sort position followed by the name.
+
+<LI>Store the values in a table called book_attribute_values (say) when a book is edited. They key would be the R.id value and the value would be the text/whatever representation.
+
+<LI>(Maybe, perhaps in later version) Build a search/sort tool that allows queries to be constructed based on these attributes. PEOPLE WILL ASK FOR THIS. I the short term, perhaps just add a 'Index this field' checkbox or dropdown.
+
+<LI> In the first instance, load the user-defined fields at display time as necessary. Do not display them in book lists.
+
+</OL>
+
+

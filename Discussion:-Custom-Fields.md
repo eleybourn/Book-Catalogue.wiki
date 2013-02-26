@@ -85,6 +85,8 @@ Table will be something like (field_id (R.id value), group_id (details, notes), 
 
 <LI> In the first instance, load the user-defined fields at display time as necessary. Do not display them in book lists.
 
+<LI> CSV Exports would need to dump custom fields with column names based on the 'unique_name' field. Imports would need to ignore data from custom fields that were not defined. Archives would need to restore custom fields before restoring the book data.
+
 </OL>
 
 

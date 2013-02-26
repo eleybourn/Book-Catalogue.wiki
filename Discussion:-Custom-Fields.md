@@ -57,7 +57,7 @@ We may need a forum or something for design discussions, but in the mean time, I
 
 <LI> Add a new table 'field_specifications' (say) that includes a unique field ID for each of these fields as well as their position on the screen. Some will be fixed, eg. author, title & cover image always at top in position 1, 2, 3 in the 'Details' section. After that allow the users to edit position AND visibility of all fields (user-defined and intrinsic). This will replace the 'Manage Field Visibility' activity, and become 'Manage Fields'...with an 'Add' button.
 
-Table will be something like (field_id (R.id value), group_id (details, notes), position (sort order in chosen group)).
+<LI> 'field_specifications' table will be something like (field_id (R.id value), group_id (details, notes), data_type (int), position (sort order in chosen group)) ).
 
 <LI> Simplify the XML files for the read-only view and for 'Details' and 'Notes' to load fields according to the order specified by the user. Keep the same-logic in the read-only code for auto-hiding empty fields. May need to split special intrinsic fields (like author, series, format, anthology , all dates, and cover thumbnail into special XML files to capture their special handling. 
 
@@ -88,6 +88,7 @@ Table will be something like (field_id (R.id value), group_id (details, notes), 
 
 <LI> CSV Exports would need to dump custom fields with column names based on the 'unique_name' field. Imports would need to ignore data from custom fields that were not defined. Archives would need to restore custom fields before restoring the book data.
 
-</OL>
+<LI> Probably the very first step in doing this is to turn the edit and read-only views into dynamically generated layouts...it's also probably the hardest part.
 
+</OL>
 

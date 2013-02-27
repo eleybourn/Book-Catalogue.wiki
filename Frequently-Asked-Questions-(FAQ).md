@@ -60,9 +60,9 @@ If you have a fixed focus camera, or no rear-facing camera (as on many tablets),
 
 Note: Google goggles has the capability to recognize books from their covers but the API is largely useless to us as of the time of writing because it will not return the ISBN or barcode to us.
 
-## Steps to follow
+#### Steps to Follow
 
-There are three things to try:
+There are four things to try:
 
 1. If you have the Zxing scanner installed, uninstall and reinstall it. If it is not installed, install it and try using it.
 

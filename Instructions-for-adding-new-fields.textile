@@ -1,3 +1,12 @@
+As of version 5.0 it seems like a good idea to update this section. Rather than writing exhaustive documentation, I will link to specific commits where a field was added. If necessary I will add a field to demonstrate. This is a work in progress.
+
+# To collect new data
+
+"this commit":https://github.com/eleybourn/Book-Catalogue/commit/f97e23f082a47961f8b97ac49cbcc975060172c8 shows how new fields (price & format) were obtained from Amazon. Ignore the SearchManager changes -- they were about handling ASINs better. Other search providers follow a similar pattern.
+
+
+**Old Notes**
+
 This is considerably changed as of (somewhere around) v3.4. See notes below.
 
 **CatalogueDBAdapter**

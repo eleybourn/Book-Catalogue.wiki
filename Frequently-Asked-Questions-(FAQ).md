@@ -60,7 +60,20 @@ If you have a fixed focus camera, or no rear-facing camera (as on many tablets),
 
 Note: Google goggles has the capability to recognize books from their covers but the API is largely useless to us as of the time of writing because it will not return the ISBN or barcode to us.
 
-If you experience problems not listed here, send us an email.
+## Steps to follow
+
+There are three things to try:
+
+1. If you have the Zxing scanner installed, uninstall and reinstall it. If it is not installed, install it and try using it.
+
+2. If 1 fails, start the Zxing scanner directly (NOT via Book Catalogue) and go to 'Settings' then make sure "No Continuous Focus" is checked. Restart Book Catalogue and try scanning.
+
+3. If 1 & 2 fail, start the Zxing scanner directly (NOT via Book Catalogue) and go to 'Settings' then change the setting of "Use auto focus" to whatever it is not currently set. Restart Book Catalogue and try again.
+
+4. If 1-3 fail, uninstall the Zxing scanner and install the pic2shop scanner and restart Book Catalogue. Try scanning something.
+
+If none of these work, please send us exact descriptions of what went wrong at each step. eg. saying "It's doesn't work" does not help diagnose why it fails.
+
 
 ********
 ###  When I add a book, it appears more than once in the list. If I delete one of them, they are all deleted. What's going on?

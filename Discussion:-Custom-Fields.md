@@ -100,7 +100,7 @@ Bear in mind that the design above seems to be the best end position. What we ne
 <LI> Assume all fields Strings.
 <LI> Always add custom fields at end of 'Notes' tab, or above 'Description' in read-only mode.
 <LI> Add the 'R.id.custom_field_1' through (say) 'R.id.custom_field_20'.
-<LI> Add a 'field_specifications' table; something like (field_id (R.id value), data_type (int, 0 = String?), display_name text, unique_name text).
+<LI> Add a 'field_specifications' table; something like (rowid long, field_id (R.id value), data_type (int, 0 = String?), display_name text, unique_name text).
 <LI> Dynamically add fields in onCreateView()
 <LI> Populate as above in BookData
 <LI> Add to Fields collection as appropriate 

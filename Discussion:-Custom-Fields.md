@@ -104,6 +104,7 @@ Bear in mind that the design above seems to be the best end position. What we ne
 <LI> Dynamically add fields in onCreateView()
 <LI> Populate as above in BookData
 <LI> Add to Fields collection as appropriate 
+<LI> Update CSV Import/Export to use the 'unique_name'. Ignore fields not defined in the database already.
 </UL>
 
 This will probably get 90% of the user requirements without any of the fancy stuff. What we are missing is:

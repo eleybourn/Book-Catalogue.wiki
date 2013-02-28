@@ -28,7 +28,7 @@ h3. Adding Suggestions to an AutoText
 
 h3. Support for "Update from Internet"
 
-Coming Soon...
+"This small commit":https://github.com/eleybourn/Book-Catalogue/commit/c90ec1b964f60924406dd12a1bb96c3ee62d3400 shows the simple changes needed to support 'Upadet From Internet', assuming one of the data sources provides the field.
 
 h2. Old Notes
 

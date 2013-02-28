@@ -12,7 +12,13 @@ h3. To display, update and manage new fields
 
 It does not include the code for retrieving that field from the internet (not all can be), and does not (oops) include export/import code.
 
+h3. To handle import/export, including archival
 
+"This commit":https://github.com/eleybourn/Book-Catalogue/commit/01e3b42d612d31522a06bb6742719ed6727f0814 shows the changes need to support export/import/archival.
+
+Note that no changes are needed for import so long as the column name matches the field name. Since Archival uses CSV exports, there are also no changes to the archive.
+
+BookRowView.java was changed just because it makes code more readable and efficient.
 
 h2. Old Notes
 

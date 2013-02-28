@@ -34,6 +34,8 @@ h3. Adding a new style/sort grouping
 
 Coming Soon...
 
+(Basic approach is search for the text 'NEWKIND' and do what it says).
+
 h2. Old Notes
 
 This is considerably changed as of (somewhere around) v3.4. See notes below.

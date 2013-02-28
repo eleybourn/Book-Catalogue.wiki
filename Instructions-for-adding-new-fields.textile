@@ -32,9 +32,13 @@ h3. Support for "Update from Internet"
 
 h3. Adding a new style/sort grouping
 
-Coming Soon...
+"This commit":https://github.com/eleybourn/Book-Catalogue/commit/2908cc4a46c5106ccd7c4e8097a7f077ae6fc2a6 shows adding a new sort/style for the 'Language' field.
 
-(Basic approach is search for the text 'NEWKIND' and do what it says).
+The basic approach is search for the text 'NEWKIND' and do what it says.
+
+It is more complex when searching sub-tables etc, but see the other fields for examples.
+
+Note: This commit had some deletions of specific static imports (replace with one wildcard), mainly to reduce maintenance in the future.
 
 h2. Old Notes
 

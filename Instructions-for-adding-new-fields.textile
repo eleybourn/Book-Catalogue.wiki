@@ -6,6 +6,13 @@ h3. To collect new data
 
 "this commit":https://github.com/eleybourn/Book-Catalogue/commit/f97e23f082a47961f8b97ac49cbcc975060172c8 shows how new fields (price & format) were obtained from Amazon. Ignore the SearchManager changes -- they were about handling ASINs better. Other search providers follow a similar pattern.
 
+h3. To display, update and manage new fields
+
+"This commit":https://github.com/eleybourn/Book-Catalogue/commit/ef08fef94f89adf2fc465bac5626437e7c14b47a shows all changes needed to support a new field within the application.
+
+It does not include the code for retrieving that field from the internet (not all can be), and does not (oops) include export/import code.
+
+
 
 h2. Old Notes
 

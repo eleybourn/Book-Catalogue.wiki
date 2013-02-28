@@ -26,6 +26,9 @@ h3. Adding Suggestions to an AutoText
 
 (It also contains some minor layout cleanups).
 
+h3. Support for "Update from Internet"
+
+Coming Soon...
 
 h2. Old Notes
 

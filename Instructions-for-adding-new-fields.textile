@@ -40,6 +40,12 @@ It is more complex when searching sub-tables etc, but see the other fields for e
 
 Note: This commit had some deletions of specific static imports (replace with one wildcard), mainly to reduce maintenance in the future.
 
+h3. Repairing the damage
+
+Early in adding the field I chose to be lazy and add KEY_LANGUAGE to CataogueDBAdapter; in recent versions I have been trying to use code in DatabaseDefinitions to manage domains and tables. It allows us to use one source for data fields and their definitions.
+
+In "this commit":https://github.com/eleybourn/Book-Catalogue/commit/a236d77aed77708918f893255bcf78a0b85795d8 I just deleted KEY_LANGUAGE and repaired the resulting breakages by creating and using a DOM_LANGUAGE object.
+
 h2. Old Notes
 
 This is considerably changed as of (somewhere around) v3.4. See notes below.

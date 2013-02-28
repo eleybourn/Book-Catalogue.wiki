@@ -20,6 +20,13 @@ Note that no changes are needed for import so long as the column name matches th
 
 BookRowView.java was changed just because it makes code more readable and efficient.
 
+h3. Adding Suggestions to an AutoText
+
+"This commit":https://github.com/eleybourn/Book-Catalogue/commit/eaf67741a092dbb0fbbc49ed69ef123fc016a5cf shows how to add 'Suggestions' to the Language AutoText field.
+
+(It also contains some minor layout cleanups).
+
+
 h2. Old Notes
 
 This is considerably changed as of (somewhere around) v3.4. See notes below.

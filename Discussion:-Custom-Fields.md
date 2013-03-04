@@ -115,3 +115,10 @@ This will probably get 90% of the user requirements without any of the fancy stu
 <LI>Ability to validate
 <LI>Ability to set data types
 </UL>
+
+## Evan (Extremely Simplified ... too simple?) 
+
+If we're going to create R.id.custom_field_1 - R.id.custom_field_20, why not create custom_field_1 VARCHAR(255) - custom_field_20 VARCHAR(255) in the database. Piggybacks on all the existing code and we only need to write a rename wrapper around fields (which users could apply to any field). 
+
+Food for thought?
+

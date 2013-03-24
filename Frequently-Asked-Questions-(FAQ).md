@@ -35,6 +35,49 @@ previous step as well as all the cover images.
 * Go to 'Admin & Prefs'->'Import Books'
 
 ********
+### Disaster Struck: my phone died, was replaced/stolen and I don't have a backup. What should I do?
+********
+
+Book Catalogue stores all of it's data on the phone. If you can not access the old phone, have no access to the SD Card from the phone, and never copied an export.csv, or (as of 5.0) an Archive file (.bcbk) from your phone to another location, then your data is lost.
+
+In order of easiest to hardest, the following methods can be used to recover your data:
+
+**If you have a recent archive file (.bcbk)** -- and you should because the app regularly prompts to create one
+
+Copy it to your new phone and go to 'Admin & Prefs'->'Import Archive', then navigate to the file and open it. This will completely restore your books, bookshelves, settings, styles etc.
+
+**If you have access to the running app on the old phone**
+
+For version 5.0+:
+
+Go to 'Admin & Prefs'->'Backup to Archive'
+Copy the archive file to the new phone, and see above.
+
+For versions prior to 5.0:
+
+Go to 'Admin & Prefs'->'Export Books'
+Copy the entire 'bookCatalogue' directory (the one containing export.csv) to the new phone
+On the new phone, go to 'Admin&Prefs'->'Import Books' and select the CSV file you just copied
+
+
+**If you have access to the SD Card from the old phone**
+
+See above; the 'bookCatalogue' directory *may* exist; if it does it may contain an up to date export.csv or an Archive file. If so follow the relevant steps above.
+
+**If you have an export.csv file**
+
+- copy the export file to the phone and put it in the bookCatalogue directory
+- go to 'Admin & Prefs'->'Import Books'
+
+To update the covers:
+
+- go to 'Admin & Prefs'
+- click on 'Automatically Update Fields'
+- uncheck everything except cover thumbnail (may take more that one click)
+- press the button to start the import.
+
+
+********
 ### When I authorize with goodreads I just get a blank page; when I try to sync, it says I need to authorize. What should I do?
 ********
 

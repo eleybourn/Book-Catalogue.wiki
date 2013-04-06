@@ -78,7 +78,7 @@ To update the covers:
 
 
 ********
-### When I authorize with goodreads I just get a blank page; when I try to sync, it says I need to authorize. What should I do?
+### When I authorize with goodreads I just get a blank page or network error; when I try to sync, it says I need to authorize. What should I do?
 ********
 
 First, try another browser. The default internet client has been known to cause problems. Try Firefox or Chrome.

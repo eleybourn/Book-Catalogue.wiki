@@ -187,6 +187,17 @@ We are looking into a way to allow 'user-defined fields', but that is currently 
 Yes. Put it in your gallery. Anything in the gallery can be used to replace/set a book cover. You can also use the camera in the phone to add new covers.
 
 ********
+### When I edit a CSV Export file, the numbers (especially ISBNs) are all messed up. What's going on?
+********
+
+If you edit the CSV file in a spreadsheet program like LibreOffice or Excel, it will try to interpret the meaning of the columns. If they are all numeric (like most ISBNs), then they will be imported as floating point numbers. This means that 9785172341230 would appear as 9.79e+12, which is far from ideal. Worse, it will be exported as '9.79e+12' when you save the file.
+
+So,when importing a CSV file into a spreadsheet program, you need to specify that the type of each column is 'Text', not 'Standard', 'Automatic' or 'General' or any similar format.
+
+Consult with the 'Help' in your chosen spreadhseet application for details, but in general this setting is per-column in the 'open' or 'import' dialog.
+
+
+********
 ### How much time did it take to develop BookCatalogue?
 ********
 

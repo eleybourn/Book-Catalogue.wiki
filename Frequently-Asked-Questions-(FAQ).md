@@ -49,6 +49,11 @@ previous step as well as all the cover images.
 'bookCatalogue' directory on the new phone
 * Go to 'Admin & Prefs'->'Import Books'
 
+#### Not for KitKat and Lollipop users (Android 4.4-5.0)
+
+File access restrictions mean that you probably need to move the CSV or BCBK files directly into the 'bookCatalogue' directory on the new phone. This directory is created by the app the first time it is run.
+
+
 ********
 ### Disaster Struck: my phone died, was replaced/stolen and I don't have a backup. What should I do?
 ********

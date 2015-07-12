@@ -38,6 +38,13 @@ We have zero, zilch, zip, nada...ads. Not a one (except in the form of hints som
 If you are seeing ads, it's another app, probably the scanner. The Zxing scanner has no ads.
 
 ********
+### All my cover images disappeared. What should I do?
+********
+
+You probably installed security or "cache cleaning" apps. These seem to like deleting Book Catalogue cover images. Uninstall/fix/reconfigure the conflicting app.
+
+
+********
 ### How do I backup/restore/export by catalogue to a new phone?
 ********
 

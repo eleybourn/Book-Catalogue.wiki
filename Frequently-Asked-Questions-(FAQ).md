@@ -14,6 +14,30 @@ There are several options. You can:
 [ [[https://raw.githubusercontent.com/eleybourn/Book-Catalogue/master/res/drawable-mdpi/ic_paypal.png]] PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=Book%20Catalogue&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) ... OR ... [Amazon Wishlist](http://www.amazon.com/gp/registry/wishlist/2A2E48ONH64HM?tag=bookcatalogue-20)
 
 ********
+### When I try to scan a barcode &lt;something unexpected&gt; happens. What should I do?
+********
+
+There are several possible reasons; most will be solved by doing the following:
+
+* Make sure the barcode is an ISBN barcode; many older books have other kinds of barcodes; some older books have an ISBN barcode **inside** the cover.
+
+* install one of the recommended scanners (Zxing or pic2shop)
+
+* go to 'Admin & Prefereneces' -&gt; 'Other Preferences' and set 'Preferred Barcode Scanner' to the one you installed.
+
+* if you are having trouble with poor focus or low light, the pic2shop scanner has better performance, but the **free version of this scanner comes with very annoying ads**.
+
+If the above fails, send us an email.
+
+********
+### How do I get rid of the ads?
+********
+
+We have zero, zilch, zip, nada...ads. Not a one (except in the form of hints sometimes, which can be disabled by tapping the 'Do Not Show Again' checkbox).
+
+If you are seeing ads, it's another app, probably the scanner. The Zxing scanner has no ads.
+
+********
 ### How do I backup/restore/export by catalogue to a new phone?
 ********
 

@@ -45,7 +45,7 @@ You probably installed security or "cache cleaning" apps. These seem to like del
 
 
 ********
-### How do I backup/restore/export by catalogue to a new phone?
+### How do I backup/restore/export my catalogue to a new phone?
 ********
 
 #### Option 1. For version 5.0+ (releasing late Feb 2013)
@@ -83,6 +83,16 @@ previous step as well as all the cover images.
 #### Note for KitKat and Lollipop users (Android 4.4-5.0)
 
 File access restrictions mean that you probably need to move the CSV or BCBK files directly into the 'bookCatalogue' directory on the new phone. This directory is created by the app the first time it is run.
+
+********
+### How do I backup/restore/export my catalogue if I don't have an sdcard
+********
+
+If you need to restore from backup but you don't have an sdcard:
+1. Copy the backup file to the downloads directory on your phone (or any directory)
+2. Navigate to that directory as per this video: https://www.youtube.com/watch?v=3c4ip9Siauk
+3. Restore
+
 
 
 ********
@@ -256,8 +266,3 @@ This is a fake FAQ question. It is rarely asked. But the answer is we don't know
 
 We can say that the upgrade from 3.8 to 4.0 took more than 370 hours development time, and added more than 30,000 lines of code. It's anybodies guess what versions 1.0, 2.0 and 3.0 took. And that does not include support.
 
-********
-### Why are there so few questions?
-********
-
-This is still a work-in-progress.

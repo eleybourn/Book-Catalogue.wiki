@@ -146,6 +146,8 @@ First, try another browser. The default internet client has been known to cause 
 
 If that does not work, then check is if the app is authorized, and the best way to do that is use a web browser (preferably on your phone), to go to the goodreads site, log in (preferably not via Facebook), click on the profile icon in the top right, and select 'Edit Profile'. Then go to the 'Apps' tab and you should see a section entitled "Applications You've Given Access To", and Book Catalogue will be in the list if it is authorized.
 
+Finally, if all else fails, try backup to archive, uninstall the app, reinstall the app, restore from archive and then retry goodreads.
+
 If after trying different browsers, the app is still not registered, send us an email!
 
 ********

@@ -85,6 +85,16 @@ previous step as well as all the cover images.
 File access restrictions mean that you probably need to move the CSV or BCBK files directly into the 'bookCatalogue' directory on the new phone. This directory is created by the app the first time it is run.
 
 ********
+### How do I sync my backup from the device or sync between devices
+********
+
+While this is not natively supported, there are three ways you can achieve this. 
+
+1. The first is to sync with Goodreads and set up a connection on each device. However goodreads is limited to only those books with an ISBN, and even then it can sometimes be missing a book. 
+2. Alternatively you can backup the database from the administration page, copy the .bcbk file to each device and restore the backup. This would not be realtime and may be very manual. 
+3. The third way is to use an app like dropsync. Dropsync synchronises a folder on your phone with dropbox. I use it to synchronise the bookCatalogue folder to ensure my backups are always safe. If you have this setup on all devices you can backup on one device and restore on another without manually copying the file. 
+
+********
 ### How do I backup/restore/export my catalogue if I don't have an sdcard
 ********
 

@@ -56,11 +56,15 @@ You can still use the old method (below). But there is an easier approach (assum
 
 * Go to 'Admin & Prefs'->'Backup to Archive' and save the archive to your phone, preferably on a removable storage card
 
+* *Note for KitKat and beyond:* you may be limited to saving the archive to the default 'bookCatalogue' directory (which is probably not on the external SD card). In this case, backup to the 'bookCatalogue' directory, then use a utility like 'ES File Explorer' to move the .bcbk file to the external SD card or some other location.
+
 **On the new phone**
 
 * install 'Book Catalogue' if not already installed
 * copy the archive file created above to your new phone (via a PC or by inserting the removable card if possible)
 * Go to 'Admin & Prefs'->'Import Archive' and navigate to and select the archive file
+
+* *Note for KitKat and beyond*: you may be limited to restoring the archive from the default 'bookCatalogue' directory (created when the app is installed). Use a utility like 'ES File Explorer' to move the .bcbk file from the external SD card (or other location) to the 'bookCatalogue' directory before trying to run the import.
 
 All your books, covers, settings and preferences will be restored.
 

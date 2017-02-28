@@ -43,6 +43,13 @@ If you are seeing ads, it's another app, probably the scanner. The Zxing scanner
 
 You probably installed security or "cache cleaning" apps. These seem to like deleting Book Catalogue cover images. Uninstall/fix/reconfigure the conflicting app.
 
+If you don't have a recent backup, you can update the covers from the internet:
+
+- go to 'Admin & Prefs'
+- click on 'Automatically Update Fields'
+- uncheck everything except cover thumbnail (may take more that one click)
+- press the button to start the import.
+
 
 ********
 ### How do I backup/restore/export my catalogue to a new phone?

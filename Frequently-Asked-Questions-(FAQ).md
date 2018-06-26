@@ -8,10 +8,9 @@ There are several options. You can:
 * help with translations -- we only have a few translations at the moment, and more, or corrections are always welcome
 * help with documentation; our help web pages are embarrassingly out of date.
 * Send us bug reports and feature requests
-* send us a [PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=Book%20Catalogue&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) or an Amazon Gift Card on [this Amazon Wish List](http://www.amazon.com/gp/registry/wishlist/2A2E48ONH64HM?tag=bookcataloguewiki-20)
-* follow any of the "Books by this Author", "Books in this Series" or "Books by Author/Series" links in the app, and buy something. If you do it in the same session, we get a small part of the purchase price. Or you can just use [this link to Amazon](http://www.amazon.com/?tag=bookcataloguewiki-20) and buy stuff.
+* send us a [PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=Book%20Catalogue&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) or an Amazon Gift Card on [this Amazon Wish List](http://www.amazon.com/gp/registry/wishlist/2A2E48ONH64HM)
 
-[ [[https://raw.githubusercontent.com/eleybourn/Book-Catalogue/master/res/drawable-mdpi/ic_paypal.png]] PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=Book%20Catalogue&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) ... OR ... [Amazon Wishlist](http://www.amazon.com/gp/registry/wishlist/2A2E48ONH64HM?tag=bookcataloguewiki-20)
+[ [[https://raw.githubusercontent.com/eleybourn/Book-Catalogue/master/res/drawable-mdpi/ic_paypal.png]] PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=Book%20Catalogue&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) ... OR ... [Amazon Wishlist](http://www.amazon.com/gp/registry/wishlist/2A2E48ONH64HM)
 
 ********
 ### When I try to scan a barcode &lt;something unexpected&gt; happens. What should I do?

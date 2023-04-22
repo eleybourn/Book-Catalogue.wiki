@@ -8,7 +8,7 @@ The app does not collect or share and personal information, nor make any such in
 
 We will treat all personal information with a high level care. Without your permission, we will not disclose such information or provide such information to any third party.
 
-Privacy# 
+# Privacy
 
 We respect the privacy of the personal information of our users. We will take reasonable measures to protect user's personal information, without disclosing such information to any third party without the consent of the user, unless such disclosure is (i) required by law, court order or competent government departments or (ii) agreed to by the user. Exceptions will be applied if the user selects to accept such disclosures during the registration process (where applicable). The user shall bear any risks that may arise from any authorized disclosure of a user's personal information.
 
@@ -19,13 +19,13 @@ We may collect your personal information when you voluntarily opt to use our ser
 
 In the event you submit feedback to us, we may collect and use certain of personal information you provide to us, including your e-mail address, which we may use to operate and improve our website and product(s) and deliver the service or carry out improvements you have requested. These uses may include providing you with more effective customer service; making the sites, products or services easier to use.
 
-Specific App Privileges# 
+# Specific App Privileges
 
-Camera## 
+## Camera
 
 The app requires access to the camera for taking photos of book covers (a core function of the app). These are stored locally on your device and may be backed up to your Google Drive.
 
-Network## 
+## Network
 
 The app requires access to the internet in order to download book details from online services.
 

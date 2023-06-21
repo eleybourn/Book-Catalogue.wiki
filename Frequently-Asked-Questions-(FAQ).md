@@ -19,12 +19,13 @@ There are several options. You can:
 Did you read the upgrade messages? In particular the one that started with "PLEASE READ THIS MESSAGE CAREFULLY"? Specifically, that messages says:
 
 > Google has required that this and all future versions of Book Catalogue must store their files in more standard directories.
-
+>
 > They also no longer allow us to access the old directories.
-
+>
 > We have detected an upgrade from an old version of the app and need to be granted access to it in order to move the files.
-
-> Click 'OK' to continue and then grant access in the following dialog. If you select 'Cancel' then you can always restart this process via 'Administration and Preferences'->'Import id files'.
+>
+> Click 'OK' to continue and then grant access in the following dialog. If you select 'Cancel' then you can always restart this process via **'Administration and Preferences'->'Import id files'**.
+>
 
 We suggest you try the latter, and select the old 'bookCatalogue' directory.
 

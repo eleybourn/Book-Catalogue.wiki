@@ -24,10 +24,10 @@ Did you read the upgrade messages? In particular the one that started with "PLEA
 >
 > We have detected an upgrade from an old version of the app and need to be granted access to it in order to move the files.
 >
-> Click 'OK' to continue and then grant access in the following dialog. If you select 'Cancel' then you can always restart this process via **'Administration and Preferences'->'Import id files'**.
+> Click 'OK' to continue and then grant access in the following dialog. If you select 'Cancel' then you can always restart this process via **'Administration and Preferences'->'Import old files'**.
 >
 
-We suggest you try the latter, and select the old 'bookCatalogue' directory.
+We suggest you try the latter (ie. **`Administration and Preferences`->`Import old files`**), and select the old 'bookCatalogue' directory.
 
 
 ********

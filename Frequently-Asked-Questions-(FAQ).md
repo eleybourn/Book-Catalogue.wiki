@@ -13,8 +13,26 @@ There are several options. You can:
 [ [[https://raw.githubusercontent.com/eleybourn/Book-Catalogue/master/res/drawable-mdpi/ic_paypal.png]] PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=Book%20Catalogue&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) ... OR ... [Amazon Wishlist](http://www.amazon.com/gp/registry/wishlist/2A2E48ONH64HM)
 
 ********
+### My covers disappeared when I upgraded from to version 6 from a lower version, what can I do?
+********
+
+Did you read the upgrade messages? In particular the one that started with "PLEASE READ THIS MESSAGE CAREFULLY"? Specifically, that messages says:
+
+> Google has required that this and all future versions of Book Catalogue must store their files in more standard directories.
+
+> They also no longer allow us to access the old directories.
+
+> We have detected an upgrade from an old version of the app and need to be granted access to it in order to move the files.
+
+> Click 'OK' to continue and then grant access in the following dialog. If you select 'Cancel' then you can always restart this process via 'Administration and Preferences'->'Import id files'.
+
+We suggest you try the latter, and select the old 'bookCatalogue' directory.
+
+
+********
 ### When I try to scan a barcode &lt;something unexpected&gt; happens. What should I do?
 ********
+
 
 There are several possible reasons; most will be solved by doing the following:
 

@@ -16,7 +16,7 @@ There are several options. You can:
 ### My covers disappeared when I upgraded from to version 6 from a lower version, what can I do?
 ********
 
-Did you read the upgrade messages? In particular the one that started with "PLEASE READ THIS MESSAGE CAREFULLY"? Specifically, that messages says:
+Did you read the message that came after the upgrade message? In particular there SHOULD have been one that started with "PLEASE READ THIS MESSAGE CAREFULLY"? Specifically, that messages says:
 
 > Google has required that this and all future versions of Book Catalogue must store their files in more standard directories.
 >
@@ -27,7 +27,11 @@ Did you read the upgrade messages? In particular the one that started with "PLEA
 > Click 'OK' to continue and then grant access in the following dialog. If you select 'Cancel' then you can always restart this process via **'Administration and Preferences'->'Import old files'**.
 >
 
-We suggest you try the latter (ie. **`Administration and Preferences`->`Import old files`**), and select the old 'bookCatalogue' directory.
+We suggest you try the latter (ie. **`Administration and Preferences`->`Import old files`**), and select the old `bookCatalogue` directory.
+
+**NOTE**: We have heard a few reports of users NOT seeing this message. It's not clear how it fails to display -- it's hard-wired to appear on first run after an upgrade from a version prior to 6.0. Possibly the app may have been started then killed, so it might not display, though that seems unlikely. 
+
+If you do experience this (and are sure that the message did not display) please let us know the circumstances: Which version of Android you were running and which version of Book Catalogue were you upgrading from.
 
 
 ********

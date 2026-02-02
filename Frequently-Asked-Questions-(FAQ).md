@@ -8,7 +8,7 @@ There are several options. You can:
 * help with translations -- we only have a few translations at the moment, and more, or corrections are always welcome
 * help with documentation; our help web pages are embarrassingly out of date.
 * Send us bug reports and feature requests
-* send us a [PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=Book%20Catalogue&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) or an Amazon Gift Card on [this Amazon Wish List](http://www.amazon.com/gp/registry/wishlist/2A2E48ONH64HM)
+* send us a [PayPal Donation](https://paypal.me/leybourn?locale.x=en_AU&country.x=AU)
 
 [ [[https://raw.githubusercontent.com/eleybourn/Book-Catalogue/master/res/drawable-mdpi/ic_paypal.png]] PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=Book%20Catalogue&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) ... OR ... [Amazon Wishlist](http://www.amazon.com/gp/registry/wishlist/2A2E48ONH64HM)
 

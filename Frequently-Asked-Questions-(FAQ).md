@@ -10,8 +10,6 @@ There are several options. You can:
 * Send us bug reports and feature requests
 * send us a [PayPal Donation](https://paypal.me/leybourn?locale.x=en_AU&country.x=AU)
 
-[ [[https://raw.githubusercontent.com/eleybourn/Book-Catalogue/master/res/drawable-mdpi/ic_paypal.png]] PayPal Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WHD6PFWXXTPX8&lc=AU&item_name=Book%20Catalogue&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) ... OR ... [Amazon Wishlist](http://www.amazon.com/gp/registry/wishlist/2A2E48ONH64HM)
-
 ********
 ### My covers disappeared when I upgraded from to version 6 from a lower version, what can I do?
 ********
